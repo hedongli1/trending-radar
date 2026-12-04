@@ -1,23 +1,88 @@
 {
-  "generatedAt": "2026-12-04T01:17:37.220Z",
+  "generatedAt": "2026-12-04T21:58:20.310Z",
   "date": "2026-12-04",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1148788086,
+          "name": "skills",
+          "fullName": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars": 339452,
+          "forks": 28668,
+          "openIssues": 248,
+          "language": "Shell",
+          "owner": {
+            "login": "mattpocock",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?v=4",
+            "url": "https://github.com/mattpocock"
+          },
+          "topics": [],
+          "createdAt": "2026-02-03T11:15:53Z",
+          "pushedAt": "2026-12-04T20:12:35Z",
+          "updatedAt": "2026-12-04T21:57:10Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "breakout": {
       "newcomers": [
+        {
+          "id": 1474889702,
+          "name": "nvdriver",
+          "fullName": "nvdriver/nvdriver",
+          "url": "https://github.com/nvdriver/nvdriver",
+          "description": "暂无描述",
+          "stars": 6644,
+          "forks": 866,
+          "openIssues": 161,
+          "language": "Rust",
+          "owner": {
+            "login": "nvdriver",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/364642596?v=4",
+            "url": "https://github.com/nvdriver"
+          },
+          "topics": [],
+          "createdAt": "2026-11-27T20:42:34Z",
+          "pushedAt": "2026-12-04T19:31:01Z",
+          "updatedAt": "2026-12-04T21:58:10Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1480450111,
+          "name": "WSM",
+          "fullName": "mxhm11cr/WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+          "stars": 3128,
+          "forks": 187,
+          "openIssues": 31,
+          "language": "C++",
+          "owner": {
+            "login": "mxhm11cr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+            "url": "https://github.com/mxhm11cr"
+          },
+          "topics": [],
+          "createdAt": "2026-12-02T08:36:55Z",
+          "pushedAt": "2026-12-04T15:47:57Z",
+          "updatedAt": "2026-12-04T21:57:51Z",
+          "license": null
+        },
         {
           "id": 1471167766,
           "name": "Unlimited-SVG",
           "fullName": "baidu/Unlimited-SVG",
           "url": "https://github.com/baidu/Unlimited-SVG",
           "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-          "stars": 2564,
-          "forks": 204,
-          "openIssues": 23,
+          "stars": 2812,
+          "forks": 225,
+          "openIssues": 24,
           "language": "Python",
           "owner": {
             "login": "baidu",
@@ -27,47 +92,8 @@
           "topics": [],
           "createdAt": "2026-11-25T03:33:15Z",
           "pushedAt": "2026-12-01T10:10:38Z",
-          "updatedAt": "2026-12-04T01:17:20Z",
+          "updatedAt": "2026-12-04T21:57:22Z",
           "license": "MIT"
-        },
-        {
-          "id": 1447227957,
-          "name": "ram-altman",
-          "fullName": "IainKay/ram-altman",
-          "url": "https://github.com/IainKay/ram-altman",
-          "description": "Monitors your RAM and reports any \"quite terrible\" unused capacity directly to the CEO of OpenAI.",
-          "stars": 2468,
-          "forks": 72,
-          "openIssues": 34,
-          "language": "Shell",
-          "owner": {
-            "login": "IainKay",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/798621?v=4",
-            "url": "https://github.com/IainKay"
-          },
-          "topics": [
-            "bash",
-            "cron",
-            "dram",
-            "email",
-            "humor",
-            "linux",
-            "meminfo",
-            "memory",
-            "monitoring",
-            "openai",
-            "parody",
-            "ram",
-            "ram-altman",
-            "sam-altman",
-            "sam-altman-openai",
-            "shell-script",
-            "sysadmin"
-          ],
-          "createdAt": "2026-11-05T16:16:41Z",
-          "pushedAt": "2026-11-06T15:58:11Z",
-          "updatedAt": "2026-12-03T20:03:07Z",
-          "license": "Unlicense"
         }
       ],
       "risers": [
@@ -77,9 +103,9 @@
           "fullName": "wrong-nebula/forma",
           "url": "https://github.com/wrong-nebula/forma",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-          "stars": 5161,
-          "forks": 415,
-          "openIssues": 67,
+          "stars": 7556,
+          "forks": 617,
+          "openIssues": 79,
           "language": "Rust",
           "owner": {
             "login": "wrong-nebula",
@@ -97,10 +123,10 @@
             "step"
           ],
           "createdAt": "2026-12-02T18:09:07Z",
-          "pushedAt": "2026-12-03T21:46:56Z",
-          "updatedAt": "2026-12-04T01:17:29Z",
+          "pushedAt": "2026-12-04T18:39:30Z",
+          "updatedAt": "2026-12-04T21:57:44Z",
           "license": "GPL-3.0",
-          "rankGain": 13
+          "rankGain": 24
         },
         {
           "id": 1449695486,
@@ -108,9 +134,9 @@
           "fullName": "gelenmedya/rustyfiles",
           "url": "https://github.com/gelenmedya/rustyfiles",
           "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-          "stars": 3365,
-          "forks": 204,
-          "openIssues": 179,
+          "stars": 3591,
+          "forks": 225,
+          "openIssues": 232,
           "language": "Rust",
           "owner": {
             "login": "gelenmedya",
@@ -140,10 +166,38 @@
             "windows-explorer"
           ],
           "createdAt": "2026-11-07T19:58:59Z",
-          "pushedAt": "2026-12-04T01:10:34Z",
-          "updatedAt": "2026-12-04T01:15:09Z",
+          "pushedAt": "2026-12-04T21:25:59Z",
+          "updatedAt": "2026-12-04T21:45:09Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 7
+        },
+        {
+          "id": 1460598165,
+          "name": "agy-powertools",
+          "fullName": "WhiteBr1ck/agy-powertools",
+          "url": "https://github.com/WhiteBr1ck/agy-powertools",
+          "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+          "stars": 4642,
+          "forks": 226,
+          "openIssues": 38,
+          "language": "JavaScript",
+          "owner": {
+            "login": "WhiteBr1ck",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/187858878?v=4",
+            "url": "https://github.com/WhiteBr1ck"
+          },
+          "topics": [
+            "antigravity",
+            "antigravity-plugin",
+            "codex",
+            "telemetry",
+            "ui-enhancement"
+          ],
+          "createdAt": "2026-11-16T21:35:31Z",
+          "pushedAt": "2026-12-04T13:15:14Z",
+          "updatedAt": "2026-12-04T19:46:50Z",
+          "license": "MIT",
+          "rankGain": 4
         },
         {
           "id": 1452008226,
@@ -151,9 +205,9 @@
           "fullName": "HolyArrs/HolyArrs",
           "url": "https://github.com/HolyArrs/HolyArrs",
           "description": "One self-hosted app for your shows, movies and music.",
-          "stars": 3221,
-          "forks": 222,
-          "openIssues": 162,
+          "stars": 3264,
+          "forks": 223,
+          "openIssues": 141,
           "language": "Go",
           "owner": {
             "login": "HolyArrs",
@@ -169,75 +223,53 @@
             "self-hosted"
           ],
           "createdAt": "2026-11-09T23:53:25Z",
-          "pushedAt": "2026-12-04T01:04:07Z",
-          "updatedAt": "2026-12-04T01:07:58Z",
+          "pushedAt": "2026-12-04T21:03:09Z",
+          "updatedAt": "2026-12-04T21:52:15Z",
           "license": "AGPL-3.0",
-          "rankGain": 3
+          "rankGain": 4
         },
         {
-          "id": 1451803034,
-          "name": "unslop-anything",
-          "fullName": "erkamyaman/unslop-anything",
-          "url": "https://github.com/erkamyaman/unslop-anything",
-          "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-          "stars": 2654,
-          "forks": 221,
-          "openIssues": 53,
-          "language": "JavaScript",
-          "owner": {
-            "login": "erkamyaman",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
-            "url": "https://github.com/erkamyaman"
-          },
-          "topics": [
-            "accessibility",
-            "agent-skills",
-            "agent-skills-tools",
-            "agents",
-            "agentskills",
-            "ai-slop",
-            "claude",
-            "claude-code",
-            "claude-skills",
-            "expo",
-            "flutter",
-            "frontend",
-            "ionic",
-            "jetpack-compose",
-            "mobile",
-            "react-native",
-            "swiftui",
-            "ui",
-            "ux",
-            "vibe-coding"
-          ],
-          "createdAt": "2026-11-09T19:42:33Z",
-          "pushedAt": "2026-12-03T19:24:15Z",
-          "updatedAt": "2026-12-04T01:15:33Z",
-          "license": "MIT",
-          "rankGain": 3
-        },
-        {
-          "id": 1474889702,
-          "name": "nvdriver",
-          "fullName": "QuixiAI/nvdriver",
-          "url": "https://github.com/QuixiAI/nvdriver",
-          "description": "暂无描述",
-          "stars": 6332,
-          "forks": 820,
-          "openIssues": 115,
+          "id": 1466635339,
+          "name": "fast-anything",
+          "fullName": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+          "stars": 6432,
+          "forks": 500,
+          "openIssues": 2,
           "language": "Rust",
           "owner": {
-            "login": "QuixiAI",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/155425657?v=4",
-            "url": "https://github.com/QuixiAI"
+            "login": "EL4CTEO",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
+            "url": "https://github.com/EL4CTEO"
           },
-          "topics": [],
-          "createdAt": "2026-11-27T20:42:34Z",
-          "pushedAt": "2026-12-04T01:16:01Z",
-          "updatedAt": "2026-12-04T01:14:49Z",
-          "license": "MIT",
-          "rankGain": 2
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "claude-code-plugin",
+            "codex",
+            "developer-tools",
+            "ffi",
+            "mcp",
+            "mcp-server",
+            "napi-rs",
+            "nodejs",
+            "optimization",
+            "performance",
+            "profiler",
+            "pyo3",
+            "python",
+            "rewrite-it-in-rust",
+            "ruby",
+            "rust",
+            "typescript"
+          ],
+          "createdAt": "2026-11-21T14:40:27Z",
+          "pushedAt": "2026-12-04T13:18:47Z",
+          "updatedAt": "2026-12-04T21:51:02Z",
+          "license": "Apache-2.0",
+          "rankGain": 3
         },
         {
           "id": 1453604719,
@@ -245,8 +277,8 @@
           "fullName": "Eynnzerr/TelemetryCleaner",
           "url": "https://github.com/Eynnzerr/TelemetryCleaner",
           "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
-          "stars": 5289,
-          "forks": 328,
+          "stars": 5676,
+          "forks": 367,
           "openIssues": 4,
           "language": "Kotlin",
           "owner": {
@@ -257,117 +289,41 @@
           "topics": [],
           "createdAt": "2026-11-11T06:25:10Z",
           "pushedAt": "2026-12-02T06:15:18Z",
-          "updatedAt": "2026-12-04T00:52:43Z",
+          "updatedAt": "2026-12-04T21:24:48Z",
           "license": "MIT",
-          "rankGain": 2
+          "rankGain": 3
         },
         {
-          "id": 1471624301,
-          "name": "opengame",
-          "fullName": "nexu-io/opengame",
-          "url": "https://github.com/nexu-io/opengame",
-          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-          "stars": 5214,
-          "forks": 791,
-          "openIssues": 113,
-          "language": "TypeScript",
-          "owner": {
-            "login": "nexu-io",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
-            "url": "https://github.com/nexu-io"
-          },
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-game-generator",
-            "claude-code",
-            "codex",
-            "deepseek",
-            "deepseek-harness",
-            "dsh",
-            "game-development",
-            "game-engine",
-            "indie-game",
-            "local-first",
-            "mcp",
-            "mini-games",
-            "playable-ads",
-            "threejs",
-            "unity",
-            "unreal-engine",
-            "vibe-coding",
-            "wechat-minigame"
-          ],
-          "createdAt": "2026-11-25T10:35:45Z",
-          "pushedAt": "2026-12-04T01:04:27Z",
-          "updatedAt": "2026-12-04T01:11:09Z",
-          "license": "Apache-2.0",
-          "rankGain": 2
-        },
-        {
-          "id": 1473500322,
-          "name": "f-ck_data_brokers",
-          "fullName": "gary23w/f-ck_data_brokers",
-          "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-          "stars": 4379,
-          "forks": 416,
-          "openIssues": 22,
-          "language": "Python",
-          "owner": {
-            "login": "gary23w",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/61893883?v=4",
-            "url": "https://github.com/gary23w"
-          },
-          "topics": [
-            "ccpa",
-            "cli",
-            "data-brokers",
-            "data-deletion",
-            "gdpr",
-            "lgpd",
-            "mcp",
-            "mcp-server",
-            "opt-out",
-            "personal-data",
-            "pipeda",
-            "privacy",
-            "privacy-tools",
-            "python"
-          ],
-          "createdAt": "2026-11-26T17:53:07Z",
-          "pushedAt": "2026-12-04T01:17:06Z",
-          "updatedAt": "2026-12-04T01:16:34Z",
-          "license": "MIT",
-          "rankGain": 2
-        },
-        {
-          "id": 1460598165,
-          "name": "agy-powertools",
-          "fullName": "WhiteBr1ck/agy-powertools",
-          "url": "https://github.com/WhiteBr1ck/agy-powertools",
-          "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-          "stars": 4325,
-          "forks": 202,
-          "openIssues": 19,
+          "id": 1460834967,
+          "name": "obsidian-prism",
+          "fullName": "RMvdesi/obsidian-prism",
+          "url": "https://github.com/RMvdesi/obsidian-prism",
+          "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+          "stars": 4504,
+          "forks": 216,
+          "openIssues": 46,
           "language": "JavaScript",
           "owner": {
-            "login": "WhiteBr1ck",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/187858878?v=4",
-            "url": "https://github.com/WhiteBr1ck"
+            "login": "RMvdesi",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/42763205?v=4",
+            "url": "https://github.com/RMvdesi"
           },
           "topics": [
             "antigravity",
-            "antigravity-plugin",
-            "codex",
-            "telemetry",
-            "ui-enhancement"
+            "desktop-customization",
+            "developer-tools",
+            "gplv3",
+            "optical-ui",
+            "spring-animation",
+            "theme",
+            "ui-theme",
+            "webgl2"
           ],
-          "createdAt": "2026-11-16T21:35:31Z",
-          "pushedAt": "2026-12-03T14:25:54Z",
-          "updatedAt": "2026-12-04T01:16:35Z",
-          "license": "MIT",
-          "rankGain": 2
+          "createdAt": "2026-11-17T02:50:21Z",
+          "pushedAt": "2026-12-04T15:42:41Z",
+          "updatedAt": "2026-12-04T21:53:40Z",
+          "license": "GPL-3.0",
+          "rankGain": 3
         },
         {
           "id": 1463683138,
@@ -375,9 +331,9 @@
           "fullName": "INK-Q/agy-fast",
           "url": "https://github.com/INK-Q/agy-fast",
           "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-          "stars": 3690,
-          "forks": 183,
-          "openIssues": 27,
+          "stars": 3986,
+          "forks": 202,
+          "openIssues": 29,
           "language": "TypeScript",
           "owner": {
             "login": "INK-Q",
@@ -408,9 +364,77 @@
           ],
           "createdAt": "2026-11-19T04:58:46Z",
           "pushedAt": "2026-12-01T10:05:33Z",
-          "updatedAt": "2026-12-04T01:11:54Z",
+          "updatedAt": "2026-12-04T21:56:56Z",
           "license": "MIT",
-          "rankGain": 2
+          "rankGain": 3
+        },
+        {
+          "id": 1450525814,
+          "name": "Arke",
+          "fullName": "Koimsurai/Arke",
+          "url": "https://github.com/Koimsurai/Arke",
+          "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+          "stars": 3725,
+          "forks": 192,
+          "openIssues": 235,
+          "language": "Rust",
+          "owner": {
+            "login": "Koimsurai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/132542914?v=4",
+            "url": "https://github.com/Koimsurai"
+          },
+          "topics": [
+            "file-explorer",
+            "file-manager",
+            "gpui",
+            "rust",
+            "windows",
+            "windows-11"
+          ],
+          "createdAt": "2026-11-08T17:57:47Z",
+          "pushedAt": "2026-12-04T18:36:40Z",
+          "updatedAt": "2026-12-04T21:55:35Z",
+          "license": "AGPL-3.0",
+          "rankGain": 3
+        },
+        {
+          "id": 1463963309,
+          "name": "neonclipping",
+          "fullName": "iamajmeena/neonclipping",
+          "url": "https://github.com/iamajmeena/neonclipping",
+          "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+          "stars": 3275,
+          "forks": 231,
+          "openIssues": 81,
+          "language": "Python",
+          "owner": {
+            "login": "iamajmeena",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/265551449?v=4",
+            "url": "https://github.com/iamajmeena"
+          },
+          "topics": [
+            "ai-video-clipper",
+            "clipping",
+            "faster-whisper",
+            "ffmpeg",
+            "gameplay-clipper",
+            "local-llm",
+            "ollama",
+            "open-source-video-editor",
+            "opusclip-alternative",
+            "shorts",
+            "twitch-clips",
+            "vertical-video",
+            "video",
+            "whisper",
+            "youtube-shorts-generator",
+            "yt-dlp"
+          ],
+          "createdAt": "2026-11-19T10:00:43Z",
+          "pushedAt": "2026-11-24T13:27:46Z",
+          "updatedAt": "2026-12-04T16:48:58Z",
+          "license": "AGPL-3.0",
+          "rankGain": 3
         }
       ],
       "dropped": [
@@ -441,6 +465,27 @@
           "license": "GPL-3.0"
         },
         {
+          "id": 1474889702,
+          "name": "nvdriver",
+          "fullName": "QuixiAI/nvdriver",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "description": "暂无描述",
+          "stars": 6130,
+          "forks": 802,
+          "openIssues": 89,
+          "language": "Rust",
+          "owner": {
+            "login": "QuixiAI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/155425657?v=4",
+            "url": "https://github.com/QuixiAI"
+          },
+          "topics": [],
+          "createdAt": "2026-11-27T20:42:34Z",
+          "pushedAt": "2026-12-03T14:10:50Z",
+          "updatedAt": "2026-12-03T16:25:07Z",
+          "license": "MIT"
+        },
+        {
           "id": 1469441675,
           "name": "mandy",
           "fullName": "ProjectLeonida/mandy",
@@ -466,13 +511,37 @@
     "activeWeek": {
       "newcomers": [
         {
+          "id": 1062897,
+          "name": "gitignore",
+          "fullName": "github/gitignore",
+          "url": "https://github.com/github/gitignore",
+          "description": "A collection of useful .gitignore templates",
+          "stars": 176506,
+          "forks": 81964,
+          "openIssues": 17,
+          "language": "Other",
+          "owner": {
+            "login": "github",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
+            "url": "https://github.com/github"
+          },
+          "topics": [
+            "git",
+            "gitignore"
+          ],
+          "createdAt": "2010-11-08T20:17:14Z",
+          "pushedAt": "2026-12-04T21:49:55Z",
+          "updatedAt": "2026-12-04T21:25:23Z",
+          "license": "CC0-1.0"
+        },
+        {
           "id": 770153867,
           "name": "MoneyPrinterTurbo",
           "fullName": "harry0703/MoneyPrinterTurbo",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
           "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-          "stars": 147463,
-          "forks": 23810,
+          "stars": 147559,
+          "forks": 23822,
           "openIssues": 87,
           "language": "Python",
           "owner": {
@@ -498,7 +567,7 @@
           ],
           "createdAt": "2024-03-11T02:57:34Z",
           "pushedAt": "2026-12-03T23:10:06Z",
-          "updatedAt": "2026-12-04T01:10:05Z",
+          "updatedAt": "2026-12-04T21:55:32Z",
           "license": "MIT"
         },
         {
@@ -507,9 +576,9 @@
           "fullName": "Shubhamsaboo/awesome-llm-apps",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-          "stars": 146776,
-          "forks": 21658,
-          "openIssues": 56,
+          "stars": 146881,
+          "forks": 21678,
+          "openIssues": 61,
           "language": "Python",
           "owner": {
             "login": "Shubhamsaboo",
@@ -523,48 +592,135 @@
             "rag"
           ],
           "createdAt": "2024-04-29T05:30:25Z",
-          "pushedAt": "2026-12-02T06:49:22Z",
-          "updatedAt": "2026-12-04T01:13:33Z",
+          "pushedAt": "2026-12-04T07:23:31Z",
+          "updatedAt": "2026-12-04T21:55:54Z",
           "license": "Apache-2.0"
-        },
-        {
-          "id": 157616880,
-          "name": "iptv",
-          "fullName": "iptv-org/iptv",
-          "url": "https://github.com/iptv-org/iptv",
-          "description": "Collection of publicly available IPTV channels from all over the world",
-          "stars": 145641,
-          "forks": 8700,
-          "openIssues": 199,
-          "language": "TypeScript",
-          "owner": {
-            "login": "iptv-org",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/55937028?v=4",
-            "url": "https://github.com/iptv-org"
-          },
-          "topics": [
-            "iptv",
-            "m3u",
-            "playlist",
-            "streams",
-            "tv"
-          ],
-          "createdAt": "2018-11-14T22:00:57Z",
-          "pushedAt": "2026-12-04T00:14:18Z",
-          "updatedAt": "2026-12-04T01:15:45Z",
-          "license": "Unlicense"
         }
       ],
       "risers": [
+        {
+          "id": 31792824,
+          "name": "flutter",
+          "fullName": "flutter/flutter",
+          "url": "https://github.com/flutter/flutter",
+          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+          "stars": 181602,
+          "forks": 31994,
+          "openIssues": 13697,
+          "language": "Dart",
+          "owner": {
+            "login": "flutter",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/14101776?v=4",
+            "url": "https://github.com/flutter"
+          },
+          "topics": [
+            "android",
+            "app-framework",
+            "cross-platform",
+            "dart",
+            "dart-platform",
+            "desktop",
+            "flutter",
+            "flutter-package",
+            "fuchsia",
+            "ios",
+            "linux-desktop",
+            "macos",
+            "material-design",
+            "mobile",
+            "mobile-development",
+            "skia",
+            "web",
+            "web-framework",
+            "windows"
+          ],
+          "createdAt": "2015-03-06T22:54:58Z",
+          "pushedAt": "2026-12-04T21:57:35Z",
+          "updatedAt": "2026-12-04T21:18:45Z",
+          "license": "BSD-3-Clause",
+          "rankGain": 2
+        },
+        {
+          "id": 574523116,
+          "name": "prompts.chat",
+          "fullName": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+          "stars": 179272,
+          "forks": 22797,
+          "openIssues": 100,
+          "language": "MDX",
+          "owner": {
+            "login": "f",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/196477?v=4",
+            "url": "https://github.com/f"
+          },
+          "topics": [
+            "ai",
+            "artificial-intelligence",
+            "awesome-list",
+            "chatgpt",
+            "chatgpt-prompts",
+            "claude",
+            "gemini",
+            "gpt",
+            "gpt-4",
+            "llm",
+            "machine-learning",
+            "nextjs",
+            "open-source",
+            "openai",
+            "prompt-engineering",
+            "prompts",
+            "prompts-chat",
+            "typescript"
+          ],
+          "createdAt": "2022-12-05T13:54:13Z",
+          "pushedAt": "2026-12-04T09:49:48Z",
+          "updatedAt": "2026-12-04T21:33:35Z",
+          "license": "NOASSERTION",
+          "rankGain": 2
+        },
+        {
+          "id": 721767116,
+          "name": "clash-verge-rev",
+          "fullName": "clash-verge-rev/clash-verge-rev",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+          "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+          "stars": 162500,
+          "forks": 11692,
+          "openIssues": 595,
+          "language": "TypeScript",
+          "owner": {
+            "login": "clash-verge-rev",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/152534467?v=4",
+            "url": "https://github.com/clash-verge-rev"
+          },
+          "topics": [
+            "clash",
+            "clash-meta",
+            "clash-verge",
+            "linux",
+            "mac",
+            "mihomo",
+            "tauri-app",
+            "windows"
+          ],
+          "createdAt": "2023-11-21T18:24:03Z",
+          "pushedAt": "2026-12-04T18:06:34Z",
+          "updatedAt": "2026-12-04T21:49:55Z",
+          "license": "GPL-3.0",
+          "rankGain": 2
+        },
         {
           "id": 1031912724,
           "name": "cc-switch",
           "fullName": "farion1231/cc-switch",
           "url": "https://github.com/farion1231/cc-switch",
           "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-          "stars": 159006,
-          "forks": 10380,
-          "openIssues": 759,
+          "stars": 159170,
+          "forks": 10390,
+          "openIssues": 723,
           "language": "Rust",
           "owner": {
             "login": "farion1231",
@@ -593,10 +749,10 @@
             "wsl-support"
           ],
           "createdAt": "2025-08-04T14:16:16Z",
-          "pushedAt": "2026-12-03T14:26:38Z",
-          "updatedAt": "2026-12-04T01:09:47Z",
+          "pushedAt": "2026-12-04T15:32:03Z",
+          "updatedAt": "2026-12-04T21:56:46Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 1106996539,
@@ -604,9 +760,9 @@
           "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "stars": 158228,
-          "forks": 16664,
-          "openIssues": 90,
+          "stars": 158740,
+          "forks": 16713,
+          "openIssues": 88,
           "language": "Python",
           "owner": {
             "login": "nextlevelbuilder",
@@ -635,10 +791,10 @@
             "windsurf-ai"
           ],
           "createdAt": "2025-11-30T11:36:31Z",
-          "pushedAt": "2026-12-03T10:09:42Z",
-          "updatedAt": "2026-12-04T01:17:12Z",
+          "pushedAt": "2026-12-04T16:04:38Z",
+          "updatedAt": "2026-12-04T21:56:54Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 937253475,
@@ -646,9 +802,9 @@
           "fullName": "anthropics/claude-code",
           "url": "https://github.com/anthropics/claude-code",
           "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-          "stars": 158021,
-          "forks": 25165,
-          "openIssues": 16057,
+          "stars": 158109,
+          "forks": 25181,
+          "openIssues": 16050,
           "language": "TypeScript",
           "owner": {
             "login": "anthropics",
@@ -657,10 +813,10 @@
           },
           "topics": [],
           "createdAt": "2025-02-22T17:41:21Z",
-          "pushedAt": "2026-12-03T23:13:49Z",
-          "updatedAt": "2026-12-04T00:38:24Z",
+          "pushedAt": "2026-12-04T21:25:46Z",
+          "updatedAt": "2026-12-04T21:56:39Z",
           "license": null,
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 599320067,
@@ -668,9 +824,9 @@
           "fullName": "langflow-ai/langflow",
           "url": "https://github.com/langflow-ai/langflow",
           "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-          "stars": 157090,
-          "forks": 10490,
-          "openIssues": 1414,
+          "stars": 157105,
+          "forks": 10498,
+          "openIssues": 1417,
           "language": "Python",
           "owner": {
             "login": "langflow-ai",
@@ -686,10 +842,10 @@
             "react-flow"
           ],
           "createdAt": "2023-02-08T22:28:03Z",
-          "pushedAt": "2026-12-04T00:50:05Z",
-          "updatedAt": "2026-12-04T01:09:19Z",
+          "pushedAt": "2026-12-04T21:13:12Z",
+          "updatedAt": "2026-12-04T21:56:37Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 1200597263,
@@ -697,9 +853,9 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 156708,
-          "forks": 15071,
-          "openIssues": 1761,
+          "stars": 157082,
+          "forks": 15106,
+          "openIssues": 1794,
           "language": "Python",
           "owner": {
             "login": "Graphify-Labs",
@@ -730,9 +886,9 @@
           ],
           "createdAt": "2026-04-03T15:49:07Z",
           "pushedAt": "2026-12-03T21:34:32Z",
-          "updatedAt": "2026-12-04T01:14:22Z",
+          "updatedAt": "2026-12-04T21:55:26Z",
           "license": "Apache-2.0",
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 111583593,
@@ -740,8 +896,8 @@
           "fullName": "Genymobile/scrcpy",
           "url": "https://github.com/Genymobile/scrcpy",
           "description": "Display and control your Android device",
-          "stars": 156497,
-          "forks": 14343,
+          "stars": 156577,
+          "forks": 14349,
           "openIssues": 2967,
           "language": "C",
           "owner": {
@@ -762,10 +918,10 @@
             "virtualdisplay"
           ],
           "createdAt": "2017-11-21T18:00:27Z",
-          "pushedAt": "2026-12-03T18:21:48Z",
-          "updatedAt": "2026-12-04T01:15:50Z",
+          "pushedAt": "2026-12-04T21:24:25Z",
+          "updatedAt": "2026-12-04T21:42:10Z",
           "license": "Apache-2.0",
-          "rankGain": 3
+          "rankGain": 2
         },
         {
           "id": 1183888342,
@@ -773,9 +929,9 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 154291,
-          "forks": 9896,
-          "openIssues": 10683,
+          "stars": 156360,
+          "forks": 10045,
+          "openIssues": 10896,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -805,112 +961,10 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-04T01:17:19Z",
-          "updatedAt": "2026-12-04T01:17:30Z",
+          "pushedAt": "2026-12-04T21:56:53Z",
+          "updatedAt": "2026-12-04T21:58:02Z",
           "license": "MIT",
-          "rankGain": 3
-        },
-        {
-          "id": 1042367133,
-          "name": "spec-kit",
-          "fullName": "github/spec-kit",
-          "url": "https://github.com/github/spec-kit",
-          "description": "💫 Toolkit to help you get started with SDD or any other process!",
-          "stars": 153691,
-          "forks": 13813,
-          "openIssues": 261,
-          "language": "Python",
-          "owner": {
-            "login": "github",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
-            "url": "https://github.com/github"
-          },
-          "topics": [
-            "ai",
-            "copilot",
-            "development",
-            "engineering",
-            "prd",
-            "spec",
-            "spec-driven"
-          ],
-          "createdAt": "2025-08-21T22:54:31Z",
-          "pushedAt": "2026-12-03T23:20:49Z",
-          "updatedAt": "2026-12-04T01:15:20Z",
-          "license": "MIT",
-          "rankGain": 3
-        },
-        {
-          "id": 552661142,
-          "name": "langchain",
-          "fullName": "langchain-ai/langchain",
-          "url": "https://github.com/langchain-ai/langchain",
-          "description": "The agent engineering platform.",
-          "stars": 150361,
-          "forks": 25228,
-          "openIssues": 812,
-          "language": "Python",
-          "owner": {
-            "login": "langchain-ai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/126733545?v=4",
-            "url": "https://github.com/langchain-ai"
-          },
-          "topics": [
-            "agents",
-            "ai",
-            "ai-agents",
-            "anthropic",
-            "chatgpt",
-            "deepagents",
-            "enterprise",
-            "framework",
-            "gemini",
-            "generative-ai",
-            "langchain",
-            "langgraph",
-            "llm",
-            "multiagent",
-            "open-source",
-            "openai",
-            "pydantic",
-            "python",
-            "rag",
-            "typescript"
-          ],
-          "createdAt": "2022-10-17T02:58:36Z",
-          "pushedAt": "2026-12-03T22:58:02Z",
-          "updatedAt": "2026-12-04T01:12:08Z",
-          "license": "MIT",
-          "rankGain": 3
-        },
-        {
-          "id": 589831718,
-          "name": "ComfyUI",
-          "fullName": "Comfy-Org/ComfyUI",
-          "url": "https://github.com/Comfy-Org/ComfyUI",
-          "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-          "stars": 149826,
-          "forks": 17927,
-          "openIssues": 5708,
-          "language": "Python",
-          "owner": {
-            "login": "Comfy-Org",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/166579949?v=4",
-            "url": "https://github.com/Comfy-Org"
-          },
-          "topics": [
-            "ai",
-            "comfy",
-            "comfyui",
-            "python",
-            "pytorch",
-            "stable-diffusion"
-          ],
-          "createdAt": "2023-01-17T03:15:56Z",
-          "pushedAt": "2026-12-04T01:13:57Z",
-          "updatedAt": "2026-12-04T01:10:01Z",
-          "license": "GPL-3.0",
-          "rankGain": 3
+          "rankGain": 2
         }
       ],
       "dropped": [
@@ -1009,7 +1063,97 @@
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 909213664,
+          "name": "TradingAgents",
+          "fullName": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "description": "TradingAgents: Towards Agentic Finance Research",
+          "stars": 125042,
+          "forks": 23899,
+          "openIssues": 159,
+          "language": "TypeScript",
+          "owner": {
+            "login": "TauricResearch",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/192884433?v=4",
+            "url": "https://github.com/TauricResearch"
+          },
+          "topics": [
+            "agent",
+            "finance",
+            "llm",
+            "multiagent",
+            "trading"
+          ],
+          "createdAt": "2024-12-28T03:31:08Z",
+          "pushedAt": "2026-12-04T19:03:17Z",
+          "updatedAt": "2026-12-04T21:56:50Z",
+          "license": "Apache-2.0",
+          "rankGain": 2
+        },
+        {
+          "id": 1097346685,
+          "name": "impeccable",
+          "fullName": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "stars": 122029,
+          "forks": 7390,
+          "openIssues": 70,
+          "language": "Rust",
+          "owner": {
+            "login": "pbakaus",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
+            "url": "https://github.com/pbakaus"
+          },
+          "topics": [
+            "agent-skills",
+            "ai",
+            "anti-slop",
+            "design",
+            "slop"
+          ],
+          "createdAt": "2025-11-16T01:52:04Z",
+          "pushedAt": "2026-12-04T21:57:43Z",
+          "updatedAt": "2026-12-04T21:52:15Z",
+          "license": "Apache-2.0",
+          "rankGain": 1
+        },
+        {
+          "id": 1385896447,
+          "name": "dsh-our-free-model",
+          "fullName": "Ebony-Vinyl/dsh-our-free-model",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+          "stars": 94187,
+          "forks": 2682,
+          "openIssues": 140,
+          "language": "JavaScript",
+          "owner": {
+            "login": "Ebony-Vinyl",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/245557608?v=4",
+            "url": "https://github.com/Ebony-Vinyl"
+          },
+          "topics": [
+            "ai-agents",
+            "deepseek",
+            "deepseek-harness",
+            "developer-tools",
+            "dsh",
+            "dsh-plugin",
+            "free-model",
+            "llm",
+            "model-provider",
+            "openai-compatible"
+          ],
+          "createdAt": "2026-09-24T16:17:19Z",
+          "pushedAt": "2026-12-04T14:20:13Z",
+          "updatedAt": "2026-12-04T21:57:21Z",
+          "license": "NOASSERTION",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "secTraffic": {
@@ -1027,14 +1171,14 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "breakout": {
       "total": 50,
-      "newcomers": 2,
+      "newcomers": 3,
       "risers": 10,
-      "dropped": 2
+      "dropped": 3
     },
     "activeWeek": {
       "total": 50,
@@ -1045,7 +1189,7 @@
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 3,
       "dropped": 0
     },
     "secTraffic": {
