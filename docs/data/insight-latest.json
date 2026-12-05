@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:10:34.794Z",
+  "generatedAt": "2026-12-05T21:51:30.365Z",
   "date": "2026-12-05",
   "categories": {
     "allTime": {
@@ -11,8 +11,8 @@
           "fullName": "deepseek-ai/deepseek-harness",
           "url": "https://github.com/deepseek-ai/deepseek-harness",
           "description": "DeepSeek Harness: Everything is a Plugin.",
-          "stars": 291072,
-          "forks": 36521,
+          "stars": 291258,
+          "forks": 36554,
           "openIssues": 0,
           "language": "TypeScript",
           "owner": {
@@ -27,8 +27,8 @@
             "dsh-plugin"
           ],
           "createdAt": "2026-08-13T11:56:32Z",
-          "pushedAt": "2026-11-28T12:36:09Z",
-          "updatedAt": "2026-12-05T08:05:05Z",
+          "pushedAt": "2026-12-05T14:05:59Z",
+          "updatedAt": "2026-12-05T21:39:26Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -38,8 +38,8 @@
           "fullName": "ossu/computer-science",
           "url": "https://github.com/ossu/computer-science",
           "description": "🎓 Path to a free self-taught education in Computer Science!",
-          "stars": 212211,
-          "forks": 26330,
+          "stars": 212251,
+          "forks": 26333,
           "openIssues": 35,
           "language": "HTML",
           "owner": {
@@ -55,7 +55,7 @@
           ],
           "createdAt": "2014-05-04T00:18:39Z",
           "pushedAt": "2026-11-09T06:27:27Z",
-          "updatedAt": "2026-12-05T08:00:37Z",
+          "updatedAt": "2026-12-05T21:01:49Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -65,14 +65,35 @@
     "breakout": {
       "newcomers": [
         {
+          "id": 1461522454,
+          "name": "WinRust",
+          "fullName": "Lemxy/WinRust",
+          "url": "https://github.com/Lemxy/WinRust",
+          "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+          "stars": 2601,
+          "forks": 158,
+          "openIssues": 66,
+          "language": "Rust",
+          "owner": {
+            "login": "Lemxy",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/183076981?v=4",
+            "url": "https://github.com/Lemxy"
+          },
+          "topics": [],
+          "createdAt": "2026-11-17T14:27:06Z",
+          "pushedAt": "2026-12-03T16:52:28Z",
+          "updatedAt": "2026-12-05T21:45:01Z",
+          "license": "Apache-2.0"
+        },
+        {
           "id": 1475466497,
           "name": "Reims-Go",
           "fullName": "Nwflower/Reims-Go",
           "url": "https://github.com/Nwflower/Reims-Go",
           "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-          "stars": 2395,
-          "forks": 208,
-          "openIssues": 41,
+          "stars": 2529,
+          "forks": 214,
+          "openIssues": 46,
           "language": "Go",
           "owner": {
             "login": "Nwflower",
@@ -92,60 +113,37 @@
             "windows"
           ],
           "createdAt": "2026-11-28T10:38:22Z",
-          "pushedAt": "2026-12-05T07:52:19Z",
-          "updatedAt": "2026-12-05T08:07:39Z",
+          "pushedAt": "2026-12-05T16:54:13Z",
+          "updatedAt": "2026-12-05T21:45:07Z",
           "license": "Apache-2.0"
         },
         {
-          "id": 1455347876,
-          "name": "peanuts-native",
-          "fullName": "igawa6/peanuts-native",
-          "url": "https://github.com/igawa6/peanuts-native",
-          "description": "暂无描述",
-          "stars": 2282,
-          "forks": 254,
-          "openIssues": 719,
-          "language": "C",
+          "id": 1461163610,
+          "name": "FreeHand",
+          "fullName": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+          "stars": 2444,
+          "forks": 187,
+          "openIssues": 69,
+          "language": "Python",
           "owner": {
-            "login": "igawa6",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/99118851?v=4",
-            "url": "https://github.com/igawa6"
-          },
-          "topics": [],
-          "createdAt": "2026-11-12T13:35:31Z",
-          "pushedAt": "2026-12-04T08:01:05Z",
-          "updatedAt": "2026-12-05T08:07:31Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1467880545,
-          "name": "Stream-Tube-Desktop",
-          "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-          "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-          "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-          "stars": 2251,
-          "forks": 237,
-          "openIssues": 116,
-          "language": "Rust",
-          "owner": {
-            "login": "Avaneesh-Inamdar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/104128879?v=4",
-            "url": "https://github.com/Avaneesh-Inamdar"
+            "login": "microsoft",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+            "url": "https://github.com/microsoft"
           },
           "topics": [
-            "dearrow",
-            "desktop-app",
-            "gpui",
-            "mpv",
-            "rust",
-            "sponsorblock",
-            "windows",
-            "youtube",
-            "youtube-client"
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent",
+            "llm-agents",
+            "terminal-agent"
           ],
-          "createdAt": "2026-11-22T18:50:17Z",
-          "pushedAt": "2026-12-03T17:33:30Z",
-          "updatedAt": "2026-12-05T07:54:20Z",
+          "createdAt": "2026-11-17T09:07:41Z",
+          "pushedAt": "2026-12-05T19:52:08Z",
+          "updatedAt": "2026-12-05T21:48:28Z",
           "license": "MIT"
         }
       ],
@@ -156,9 +154,9 @@
           "fullName": "mxhm11cr/WSM",
           "url": "https://github.com/mxhm11cr/WSM",
           "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-          "stars": 3391,
-          "forks": 211,
-          "openIssues": 37,
+          "stars": 3681,
+          "forks": 227,
+          "openIssues": 33,
           "language": "C++",
           "owner": {
             "login": "mxhm11cr",
@@ -167,10 +165,32 @@
           },
           "topics": [],
           "createdAt": "2026-12-02T08:36:55Z",
-          "pushedAt": "2026-12-04T15:47:57Z",
-          "updatedAt": "2026-12-05T08:07:01Z",
+          "pushedAt": "2026-12-05T15:07:12Z",
+          "updatedAt": "2026-12-05T21:50:36Z",
           "license": null,
-          "rankGain": 9
+          "rankGain": 12
+        },
+        {
+          "id": 1455066549,
+          "name": "freebie-radar",
+          "fullName": "ZiChuanLan/freebie-radar",
+          "url": "https://github.com/ZiChuanLan/freebie-radar",
+          "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+          "stars": 4176,
+          "forks": 591,
+          "openIssues": 0,
+          "language": "TypeScript",
+          "owner": {
+            "login": "ZiChuanLan",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/139305401?v=4",
+            "url": "https://github.com/ZiChuanLan"
+          },
+          "topics": [],
+          "createdAt": "2026-11-12T09:08:11Z",
+          "pushedAt": "2026-12-05T11:28:34Z",
+          "updatedAt": "2026-12-05T21:26:23Z",
+          "license": "MIT",
+          "rankGain": 3
         },
         {
           "id": 1452008226,
@@ -178,9 +198,9 @@
           "fullName": "HolyArrs/HolyArrs",
           "url": "https://github.com/HolyArrs/HolyArrs",
           "description": "One self-hosted app for your shows, movies and music.",
-          "stars": 3314,
-          "forks": 226,
-          "openIssues": 146,
+          "stars": 3374,
+          "forks": 228,
+          "openIssues": 150,
           "language": "Go",
           "owner": {
             "login": "HolyArrs",
@@ -196,136 +216,10 @@
             "self-hosted"
           ],
           "createdAt": "2026-11-09T23:53:25Z",
-          "pushedAt": "2026-12-05T08:09:48Z",
-          "updatedAt": "2026-12-05T08:07:23Z",
+          "pushedAt": "2026-12-05T20:34:03Z",
+          "updatedAt": "2026-12-05T21:43:27Z",
           "license": "AGPL-3.0",
           "rankGain": 3
-        },
-        {
-          "id": 1456590729,
-          "name": "openset-llm",
-          "fullName": "opensetlabs/openset-llm",
-          "url": "https://github.com/opensetlabs/openset-llm",
-          "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-          "stars": 3446,
-          "forks": 378,
-          "openIssues": 40,
-          "language": "Python",
-          "owner": {
-            "login": "opensetlabs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355911895?v=4",
-            "url": "https://github.com/opensetlabs"
-          },
-          "topics": [
-            "ai",
-            "avx512",
-            "cpu-inference",
-            "edge-ai",
-            "gguf",
-            "inference-engine",
-            "llama-cpp",
-            "llm",
-            "llm-inference",
-            "local-ai",
-            "local-llm",
-            "no-gpu",
-            "on-device-ai",
-            "openai-api",
-            "openai-compatible",
-            "quantization",
-            "qwen",
-            "self-hosted",
-            "speculative-decoding",
-            "ternary"
-          ],
-          "createdAt": "2026-11-13T12:45:59Z",
-          "pushedAt": "2026-12-04T04:32:12Z",
-          "updatedAt": "2026-12-05T07:33:56Z",
-          "license": "MIT",
-          "rankGain": 2
-        },
-        {
-          "id": 1449421218,
-          "name": "Kernarium",
-          "fullName": "imxieyi/Kernarium",
-          "url": "https://github.com/imxieyi/Kernarium",
-          "description": "Run real Linux kernel natively on iOS",
-          "stars": 3393,
-          "forks": 362,
-          "openIssues": 13,
-          "language": "C++",
-          "owner": {
-            "login": "imxieyi",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/20365903?v=4",
-            "url": "https://github.com/imxieyi"
-          },
-          "topics": [
-            "android",
-            "emulator",
-            "ios",
-            "linux",
-            "linux-kernel",
-            "user-mode-linux",
-            "virtualization"
-          ],
-          "createdAt": "2026-11-07T14:15:03Z",
-          "pushedAt": "2026-12-01T15:02:32Z",
-          "updatedAt": "2026-12-05T06:50:43Z",
-          "license": "GPL-2.0",
-          "rankGain": 2
-        },
-        {
-          "id": 1448515937,
-          "name": "pinky",
-          "fullName": "DIYgod/pinky",
-          "url": "https://github.com/DIYgod/pinky",
-          "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-          "stars": 3041,
-          "forks": 324,
-          "openIssues": 23,
-          "language": "Go",
-          "owner": {
-            "login": "DIYgod",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/8266075?v=4",
-            "url": "https://github.com/DIYgod"
-          },
-          "topics": [
-            "ai-agent",
-            "android",
-            "claude-code",
-            "ios",
-            "iphone",
-            "mcp",
-            "mcp-server",
-            "phone-automation"
-          ],
-          "createdAt": "2026-11-06T16:53:14Z",
-          "pushedAt": "2026-12-05T05:37:32Z",
-          "updatedAt": "2026-12-05T06:43:20Z",
-          "license": "Apache-2.0",
-          "rankGain": 2
-        },
-        {
-          "id": 1466035287,
-          "name": "papercraft",
-          "fullName": "xikhar/papercraft",
-          "url": "https://github.com/xikhar/papercraft",
-          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-          "stars": 2936,
-          "forks": 273,
-          "openIssues": 8,
-          "language": "JavaScript",
-          "owner": {
-            "login": "xikhar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-            "url": "https://github.com/xikhar"
-          },
-          "topics": [],
-          "createdAt": "2026-11-21T00:29:56Z",
-          "pushedAt": "2026-11-28T00:04:30Z",
-          "updatedAt": "2026-12-05T07:48:14Z",
-          "license": "MIT",
-          "rankGain": 2
         },
         {
           "id": 1451803034,
@@ -333,9 +227,9 @@
           "fullName": "erkamyaman/unslop-anything",
           "url": "https://github.com/erkamyaman/unslop-anything",
           "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-          "stars": 2927,
-          "forks": 257,
-          "openIssues": 31,
+          "stars": 3047,
+          "forks": 274,
+          "openIssues": 53,
           "language": "JavaScript",
           "owner": {
             "login": "erkamyaman",
@@ -365,61 +259,10 @@
             "vibe-coding"
           ],
           "createdAt": "2026-11-09T19:42:33Z",
-          "pushedAt": "2026-12-04T23:57:59Z",
-          "updatedAt": "2026-12-05T08:08:51Z",
+          "pushedAt": "2026-12-05T21:44:50Z",
+          "updatedAt": "2026-12-05T21:19:59Z",
           "license": "MIT",
-          "rankGain": 2
-        },
-        {
-          "id": 1471167766,
-          "name": "Unlimited-SVG",
-          "fullName": "baidu/Unlimited-SVG",
-          "url": "https://github.com/baidu/Unlimited-SVG",
-          "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-          "stars": 2870,
-          "forks": 230,
-          "openIssues": 24,
-          "language": "Python",
-          "owner": {
-            "login": "baidu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
-            "url": "https://github.com/baidu"
-          },
-          "topics": [],
-          "createdAt": "2026-11-25T03:33:15Z",
-          "pushedAt": "2026-12-01T10:10:38Z",
-          "updatedAt": "2026-12-05T08:09:46Z",
-          "license": "MIT",
-          "rankGain": 2
-        },
-        {
-          "id": 1457362196,
-          "name": "mdldm-maitian",
-          "fullName": "CzzzzzzJ/mdldm-maitian",
-          "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
-          "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
-          "stars": 2728,
-          "forks": 659,
-          "openIssues": 2,
-          "language": "JavaScript",
-          "owner": {
-            "login": "CzzzzzzJ",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/110924215?v=4",
-            "url": "https://github.com/CzzzzzzJ"
-          },
-          "topics": [
-            "automation",
-            "chrome-extension",
-            "creator-tools",
-            "dashboard",
-            "feishu",
-            "social-media"
-          ],
-          "createdAt": "2026-11-14T03:59:22Z",
-          "pushedAt": "2026-12-04T06:51:57Z",
-          "updatedAt": "2026-12-05T07:35:56Z",
-          "license": "MIT",
-          "rankGain": 2
+          "rankGain": 3
         },
         {
           "id": 1466700014,
@@ -427,8 +270,8 @@
           "fullName": "qianyiai/KuroCat",
           "url": "https://github.com/qianyiai/KuroCat",
           "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-          "stars": 2713,
-          "forks": 377,
+          "stars": 2843,
+          "forks": 380,
           "openIssues": 87,
           "language": "Rust",
           "owner": {
@@ -460,9 +303,144 @@
           ],
           "createdAt": "2026-11-21T15:49:31Z",
           "pushedAt": "2026-12-04T14:44:00Z",
-          "updatedAt": "2026-12-05T08:06:12Z",
+          "updatedAt": "2026-12-05T20:38:30Z",
+          "license": "MIT",
+          "rankGain": 3
+        },
+        {
+          "id": 1481116531,
+          "name": "forma",
+          "fullName": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+          "stars": 9572,
+          "forks": 770,
+          "openIssues": 131,
+          "language": "Rust",
+          "owner": {
+            "login": "wrong-nebula",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+            "url": "https://github.com/wrong-nebula"
+          },
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "createdAt": "2026-12-02T18:09:07Z",
+          "pushedAt": "2026-12-05T18:21:20Z",
+          "updatedAt": "2026-12-05T21:50:41Z",
+          "license": "GPL-3.0",
+          "rankGain": 2
+        },
+        {
+          "id": 1468649172,
+          "name": "100x-engineer-skill",
+          "fullName": "DeadInternetStudios/100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+          "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+          "stars": 4473,
+          "forks": 421,
+          "openIssues": 2,
+          "language": "JavaScript",
+          "owner": {
+            "login": "DeadInternetStudios",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+            "url": "https://github.com/DeadInternetStudios"
+          },
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "cursor",
+            "formal-verification"
+          ],
+          "createdAt": "2026-11-23T11:06:07Z",
+          "pushedAt": "2026-12-05T14:28:44Z",
+          "updatedAt": "2026-12-05T20:58:24Z",
           "license": "MIT",
           "rankGain": 2
+        },
+        {
+          "id": 1448515937,
+          "name": "pinky",
+          "fullName": "DIYgod/pinky",
+          "url": "https://github.com/DIYgod/pinky",
+          "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+          "stars": 3070,
+          "forks": 333,
+          "openIssues": 22,
+          "language": "Go",
+          "owner": {
+            "login": "DIYgod",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/8266075?v=4",
+            "url": "https://github.com/DIYgod"
+          },
+          "topics": [
+            "ai-agent",
+            "android",
+            "claude-code",
+            "ios",
+            "iphone",
+            "mcp",
+            "mcp-server",
+            "phone-automation"
+          ],
+          "createdAt": "2026-11-06T16:53:14Z",
+          "pushedAt": "2026-12-05T20:26:24Z",
+          "updatedAt": "2026-12-05T20:42:10Z",
+          "license": "Apache-2.0",
+          "rankGain": 2
+        },
+        {
+          "id": 1471167766,
+          "name": "Unlimited-SVG",
+          "fullName": "baidu/Unlimited-SVG",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+          "stars": 2949,
+          "forks": 231,
+          "openIssues": 24,
+          "language": "Python",
+          "owner": {
+            "login": "baidu",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
+            "url": "https://github.com/baidu"
+          },
+          "topics": [],
+          "createdAt": "2026-11-25T03:33:15Z",
+          "pushedAt": "2026-12-01T10:10:38Z",
+          "updatedAt": "2026-12-05T21:21:00Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1465281397,
+          "name": "xnulinux",
+          "fullName": "AFK-surf/xnulinux",
+          "url": "https://github.com/AFK-surf/xnulinux",
+          "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+          "stars": 5709,
+          "forks": 336,
+          "openIssues": 57,
+          "language": "C",
+          "owner": {
+            "login": "AFK-surf",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/221804798?v=4",
+            "url": "https://github.com/AFK-surf"
+          },
+          "topics": [],
+          "createdAt": "2026-11-20T10:18:31Z",
+          "pushedAt": "2026-12-05T17:40:19Z",
+          "updatedAt": "2026-12-05T21:49:28Z",
+          "license": "NOASSERTION",
+          "rankGain": 1
         }
       ],
       "dropped": [
@@ -539,8 +517,8 @@
           "fullName": "Snailclimb/JavaGuide",
           "url": "https://github.com/Snailclimb/JavaGuide",
           "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-          "stars": 159783,
-          "forks": 46081,
+          "stars": 159793,
+          "forks": 46080,
           "openIssues": 24,
           "language": "JavaScript",
           "owner": {
@@ -565,71 +543,121 @@
           ],
           "createdAt": "2018-05-07T13:27:00Z",
           "pushedAt": "2026-12-05T07:39:30Z",
-          "updatedAt": "2026-12-05T08:04:30Z",
+          "updatedAt": "2026-12-05T17:53:24Z",
           "license": "Apache-2.0"
-        },
-        {
-          "id": 157616880,
-          "name": "iptv",
-          "fullName": "iptv-org/iptv",
-          "url": "https://github.com/iptv-org/iptv",
-          "description": "Collection of publicly available IPTV channels from all over the world",
-          "stars": 145754,
-          "forks": 8708,
-          "openIssues": 144,
-          "language": "TypeScript",
-          "owner": {
-            "login": "iptv-org",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/55937028?v=4",
-            "url": "https://github.com/iptv-org"
-          },
-          "topics": [
-            "iptv",
-            "m3u",
-            "playlist",
-            "streams",
-            "tv"
-          ],
-          "createdAt": "2018-11-14T22:00:57Z",
-          "pushedAt": "2026-12-05T00:11:06Z",
-          "updatedAt": "2026-12-05T07:57:16Z",
-          "license": "Unlicense"
-        },
-        {
-          "id": 32484381,
-          "name": "free-for-dev",
-          "fullName": "ripienaar/free-for-dev",
-          "url": "https://github.com/ripienaar/free-for-dev",
-          "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-          "stars": 144823,
-          "forks": 15689,
-          "openIssues": 14,
-          "language": "HTML",
-          "owner": {
-            "login": "ripienaar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/82342?v=4",
-            "url": "https://github.com/ripienaar"
-          },
-          "topics": [
-            "awesome-list",
-            "free-for-developers"
-          ],
-          "createdAt": "2015-03-18T21:06:26Z",
-          "pushedAt": "2026-12-04T09:45:17Z",
-          "updatedAt": "2026-12-05T07:46:35Z",
-          "license": null
         }
       ],
       "risers": [
+        {
+          "id": 1183888342,
+          "name": "orca",
+          "fullName": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 158133,
+          "forks": 10190,
+          "openIssues": 11108,
+          "language": "TypeScript",
+          "owner": {
+            "login": "stablyai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+            "url": "https://github.com/stablyai"
+          },
+          "topics": [
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "muse",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "createdAt": "2026-03-17T03:28:57Z",
+          "pushedAt": "2026-12-05T21:50:27Z",
+          "updatedAt": "2026-12-05T21:50:57Z",
+          "license": "MIT",
+          "rankGain": 3
+        },
+        {
+          "id": 1333065091,
+          "name": "deepseek-harness",
+          "fullName": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "DeepSeek Harness: Everything is a Plugin.",
+          "stars": 291258,
+          "forks": 36554,
+          "openIssues": 0,
+          "language": "TypeScript",
+          "owner": {
+            "login": "deepseek-ai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/148330874?v=4",
+            "url": "https://github.com/deepseek-ai"
+          },
+          "topics": [
+            "ai-agents",
+            "cordis",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "createdAt": "2026-08-13T11:56:32Z",
+          "pushedAt": "2026-12-05T14:05:59Z",
+          "updatedAt": "2026-12-05T21:39:26Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1136590548,
+          "name": "ECC",
+          "fullName": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "stars": 317082,
+          "forks": 46450,
+          "openIssues": 291,
+          "language": "JavaScript",
+          "owner": {
+            "login": "affaan-m",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?v=4",
+            "url": "https://github.com/affaan-m"
+          },
+          "topics": [
+            "ai-agents",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "developer-tools",
+            "llm",
+            "mcp",
+            "productivity"
+          ],
+          "createdAt": "2026-01-18T00:51:51Z",
+          "pushedAt": "2026-12-01T22:33:12Z",
+          "updatedAt": "2026-12-05T21:50:28Z",
+          "license": "MIT",
+          "rankGain": 1
+        },
         {
           "id": 1024554267,
           "name": "hermes-agent",
           "fullName": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
-          "stars": 268415,
-          "forks": 61165,
-          "openIssues": 54347,
+          "stars": 268547,
+          "forks": 61213,
+          "openIssues": 54300,
           "language": "Python",
           "owner": {
             "login": "NousResearch",
@@ -652,10 +680,10 @@
             "openai"
           ],
           "createdAt": "2025-07-22T22:22:28Z",
-          "pushedAt": "2026-12-05T08:09:27Z",
-          "updatedAt": "2026-12-05T07:58:58Z",
+          "pushedAt": "2026-12-05T21:48:46Z",
+          "updatedAt": "2026-12-05T21:47:21Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 2325298,
@@ -663,8 +691,8 @@
           "fullName": "torvalds/linux",
           "url": "https://github.com/torvalds/linux",
           "description": "Linux kernel source tree",
-          "stars": 257149,
-          "forks": 67019,
+          "stars": 257210,
+          "forks": 67079,
           "openIssues": 3,
           "language": "C",
           "owner": {
@@ -674,10 +702,10 @@
           },
           "topics": [],
           "createdAt": "2011-09-04T22:48:12Z",
-          "pushedAt": "2026-12-05T04:20:24Z",
-          "updatedAt": "2026-12-05T08:00:29Z",
+          "pushedAt": "2026-12-05T21:14:19Z",
+          "updatedAt": "2026-12-05T21:51:24Z",
           "license": "NOASSERTION",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 10270250,
@@ -685,9 +713,9 @@
           "fullName": "react/react",
           "url": "https://github.com/react/react",
           "description": "The library for web and native user interfaces.",
-          "stars": 252414,
-          "forks": 51991,
-          "openIssues": 1688,
+          "stars": 252429,
+          "forks": 52038,
+          "openIssues": 1710,
           "language": "JavaScript",
           "owner": {
             "login": "react",
@@ -703,10 +731,10 @@
             "ui"
           ],
           "createdAt": "2013-05-24T16:15:54Z",
-          "pushedAt": "2026-12-05T06:32:48Z",
-          "updatedAt": "2026-12-05T07:57:49Z",
+          "pushedAt": "2026-12-05T17:21:29Z",
+          "updatedAt": "2026-12-05T21:26:35Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 975734319,
@@ -714,9 +742,9 @@
           "fullName": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "description": "The open source coding agent.",
-          "stars": 231117,
-          "forks": 31583,
-          "openIssues": 4141,
+          "stars": 231242,
+          "forks": 31620,
+          "openIssues": 4193,
           "language": "TypeScript",
           "owner": {
             "login": "anomalyco",
@@ -725,10 +753,10 @@
           },
           "topics": [],
           "createdAt": "2025-04-30T20:08:00Z",
-          "pushedAt": "2026-12-05T08:09:30Z",
-          "updatedAt": "2026-12-05T07:53:02Z",
+          "pushedAt": "2026-12-05T21:48:27Z",
+          "updatedAt": "2026-12-05T21:48:09Z",
           "license": "MIT",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 787076358,
@@ -736,9 +764,9 @@
           "fullName": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "stars": 216943,
-          "forks": 11631,
-          "openIssues": 879,
+          "stars": 217205,
+          "forks": 11641,
+          "openIssues": 883,
           "language": "TypeScript",
           "owner": {
             "login": "firecrawl",
@@ -767,10 +795,10 @@
             "webscraping"
           ],
           "createdAt": "2024-04-15T21:02:29Z",
-          "pushedAt": "2026-12-05T03:03:06Z",
-          "updatedAt": "2026-12-05T08:08:15Z",
+          "pushedAt": "2026-12-05T19:57:41Z",
+          "updatedAt": "2026-12-05T21:49:02Z",
           "license": "AGPL-3.0",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 193215554,
@@ -778,9 +806,9 @@
           "fullName": "n8n-io/n8n",
           "url": "https://github.com/n8n-io/n8n",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "stars": 213138,
-          "forks": 61754,
-          "openIssues": 1322,
+          "stars": 213196,
+          "forks": 61756,
+          "openIssues": 1326,
           "language": "TypeScript",
           "owner": {
             "login": "n8n-io",
@@ -810,10 +838,10 @@
             "workflow-automation"
           ],
           "createdAt": "2019-06-22T09:24:21Z",
-          "pushedAt": "2026-12-05T03:15:02Z",
-          "updatedAt": "2026-12-05T07:56:26Z",
+          "pushedAt": "2026-12-05T19:13:37Z",
+          "updatedAt": "2026-12-05T21:04:39Z",
           "license": "NOASSERTION",
-          "rankGain": 3
+          "rankGain": 1
         },
         {
           "id": 307260205,
@@ -821,9 +849,9 @@
           "fullName": "yt-dlp/yt-dlp",
           "url": "https://github.com/yt-dlp/yt-dlp",
           "description": "A feature-rich command-line audio/video downloader",
-          "stars": 212985,
-          "forks": 18909,
-          "openIssues": 2767,
+          "stars": 213161,
+          "forks": 18929,
+          "openIssues": 2762,
           "language": "Python",
           "owner": {
             "login": "yt-dlp",
@@ -840,126 +868,13 @@
             "yt-dlp"
           ],
           "createdAt": "2020-10-26T04:22:55Z",
-          "pushedAt": "2026-12-05T06:51:48Z",
-          "updatedAt": "2026-12-05T08:07:29Z",
+          "pushedAt": "2026-12-05T21:43:25Z",
+          "updatedAt": "2026-12-05T21:46:21Z",
           "license": "Unlicense",
-          "rankGain": 3
-        },
-        {
-          "id": 1061953414,
-          "name": "skills",
-          "fullName": "anthropics/skills",
-          "url": "https://github.com/anthropics/skills",
-          "description": "Public repository for Agent Skills",
-          "stars": 204503,
-          "forks": 23966,
-          "openIssues": 1603,
-          "language": "Python",
-          "owner": {
-            "login": "anthropics",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
-            "url": "https://github.com/anthropics"
-          },
-          "topics": [
-            "agent-skills"
-          ],
-          "createdAt": "2025-09-22T15:53:31Z",
-          "pushedAt": "2026-12-04T17:29:03Z",
-          "updatedAt": "2026-12-05T08:06:13Z",
-          "license": null,
-          "rankGain": 3
-        },
-        {
-          "id": 45717250,
-          "name": "tensorflow",
-          "fullName": "tensorflow/tensorflow",
-          "url": "https://github.com/tensorflow/tensorflow",
-          "description": "An Open Source Machine Learning Framework for Everyone",
-          "stars": 201378,
-          "forks": 77305,
-          "openIssues": 3469,
-          "language": "C++",
-          "owner": {
-            "login": "tensorflow",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/15658638?v=4",
-            "url": "https://github.com/tensorflow"
-          },
-          "topics": [
-            "deep-learning",
-            "deep-neural-networks",
-            "distributed",
-            "machine-learning",
-            "ml",
-            "neural-network",
-            "python",
-            "tensorflow"
-          ],
-          "createdAt": "2015-11-07T01:19:20Z",
-          "pushedAt": "2026-12-05T08:01:15Z",
-          "updatedAt": "2026-12-05T08:05:50Z",
-          "license": "Apache-2.0",
-          "rankGain": 3
-        },
-        {
-          "id": 888092115,
-          "name": "markitdown",
-          "fullName": "microsoft/markitdown",
-          "url": "https://github.com/microsoft/markitdown",
-          "description": "Python tool for converting files and office documents to Markdown.",
-          "stars": 199841,
-          "forks": 15229,
-          "openIssues": 866,
-          "language": "Python",
-          "owner": {
-            "login": "microsoft",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-            "url": "https://github.com/microsoft"
-          },
-          "topics": [
-            "autogen",
-            "autogen-extension",
-            "langchain",
-            "markdown",
-            "microsoft-office",
-            "openai",
-            "pdf"
-          ],
-          "createdAt": "2024-11-13T19:56:40Z",
-          "pushedAt": "2026-12-03T04:59:30Z",
-          "updatedAt": "2026-12-05T07:57:46Z",
-          "license": "MIT",
-          "rankGain": 3
+          "rankGain": 1
         }
       ],
       "dropped": [
-        {
-          "id": 21289110,
-          "name": "awesome-python",
-          "fullName": "vinta/awesome-python",
-          "url": "https://github.com/vinta/awesome-python",
-          "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-          "stars": 337999,
-          "forks": 29193,
-          "openIssues": 25,
-          "language": "Python",
-          "owner": {
-            "login": "vinta",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/652070?v=4",
-            "url": "https://github.com/vinta"
-          },
-          "topics": [
-            "awesome",
-            "awesome-list",
-            "python",
-            "python-frameworks",
-            "python-libraries",
-            "python-tools"
-          ],
-          "createdAt": "2014-06-27T21:00:06Z",
-          "pushedAt": "2026-11-28T23:04:26Z",
-          "updatedAt": "2026-12-04T21:53:05Z",
-          "license": "NOASSERTION"
-        },
         {
           "id": 1073224795,
           "name": "superpowers",
@@ -989,32 +904,6 @@
           "pushedAt": "2026-11-28T05:13:56Z",
           "updatedAt": "2026-12-04T21:55:49Z",
           "license": "MIT"
-        },
-        {
-          "id": 1333065091,
-          "name": "deepseek-harness",
-          "fullName": "deepseek-ai/deepseek-harness",
-          "url": "https://github.com/deepseek-ai/deepseek-harness",
-          "description": "DeepSeek Harness: Everything is a Plugin.",
-          "stars": 290956,
-          "forks": 36500,
-          "openIssues": 0,
-          "language": "TypeScript",
-          "owner": {
-            "login": "deepseek-ai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/148330874?v=4",
-            "url": "https://github.com/deepseek-ai"
-          },
-          "topics": [
-            "ai-agents",
-            "cordis",
-            "dsh",
-            "dsh-plugin"
-          ],
-          "createdAt": "2026-08-13T11:56:32Z",
-          "pushedAt": "2026-11-28T12:36:09Z",
-          "updatedAt": "2026-12-04T21:51:16Z",
-          "license": "MIT"
         }
       ]
     },
@@ -1026,9 +915,9 @@
           "fullName": "cheaper-inference/OmniRoute",
           "url": "https://github.com/cheaper-inference/OmniRoute",
           "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-          "stars": 92297,
-          "forks": 14515,
-          "openIssues": 1099,
+          "stars": 92412,
+          "forks": 14543,
+          "openIssues": 1125,
           "language": "TypeScript",
           "owner": {
             "login": "cheaper-inference",
@@ -1058,8 +947,8 @@
             "token-saver"
           ],
           "createdAt": "2026-02-13T12:38:31Z",
-          "pushedAt": "2026-12-05T07:13:59Z",
-          "updatedAt": "2026-12-05T08:08:52Z",
+          "pushedAt": "2026-12-05T21:49:13Z",
+          "updatedAt": "2026-12-05T21:46:28Z",
           "license": "MIT"
         }
       ],
@@ -1070,8 +959,8 @@
           "fullName": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 157203,
-          "forks": 15119,
+          "stars": 157409,
+          "forks": 15141,
           "openIssues": 1811,
           "language": "Python",
           "owner": {
@@ -1102,9 +991,33 @@
             "tree-sitter"
           ],
           "createdAt": "2026-04-03T15:49:07Z",
-          "pushedAt": "2026-12-03T21:34:32Z",
-          "updatedAt": "2026-12-05T08:02:33Z",
+          "pushedAt": "2026-12-05T17:45:45Z",
+          "updatedAt": "2026-12-05T21:44:04Z",
           "license": "Apache-2.0",
+          "rankGain": 2
+        },
+        {
+          "id": 612354784,
+          "name": "llama.cpp",
+          "fullName": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description": "LLM inference in C/C++",
+          "stars": 137590,
+          "forks": 26667,
+          "openIssues": 2858,
+          "language": "C++",
+          "owner": {
+            "login": "ggml-org",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/134263123?v=4",
+            "url": "https://github.com/ggml-org"
+          },
+          "topics": [
+            "ggml"
+          ],
+          "createdAt": "2023-03-10T18:58:00Z",
+          "pushedAt": "2026-12-05T21:27:45Z",
+          "updatedAt": "2026-12-05T21:48:36Z",
+          "license": "MIT",
           "rankGain": 2
         },
         {
@@ -1113,8 +1026,8 @@
           "fullName": "Leonxlnx/taste-skill",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-          "stars": 125715,
-          "forks": 8514,
+          "stars": 125943,
+          "forks": 8545,
           "openIssues": 17,
           "language": "JavaScript",
           "owner": {
@@ -1137,7 +1050,36 @@
           ],
           "createdAt": "2026-02-19T21:44:05Z",
           "pushedAt": "2026-12-04T13:41:16Z",
-          "updatedAt": "2026-12-05T08:09:20Z",
+          "updatedAt": "2026-12-05T21:48:11Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1158722119,
+          "name": "agent-skills",
+          "fullName": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "description": "Production-grade engineering skills for AI coding agents.",
+          "stars": 122864,
+          "forks": 12770,
+          "openIssues": 102,
+          "language": "JavaScript",
+          "owner": {
+            "login": "addyosmani",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/110953?v=4",
+            "url": "https://github.com/addyosmani"
+          },
+          "topics": [
+            "agent-skills",
+            "antigravity",
+            "claude-code",
+            "codex",
+            "cursor",
+            "skills"
+          ],
+          "createdAt": "2026-02-15T20:20:26Z",
+          "pushedAt": "2026-12-03T05:46:19Z",
+          "updatedAt": "2026-12-05T21:39:58Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -1147,9 +1089,9 @@
           "fullName": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "description": "Skills for Real Engineers. Straight from my .agents directory.",
-          "stars": 339838,
-          "forks": 28768,
-          "openIssues": 247,
+          "stars": 340414,
+          "forks": 28886,
+          "openIssues": 245,
           "language": "Shell",
           "owner": {
             "login": "mattpocock",
@@ -1158,8 +1100,8 @@
           },
           "topics": [],
           "createdAt": "2026-02-03T11:15:53Z",
-          "pushedAt": "2026-12-05T07:40:49Z",
-          "updatedAt": "2026-12-05T08:09:47Z",
+          "pushedAt": "2026-12-05T12:05:08Z",
+          "updatedAt": "2026-12-05T21:50:57Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -1169,8 +1111,8 @@
           "fullName": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 332991,
-          "forks": 29844,
+          "stars": 333281,
+          "forks": 29880,
           "openIssues": 389,
           "language": "Shell",
           "owner": {
@@ -1190,7 +1132,7 @@
           ],
           "createdAt": "2025-10-09T19:45:18Z",
           "pushedAt": "2026-11-28T05:13:56Z",
-          "updatedAt": "2026-12-05T08:07:38Z",
+          "updatedAt": "2026-12-05T21:50:10Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -1200,9 +1142,9 @@
           "fullName": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
           "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "stars": 316732,
-          "forks": 46383,
-          "openIssues": 287,
+          "stars": 317082,
+          "forks": 46450,
+          "openIssues": 291,
           "language": "JavaScript",
           "owner": {
             "login": "affaan-m",
@@ -1221,7 +1163,7 @@
           ],
           "createdAt": "2026-01-18T00:51:51Z",
           "pushedAt": "2026-12-01T22:33:12Z",
-          "updatedAt": "2026-12-05T08:07:18Z",
+          "updatedAt": "2026-12-05T21:50:28Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -1231,8 +1173,8 @@
           "fullName": "deepseek-ai/deepseek-harness",
           "url": "https://github.com/deepseek-ai/deepseek-harness",
           "description": "DeepSeek Harness: Everything is a Plugin.",
-          "stars": 291072,
-          "forks": 36521,
+          "stars": 291258,
+          "forks": 36554,
           "openIssues": 0,
           "language": "TypeScript",
           "owner": {
@@ -1247,8 +1189,8 @@
             "dsh-plugin"
           ],
           "createdAt": "2026-08-13T11:56:32Z",
-          "pushedAt": "2026-11-28T12:36:09Z",
-          "updatedAt": "2026-12-05T08:05:05Z",
+          "pushedAt": "2026-12-05T14:05:59Z",
+          "updatedAt": "2026-12-05T21:39:26Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -1258,9 +1200,9 @@
           "fullName": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "description": "The agent that grows with you",
-          "stars": 268415,
-          "forks": 61165,
-          "openIssues": 54347,
+          "stars": 268547,
+          "forks": 61213,
+          "openIssues": 54300,
           "language": "Python",
           "owner": {
             "login": "NousResearch",
@@ -1283,8 +1225,8 @@
             "openai"
           ],
           "createdAt": "2025-07-22T22:22:28Z",
-          "pushedAt": "2026-12-05T08:09:27Z",
-          "updatedAt": "2026-12-05T07:58:58Z",
+          "pushedAt": "2026-12-05T21:48:46Z",
+          "updatedAt": "2026-12-05T21:47:21Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -1294,9 +1236,9 @@
           "fullName": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "description": "The open source coding agent.",
-          "stars": 231117,
-          "forks": 31583,
-          "openIssues": 4141,
+          "stars": 231242,
+          "forks": 31620,
+          "openIssues": 4193,
           "language": "TypeScript",
           "owner": {
             "login": "anomalyco",
@@ -1305,83 +1247,8 @@
           },
           "topics": [],
           "createdAt": "2025-04-30T20:08:00Z",
-          "pushedAt": "2026-12-05T08:09:30Z",
-          "updatedAt": "2026-12-05T07:53:02Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 787076358,
-          "name": "firecrawl",
-          "fullName": "firecrawl/firecrawl",
-          "url": "https://github.com/firecrawl/firecrawl",
-          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "stars": 216943,
-          "forks": 11631,
-          "openIssues": 879,
-          "language": "TypeScript",
-          "owner": {
-            "login": "firecrawl",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4",
-            "url": "https://github.com/firecrawl"
-          },
-          "topics": [
-            "ai",
-            "ai-agents",
-            "ai-crawler",
-            "ai-scraping",
-            "ai-search",
-            "crawler",
-            "data-extraction",
-            "html-to-markdown",
-            "llm",
-            "markdown",
-            "scraper",
-            "scraping",
-            "web-crawler",
-            "web-data",
-            "web-data-extraction",
-            "web-scraper",
-            "web-scraping",
-            "web-search",
-            "webscraping"
-          ],
-          "createdAt": "2024-04-15T21:02:29Z",
-          "pushedAt": "2026-12-05T03:03:06Z",
-          "updatedAt": "2026-12-05T08:08:15Z",
-          "license": "AGPL-3.0",
-          "rankGain": 1
-        },
-        {
-          "id": 1266797999,
-          "name": "ponytail",
-          "fullName": "DietrichGebert/ponytail",
-          "url": "https://github.com/DietrichGebert/ponytail",
-          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 205028,
-          "forks": 11796,
-          "openIssues": 378,
-          "language": "JavaScript",
-          "owner": {
-            "login": "DietrichGebert",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4",
-            "url": "https://github.com/DietrichGebert"
-          },
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "claude",
-            "claude-code",
-            "claude-code-plugin",
-            "cursor-rules",
-            "developer-tools",
-            "llm",
-            "prompt-engineering",
-            "yagni"
-          ],
-          "createdAt": "2026-06-12T00:52:37Z",
-          "pushedAt": "2026-11-22T02:31:58Z",
-          "updatedAt": "2026-12-05T08:10:11Z",
+          "pushedAt": "2026-12-05T21:48:27Z",
+          "updatedAt": "2026-12-05T21:48:09Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -1457,9 +1324,9 @@
     },
     "activeWeek": {
       "total": 50,
-      "newcomers": 3,
+      "newcomers": 1,
       "risers": 10,
-      "dropped": 3
+      "dropped": 1
     },
     "aiEco": {
       "total": 50,
