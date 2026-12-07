@@ -1,45 +1,505 @@
 {
-  "generatedAt": "2026-12-06T21:47:56.984Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T08:42:32.248Z",
+  "date": "2026-12-07",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [
-        {
-          "id": 307260205,
-          "name": "yt-dlp",
-          "fullName": "yt-dlp/yt-dlp",
-          "url": "https://github.com/yt-dlp/yt-dlp",
-          "description": "A feature-rich command-line audio/video downloader",
-          "stars": 213414,
-          "forks": 18964,
-          "openIssues": 2756,
-          "language": "Python",
-          "owner": {
-            "login": "yt-dlp",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/79589310?v=4",
-            "url": "https://github.com/yt-dlp"
-          },
-          "topics": [
-            "cli",
-            "downloader",
-            "python",
-            "sponsorblock",
-            "youtube-dl",
-            "youtube-downloader",
-            "yt-dlp"
-          ],
-          "createdAt": "2020-10-26T04:22:55Z",
-          "pushedAt": "2026-12-06T13:12:42Z",
-          "updatedAt": "2026-12-06T21:43:46Z",
-          "license": "Unlicense",
-          "rankGain": 1
-        }
-      ],
+      "risers": [],
       "dropped": []
     },
     "breakout": {
       "newcomers": [
+        {
+          "id": 1484590534,
+          "name": "larp",
+          "fullName": "larpcity/larp",
+          "url": "https://github.com/larpcity/larp",
+          "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "stars": 7046,
+          "forks": 1276,
+          "openIssues": 797,
+          "language": "HLSL",
+          "owner": {
+            "login": "larpcity",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/365798485?v=4",
+            "url": "https://github.com/larpcity"
+          },
+          "topics": [],
+          "createdAt": "2026-12-05T11:09:19Z",
+          "pushedAt": "2026-12-07T08:38:52Z",
+          "updatedAt": "2026-12-07T08:42:15Z",
+          "license": "GPL-3.0"
+        },
+        {
+          "id": 1455347876,
+          "name": "peanuts-native",
+          "fullName": "igawa6/peanuts-native",
+          "url": "https://github.com/igawa6/peanuts-native",
+          "description": "暂无描述",
+          "stars": 2523,
+          "forks": 283,
+          "openIssues": 882,
+          "language": "C",
+          "owner": {
+            "login": "igawa6",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/99118851?v=4",
+            "url": "https://github.com/igawa6"
+          },
+          "topics": [],
+          "createdAt": "2026-11-12T13:35:31Z",
+          "pushedAt": "2026-12-07T08:34:13Z",
+          "updatedAt": "2026-12-07T08:38:05Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1473445698,
+          "name": "tdl-next",
+          "fullName": "beautifulrem/tdl-next",
+          "url": "https://github.com/beautifulrem/tdl-next",
+          "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+          "stars": 2486,
+          "forks": 54,
+          "openIssues": 0,
+          "language": "Rust",
+          "owner": {
+            "login": "beautifulrem",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/98527099?v=4",
+            "url": "https://github.com/beautifulrem"
+          },
+          "topics": [
+            "cli",
+            "downloader",
+            "file-transfer",
+            "mtproto",
+            "ratatui",
+            "resumable-download",
+            "rust",
+            "tdl",
+            "telegram",
+            "telegram-downloader",
+            "telegram-export",
+            "telegram-uploader",
+            "tui",
+            "uploader"
+          ],
+          "createdAt": "2026-11-26T17:00:03Z",
+          "pushedAt": "2026-12-07T08:35:50Z",
+          "updatedAt": "2026-12-07T08:36:00Z",
+          "license": "AGPL-3.0"
+        },
+        {
+          "id": 1458965512,
+          "name": "MyDouyin",
+          "fullName": "margbug01/MyDouyin",
+          "url": "https://github.com/margbug01/MyDouyin",
+          "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+          "stars": 2479,
+          "forks": 237,
+          "openIssues": 11,
+          "language": "Go",
+          "owner": {
+            "login": "margbug01",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/130819525?v=4",
+            "url": "https://github.com/margbug01"
+          },
+          "topics": [
+            "apple-silicon",
+            "avfoundation",
+            "cross-platform",
+            "danmaku",
+            "desktop-app",
+            "douyin",
+            "douyin-client",
+            "douyin-desktop",
+            "douyin-mac",
+            "golang",
+            "hongguo",
+            "live-streaming",
+            "macos",
+            "media-foundation",
+            "mygo",
+            "native-app",
+            "short-drama",
+            "tiktok-china",
+            "video-player",
+            "windows"
+          ],
+          "createdAt": "2026-11-15T15:51:05Z",
+          "pushedAt": "2026-12-07T08:39:03Z",
+          "updatedAt": "2026-12-07T08:42:00Z",
+          "license": "Apache-2.0"
+        },
+        {
+          "id": 1467880545,
+          "name": "Stream-Tube-Desktop",
+          "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+          "stars": 2445,
+          "forks": 255,
+          "openIssues": 140,
+          "language": "Rust",
+          "owner": {
+            "login": "Avaneesh-Inamdar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/104128879?v=4",
+            "url": "https://github.com/Avaneesh-Inamdar"
+          },
+          "topics": [
+            "dearrow",
+            "desktop-app",
+            "gpui",
+            "mpv",
+            "rust",
+            "sponsorblock",
+            "windows",
+            "youtube",
+            "youtube-client"
+          ],
+          "createdAt": "2026-11-22T18:50:17Z",
+          "pushedAt": "2026-12-05T17:27:37Z",
+          "updatedAt": "2026-12-07T08:36:18Z",
+          "license": "MIT"
+        }
+      ],
+      "risers": [
+        {
+          "id": 1461163610,
+          "name": "FreeHand",
+          "fullName": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+          "stars": 4122,
+          "forks": 296,
+          "openIssues": 116,
+          "language": "Python",
+          "owner": {
+            "login": "microsoft",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
+            "url": "https://github.com/microsoft"
+          },
+          "topics": [
+            "agent-harness",
+            "agentopt",
+            "ai-agents",
+            "cli",
+            "coding-agent",
+            "llm-agents",
+            "terminal-agent"
+          ],
+          "createdAt": "2026-11-17T09:07:41Z",
+          "pushedAt": "2026-12-06T20:22:24Z",
+          "updatedAt": "2026-12-07T08:42:16Z",
+          "license": "MIT",
+          "rankGain": 9
+        },
+        {
+          "id": 1471167766,
+          "name": "Unlimited-SVG",
+          "fullName": "baidu/Unlimited-SVG",
+          "url": "https://github.com/baidu/Unlimited-SVG",
+          "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+          "stars": 3608,
+          "forks": 274,
+          "openIssues": 24,
+          "language": "Python",
+          "owner": {
+            "login": "baidu",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
+            "url": "https://github.com/baidu"
+          },
+          "topics": [],
+          "createdAt": "2026-11-25T03:33:15Z",
+          "pushedAt": "2026-12-01T10:10:38Z",
+          "updatedAt": "2026-12-07T08:39:47Z",
+          "license": "MIT",
+          "rankGain": 6
+        },
+        {
+          "id": 1451803034,
+          "name": "unslop-anything",
+          "fullName": "erkamyaman/unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything",
+          "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+          "stars": 3228,
+          "forks": 285,
+          "openIssues": 50,
+          "language": "JavaScript",
+          "owner": {
+            "login": "erkamyaman",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
+            "url": "https://github.com/erkamyaman"
+          },
+          "topics": [
+            "accessibility",
+            "agent-skills",
+            "agent-skills-tools",
+            "agents",
+            "agentskills",
+            "ai-slop",
+            "claude",
+            "claude-code",
+            "claude-skills",
+            "expo",
+            "flutter",
+            "frontend",
+            "ionic",
+            "jetpack-compose",
+            "mobile",
+            "react-native",
+            "swiftui",
+            "ui",
+            "ux",
+            "vibe-coding"
+          ],
+          "createdAt": "2026-11-09T19:42:33Z",
+          "pushedAt": "2026-12-06T17:26:48Z",
+          "updatedAt": "2026-12-07T08:23:10Z",
+          "license": "MIT",
+          "rankGain": 5
+        },
+        {
+          "id": 1475466497,
+          "name": "Reims-Go",
+          "fullName": "Nwflower/Reims-Go",
+          "url": "https://github.com/Nwflower/Reims-Go",
+          "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+          "stars": 2853,
+          "forks": 241,
+          "openIssues": 58,
+          "language": "Go",
+          "owner": {
+            "login": "Nwflower",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/105714958?v=4",
+            "url": "https://github.com/Nwflower"
+          },
+          "topics": [
+            "golang",
+            "gpu-acceleration",
+            "macos",
+            "qemu",
+            "reims-vgpu",
+            "virtual-machine",
+            "vulkan",
+            "wails",
+            "whpx",
+            "windows"
+          ],
+          "createdAt": "2026-11-28T10:38:22Z",
+          "pushedAt": "2026-12-07T08:34:06Z",
+          "updatedAt": "2026-12-07T08:42:18Z",
+          "license": "Apache-2.0",
+          "rankGain": 5
+        },
+        {
+          "id": 1466035287,
+          "name": "papercraft",
+          "fullName": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+          "stars": 3604,
+          "forks": 333,
+          "openIssues": 8,
+          "language": "JavaScript",
+          "owner": {
+            "login": "xikhar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+            "url": "https://github.com/xikhar"
+          },
+          "topics": [],
+          "createdAt": "2026-11-21T00:29:56Z",
+          "pushedAt": "2026-11-28T00:04:30Z",
+          "updatedAt": "2026-12-07T08:38:52Z",
+          "license": "MIT",
+          "rankGain": 4
+        },
+        {
+          "id": 1463963309,
+          "name": "neonclipping",
+          "fullName": "iamajmeena/neonclipping",
+          "url": "https://github.com/iamajmeena/neonclipping",
+          "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+          "stars": 3373,
+          "forks": 243,
+          "openIssues": 75,
+          "language": "Python",
+          "owner": {
+            "login": "iamajmeena",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/265551449?v=4",
+            "url": "https://github.com/iamajmeena"
+          },
+          "topics": [
+            "ai-video-clipper",
+            "clipping",
+            "faster-whisper",
+            "ffmpeg",
+            "gameplay-clipper",
+            "local-llm",
+            "ollama",
+            "open-source-video-editor",
+            "opusclip-alternative",
+            "shorts",
+            "twitch-clips",
+            "vertical-video",
+            "video",
+            "whisper",
+            "youtube-shorts-generator",
+            "yt-dlp"
+          ],
+          "createdAt": "2026-11-19T10:00:43Z",
+          "pushedAt": "2026-12-06T05:57:51Z",
+          "updatedAt": "2026-12-07T07:59:04Z",
+          "license": "AGPL-3.0",
+          "rankGain": 4
+        },
+        {
+          "id": 1453517867,
+          "name": "ANR",
+          "fullName": "apex-compute/ANR",
+          "url": "https://github.com/apex-compute/ANR",
+          "description": "Apex Neural Rendering (ANR) by Apex Compute",
+          "stars": 3310,
+          "forks": 79,
+          "openIssues": 54,
+          "language": "C++",
+          "owner": {
+            "login": "apex-compute",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/222723497?v=4",
+            "url": "https://github.com/apex-compute"
+          },
+          "topics": [],
+          "createdAt": "2026-11-11T04:27:17Z",
+          "pushedAt": "2026-11-19T12:40:35Z",
+          "updatedAt": "2026-12-07T07:52:34Z",
+          "license": null,
+          "rankGain": 4
+        },
+        {
+          "id": 1452123445,
+          "name": "Erosion-CN",
+          "fullName": "Kianuni/Erosion-CN",
+          "url": "https://github.com/Kianuni/Erosion-CN",
+          "description": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
+          "stars": 3275,
+          "forks": 533,
+          "openIssues": 54,
+          "language": "Swift",
+          "owner": {
+            "login": "Kianuni",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/354704145?v=4",
+            "url": "https://github.com/Kianuni"
+          },
+          "topics": [
+            "apple-intelligence",
+            "esim",
+            "facetime-audio",
+            "ios",
+            "ios-tweaks",
+            "ipados",
+            "mobilegestalt",
+            "sandbox-escape",
+            "sideloading",
+            "swift",
+            "swiftui",
+            "system-customization"
+          ],
+          "createdAt": "2026-11-10T02:37:31Z",
+          "pushedAt": "2026-12-05T01:58:27Z",
+          "updatedAt": "2026-12-07T08:27:37Z",
+          "license": "GPL-3.0",
+          "rankGain": 4
+        },
+        {
+          "id": 1460417668,
+          "name": "inference-optimisation-skill",
+          "fullName": "sybil-solutions/inference-optimisation-skill",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+          "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+          "stars": 3268,
+          "forks": 314,
+          "openIssues": 38,
+          "language": "Python",
+          "owner": {
+            "login": "sybil-solutions",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/284200730?v=4",
+            "url": "https://github.com/sybil-solutions"
+          },
+          "topics": [
+            "agent-skill",
+            "benchmarking",
+            "claude-code",
+            "inference",
+            "llm",
+            "speculative-decoding"
+          ],
+          "createdAt": "2026-11-16T18:40:04Z",
+          "pushedAt": "2026-12-04T23:01:33Z",
+          "updatedAt": "2026-12-07T07:08:25Z",
+          "license": "MIT",
+          "rankGain": 4
+        },
+        {
+          "id": 1455952445,
+          "name": "lastbook",
+          "fullName": "Immortal-Protocols/lastbook",
+          "url": "https://github.com/Immortal-Protocols/lastbook",
+          "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+          "stars": 3249,
+          "forks": 415,
+          "openIssues": 227,
+          "language": "Python",
+          "owner": {
+            "login": "Immortal-Protocols",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/223367958?v=4",
+            "url": "https://github.com/Immortal-Protocols"
+          },
+          "topics": [],
+          "createdAt": "2026-11-12T23:49:03Z",
+          "pushedAt": "2026-12-07T07:04:59Z",
+          "updatedAt": "2026-12-07T06:28:40Z",
+          "license": "MIT",
+          "rankGain": 4
+        }
+      ],
+      "dropped": [
+        {
+          "id": 1449548089,
+          "name": "phonebox",
+          "fullName": "ersinkoc/phonebox",
+          "url": "https://github.com/ersinkoc/phonebox",
+          "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+          "stars": 13035,
+          "forks": 1315,
+          "openIssues": 20,
+          "language": "JavaScript",
+          "owner": {
+            "login": "ersinkoc",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4",
+            "url": "https://github.com/ersinkoc"
+          },
+          "topics": [
+            "android",
+            "claude-code",
+            "codex",
+            "dashboard",
+            "desk-panel",
+            "dotnet",
+            "home-assistant",
+            "linux",
+            "macos",
+            "old-phone",
+            "smart-stack",
+            "stream-deck",
+            "system-monitor",
+            "tailscale",
+            "webhooks",
+            "widgets",
+            "windows"
+          ],
+          "createdAt": "2026-11-07T16:45:16Z",
+          "pushedAt": "2026-12-06T21:17:49Z",
+          "updatedAt": "2026-12-06T21:47:14Z",
+          "license": "MIT"
+        },
         {
           "id": 1484590534,
           "name": "larp",
@@ -62,300 +522,96 @@
           "license": "GPL-3.0"
         },
         {
-          "id": 1479971891,
-          "name": "mcpfs",
-          "fullName": "openai/mcpfs",
-          "url": "https://github.com/openai/mcpfs",
-          "description": "MCP Filesystem Tools",
-          "stars": 2501,
-          "forks": 135,
-          "openIssues": 33,
+          "id": 1449231124,
+          "name": "NX2navi",
+          "fullName": "tangerineturtle1/NX2navi",
+          "url": "https://github.com/tangerineturtle1/NX2navi",
+          "description": "暂无描述",
+          "stars": 4351,
+          "forks": 362,
+          "openIssues": 796,
+          "language": "C",
+          "owner": {
+            "login": "tangerineturtle1",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/178368288?v=4",
+            "url": "https://github.com/tangerineturtle1"
+          },
+          "topics": [],
+          "createdAt": "2026-11-07T10:01:23Z",
+          "pushedAt": "2026-11-16T02:02:29Z",
+          "updatedAt": "2026-12-06T19:43:29Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1449695486,
+          "name": "rustyfiles",
+          "fullName": "gelenmedya/rustyfiles",
+          "url": "https://github.com/gelenmedya/rustyfiles",
+          "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+          "stars": 4006,
+          "forks": 255,
+          "openIssues": 309,
           "language": "Rust",
           "owner": {
-            "login": "openai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-            "url": "https://github.com/openai"
-          },
-          "topics": [],
-          "createdAt": "2026-12-01T22:52:12Z",
-          "pushedAt": "2026-12-01T22:52:24Z",
-          "updatedAt": "2026-12-06T21:44:52Z",
-          "license": "Apache-2.0"
-        }
-      ],
-      "risers": [
-        {
-          "id": 1461163610,
-          "name": "FreeHand",
-          "fullName": "microsoft/FreeHand",
-          "url": "https://github.com/microsoft/FreeHand",
-          "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-          "stars": 3367,
-          "forks": 250,
-          "openIssues": 96,
-          "language": "Python",
-          "owner": {
-            "login": "microsoft",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
-            "url": "https://github.com/microsoft"
+            "login": "gelenmedya",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/193025872?v=4",
+            "url": "https://github.com/gelenmedya"
           },
           "topics": [
-            "agent-harness",
-            "agentopt",
-            "ai-agents",
-            "cli",
-            "coding-agent",
-            "llm-agents",
-            "terminal-agent"
+            "archive-manager",
+            "desktop-app",
+            "dual-pane",
+            "explorer-alternative",
+            "file-browser",
+            "file-explorer",
+            "file-manager",
+            "fluent-design",
+            "gpu-accelerated",
+            "gpui",
+            "macos",
+            "mica",
+            "productivity",
+            "quick-look",
+            "rust",
+            "rust-gui",
+            "tabs",
+            "windows",
+            "windows-11",
+            "windows-explorer"
           ],
-          "createdAt": "2026-11-17T09:07:41Z",
-          "pushedAt": "2026-12-06T20:22:24Z",
-          "updatedAt": "2026-12-06T21:47:24Z",
-          "license": "MIT",
-          "rankGain": 12
+          "createdAt": "2026-11-07T19:58:59Z",
+          "pushedAt": "2026-12-06T20:48:37Z",
+          "updatedAt": "2026-12-06T21:04:45Z",
+          "license": "MIT"
         },
         {
-          "id": 1466035287,
-          "name": "papercraft",
-          "fullName": "xikhar/papercraft",
-          "url": "https://github.com/xikhar/papercraft",
-          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-          "stars": 3421,
-          "forks": 307,
-          "openIssues": 8,
-          "language": "JavaScript",
-          "owner": {
-            "login": "xikhar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-            "url": "https://github.com/xikhar"
-          },
-          "topics": [],
-          "createdAt": "2026-11-21T00:29:56Z",
-          "pushedAt": "2026-11-28T00:04:30Z",
-          "updatedAt": "2026-12-06T21:44:58Z",
-          "license": "MIT",
-          "rankGain": 8
-        },
-        {
-          "id": 1471167766,
-          "name": "Unlimited-SVG",
-          "fullName": "baidu/Unlimited-SVG",
-          "url": "https://github.com/baidu/Unlimited-SVG",
-          "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-          "stars": 3380,
-          "forks": 258,
-          "openIssues": 24,
-          "language": "Python",
-          "owner": {
-            "login": "baidu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
-            "url": "https://github.com/baidu"
-          },
-          "topics": [],
-          "createdAt": "2026-11-25T03:33:15Z",
-          "pushedAt": "2026-12-01T10:10:38Z",
-          "updatedAt": "2026-12-06T21:44:03Z",
-          "license": "MIT",
-          "rankGain": 8
-        },
-        {
-          "id": 1455066549,
-          "name": "freebie-radar",
-          "fullName": "ZiChuanLan/freebie-radar",
-          "url": "https://github.com/ZiChuanLan/freebie-radar",
-          "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-          "stars": 4821,
-          "forks": 619,
-          "openIssues": 0,
-          "language": "TypeScript",
-          "owner": {
-            "login": "ZiChuanLan",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/139305401?v=4",
-            "url": "https://github.com/ZiChuanLan"
-          },
-          "topics": [],
-          "createdAt": "2026-11-12T09:08:11Z",
-          "pushedAt": "2026-12-06T08:19:03Z",
-          "updatedAt": "2026-12-06T21:41:07Z",
-          "license": "MIT",
-          "rankGain": 7
-        },
-        {
-          "id": 1480450111,
-          "name": "WSM",
-          "fullName": "mxhm11cr/WSM",
-          "url": "https://github.com/mxhm11cr/WSM",
-          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-          "stars": 4374,
-          "forks": 278,
-          "openIssues": 34,
+          "id": 1449421218,
+          "name": "Kernarium",
+          "fullName": "imxieyi/Kernarium",
+          "url": "https://github.com/imxieyi/Kernarium",
+          "description": "Run real Linux kernel natively on iOS",
+          "stars": 3460,
+          "forks": 373,
+          "openIssues": 21,
           "language": "C++",
           "owner": {
-            "login": "mxhm11cr",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
-            "url": "https://github.com/mxhm11cr"
-          },
-          "topics": [],
-          "createdAt": "2026-12-02T08:36:55Z",
-          "pushedAt": "2026-12-06T18:15:46Z",
-          "updatedAt": "2026-12-06T21:42:43Z",
-          "license": "Apache-2.0",
-          "rankGain": 5
-        },
-        {
-          "id": 1471624301,
-          "name": "opengame",
-          "fullName": "nexu-io/opengame",
-          "url": "https://github.com/nexu-io/opengame",
-          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-          "stars": 5806,
-          "forks": 889,
-          "openIssues": 130,
-          "language": "TypeScript",
-          "owner": {
-            "login": "nexu-io",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
-            "url": "https://github.com/nexu-io"
+            "login": "imxieyi",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/20365903?v=4",
+            "url": "https://github.com/imxieyi"
           },
           "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-game-generator",
-            "claude-code",
-            "codex",
-            "deepseek",
-            "deepseek-harness",
-            "dsh",
-            "game-development",
-            "game-engine",
-            "indie-game",
-            "local-first",
-            "mcp",
-            "mini-games",
-            "playable-ads",
-            "threejs",
-            "unity",
-            "unreal-engine",
-            "vibe-coding",
-            "wechat-minigame"
-          ],
-          "createdAt": "2026-11-25T10:35:45Z",
-          "pushedAt": "2026-12-06T20:28:18Z",
-          "updatedAt": "2026-12-06T20:55:40Z",
-          "license": "Apache-2.0",
-          "rankGain": 2
-        },
-        {
-          "id": 1471422729,
-          "name": "llm.asm",
-          "fullName": "alesha-pro/llm.asm",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-          "stars": 6358,
-          "forks": 932,
-          "openIssues": 43,
-          "language": "Assembly",
-          "owner": {
-            "login": "alesha-pro",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/68546545?v=4",
-            "url": "https://github.com/alesha-pro"
-          },
-          "topics": [
-            "assembly",
-            "avx2",
-            "bare-metal",
-            "gpu",
-            "llm",
-            "machine-learning",
-            "nasm",
-            "nvidia",
-            "osdev",
-            "qwen",
-            "rtx3090",
-            "sass",
-            "transformer",
-            "x86-64"
-          ],
-          "createdAt": "2026-11-25T07:28:51Z",
-          "pushedAt": "2026-12-06T13:06:08Z",
-          "updatedAt": "2026-12-06T21:43:33Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1461522454,
-          "name": "WinRust",
-          "fullName": "Lemxy/WinRust",
-          "url": "https://github.com/Lemxy/WinRust",
-          "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-          "stars": 2841,
-          "forks": 168,
-          "openIssues": 77,
-          "language": "Rust",
-          "owner": {
-            "login": "Lemxy",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/183076981?v=4",
-            "url": "https://github.com/Lemxy"
-          },
-          "topics": [],
-          "createdAt": "2026-11-17T14:27:06Z",
-          "pushedAt": "2026-12-03T16:52:28Z",
-          "updatedAt": "2026-12-06T21:33:49Z",
-          "license": "Apache-2.0",
-          "rankGain": 1
-        }
-      ],
-      "dropped": [
-        {
-          "id": 1448068371,
-          "name": "sheeridVerify",
-          "fullName": "JenkinWoo/sheeridVerify",
-          "url": "https://github.com/JenkinWoo/sheeridVerify",
-          "description": "暂无描述",
-          "stars": 4970,
-          "forks": 2011,
-          "openIssues": 0,
-          "language": "JavaScript",
-          "owner": {
-            "login": "JenkinWoo",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/51308528?v=4",
-            "url": "https://github.com/JenkinWoo"
-          },
-          "topics": [],
-          "createdAt": "2026-11-06T09:28:09Z",
-          "pushedAt": "2026-11-06T09:54:37Z",
-          "updatedAt": "2026-12-05T20:12:39Z",
-          "license": "ISC"
-        },
-        {
-          "id": 1448515937,
-          "name": "pinky",
-          "fullName": "DIYgod/pinky",
-          "url": "https://github.com/DIYgod/pinky",
-          "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-          "stars": 3070,
-          "forks": 333,
-          "openIssues": 22,
-          "language": "Go",
-          "owner": {
-            "login": "DIYgod",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/8266075?v=4",
-            "url": "https://github.com/DIYgod"
-          },
-          "topics": [
-            "ai-agent",
             "android",
-            "claude-code",
+            "emulator",
             "ios",
-            "iphone",
-            "mcp",
-            "mcp-server",
-            "phone-automation"
+            "linux",
+            "linux-kernel",
+            "user-mode-linux",
+            "virtualization"
           ],
-          "createdAt": "2026-11-06T16:53:14Z",
-          "pushedAt": "2026-12-05T20:26:24Z",
-          "updatedAt": "2026-12-05T20:42:10Z",
-          "license": "Apache-2.0"
+          "createdAt": "2026-11-07T14:15:03Z",
+          "pushedAt": "2026-12-01T15:02:32Z",
+          "updatedAt": "2026-12-06T19:40:37Z",
+          "license": "GPL-2.0"
         }
       ]
     },
@@ -368,9 +624,9 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 160034,
-          "forks": 10316,
-          "openIssues": 11261,
+          "stars": 161599,
+          "forks": 10391,
+          "openIssues": 11494,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -400,39 +656,9 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-06T21:47:32Z",
-          "updatedAt": "2026-12-06T21:46:11Z",
+          "pushedAt": "2026-12-07T08:42:07Z",
+          "updatedAt": "2026-12-07T08:42:23Z",
           "license": "MIT",
-          "rankGain": 4
-        },
-        {
-          "id": 307260205,
-          "name": "yt-dlp",
-          "fullName": "yt-dlp/yt-dlp",
-          "url": "https://github.com/yt-dlp/yt-dlp",
-          "description": "A feature-rich command-line audio/video downloader",
-          "stars": 213414,
-          "forks": 18964,
-          "openIssues": 2756,
-          "language": "Python",
-          "owner": {
-            "login": "yt-dlp",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/79589310?v=4",
-            "url": "https://github.com/yt-dlp"
-          },
-          "topics": [
-            "cli",
-            "downloader",
-            "python",
-            "sponsorblock",
-            "youtube-dl",
-            "youtube-downloader",
-            "yt-dlp"
-          ],
-          "createdAt": "2020-10-26T04:22:55Z",
-          "pushedAt": "2026-12-06T13:12:42Z",
-          "updatedAt": "2026-12-06T21:43:46Z",
-          "license": "Unlicense",
           "rankGain": 1
         }
       ],
@@ -442,47 +668,14 @@
       "newcomers": [],
       "risers": [
         {
-          "id": 1385896447,
-          "name": "dsh-our-free-model",
-          "fullName": "Ebony-Vinyl/dsh-our-free-model",
-          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-          "stars": 95249,
-          "forks": 2720,
-          "openIssues": 125,
-          "language": "JavaScript",
-          "owner": {
-            "login": "Ebony-Vinyl",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/245557608?v=4",
-            "url": "https://github.com/Ebony-Vinyl"
-          },
-          "topics": [
-            "ai-agents",
-            "deepseek",
-            "deepseek-harness",
-            "developer-tools",
-            "dsh",
-            "dsh-plugin",
-            "free-model",
-            "llm",
-            "model-provider",
-            "openai-compatible"
-          ],
-          "createdAt": "2026-09-24T16:17:19Z",
-          "pushedAt": "2026-12-06T11:58:33Z",
-          "updatedAt": "2026-12-06T21:39:56Z",
-          "license": "NOASSERTION",
-          "rankGain": 2
-        },
-        {
           "id": 1097346685,
           "name": "impeccable",
           "fullName": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 122980,
-          "forks": 7502,
-          "openIssues": 73,
+          "stars": 123211,
+          "forks": 7514,
+          "openIssues": 81,
           "language": "Rust",
           "owner": {
             "login": "pbakaus",
@@ -497,8 +690,8 @@
             "slop"
           ],
           "createdAt": "2025-11-16T01:52:04Z",
-          "pushedAt": "2026-12-06T18:08:32Z",
-          "updatedAt": "2026-12-06T21:45:17Z",
+          "pushedAt": "2026-12-07T08:35:20Z",
+          "updatedAt": "2026-12-07T08:37:02Z",
           "license": "Apache-2.0",
           "rankGain": 1
         }
@@ -511,72 +704,7 @@
       "dropped": []
     },
     "secAiCyber": {
-      "newcomers": [
-        {
-          "id": 1237232532,
-          "name": "agentgg",
-          "fullName": "agentgg-dev/agentgg",
-          "url": "https://github.com/agentgg-dev/agentgg",
-          "description": "Open source agentic SAST. The engine behind hundreds of disclosed zero-days. 100+ AI security agents, any repo or PR diff, bring your own model.",
-          "stars": 478,
-          "forks": 56,
-          "openIssues": 0,
-          "language": "TypeScript",
-          "owner": {
-            "login": "agentgg-dev",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/284173600?v=4",
-            "url": "https://github.com/agentgg-dev"
-          },
-          "topics": [
-            "ai-agents",
-            "ai-hacking",
-            "ai-penetration-testing",
-            "appsec",
-            "cli",
-            "code-quality",
-            "code-review",
-            "cybersecurity",
-            "cybersecurity-tools",
-            "ethical-hacking",
-            "llm",
-            "llm-security",
-            "sast",
-            "security",
-            "security-automation",
-            "security-tools",
-            "static-analysis",
-            "vulnerability-scanner"
-          ],
-          "createdAt": "2026-05-13T02:04:55Z",
-          "pushedAt": "2026-12-06T04:57:39Z",
-          "updatedAt": "2026-12-05T11:16:20Z",
-          "license": "Apache-2.0"
-        },
-        {
-          "id": 38769230,
-          "name": "aiohttp-security",
-          "fullName": "aio-libs/aiohttp-security",
-          "url": "https://github.com/aio-libs/aiohttp-security",
-          "description": "auth and permissions for aiohttp",
-          "stars": 241,
-          "forks": 70,
-          "openIssues": 28,
-          "language": "Python",
-          "owner": {
-            "login": "aio-libs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/7049303?v=4",
-            "url": "https://github.com/aio-libs"
-          },
-          "topics": [
-            "aiohttp",
-            "asyncio"
-          ],
-          "createdAt": "2015-07-08T17:29:47Z",
-          "pushedAt": "2026-12-06T19:31:13Z",
-          "updatedAt": "2026-11-15T07:34:01Z",
-          "license": "Apache-2.0"
-        }
-      ],
+      "newcomers": [],
       "risers": [],
       "dropped": []
     }
@@ -585,25 +713,25 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 0,
       "dropped": 0
     },
     "breakout": {
       "total": 50,
-      "newcomers": 2,
-      "risers": 8,
-      "dropped": 2
+      "newcomers": 5,
+      "risers": 10,
+      "dropped": 5
     },
     "activeWeek": {
       "total": 50,
       "newcomers": 0,
-      "risers": 2,
+      "risers": 1,
       "dropped": 0
     },
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 2,
+      "risers": 1,
       "dropped": 0
     },
     "secTraffic": {
@@ -614,7 +742,7 @@
     },
     "secAiCyber": {
       "total": 23,
-      "newcomers": 2,
+      "newcomers": 0,
       "risers": 0,
       "dropped": 0
     }
