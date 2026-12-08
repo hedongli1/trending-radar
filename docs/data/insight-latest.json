@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:29:04.411Z",
+  "generatedAt": "2026-12-08T11:05:09.457Z",
   "date": "2026-12-08",
   "categories": {
     "allTime": {
@@ -15,9 +15,9 @@
           "fullName": "wrong-nebula/sculta",
           "url": "https://github.com/wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-          "stars": 12915,
-          "forks": 1039,
-          "openIssues": 168,
+          "stars": 13355,
+          "forks": 1081,
+          "openIssues": 134,
           "language": "Rust",
           "owner": {
             "login": "wrong-nebula",
@@ -35,38 +35,9 @@
             "step"
           ],
           "createdAt": "2026-12-02T18:09:07Z",
-          "pushedAt": "2026-12-08T03:25:44Z",
-          "updatedAt": "2026-12-08T03:28:22Z",
+          "pushedAt": "2026-12-08T06:28:12Z",
+          "updatedAt": "2026-12-08T11:04:55Z",
           "license": "GPL-3.0"
-        },
-        {
-          "id": 1460716130,
-          "name": "nekodrop",
-          "fullName": "zheznanohana/nekodrop",
-          "url": "https://github.com/zheznanohana/nekodrop",
-          "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-          "stars": 2623,
-          "forks": 171,
-          "openIssues": 39,
-          "language": "C#",
-          "owner": {
-            "login": "zheznanohana",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
-            "url": "https://github.com/zheznanohana"
-          },
-          "topics": [
-            "airdrop",
-            "awdl",
-            "cpp20",
-            "csharp",
-            "iwlwifi",
-            "wifi",
-            "windows"
-          ],
-          "createdAt": "2026-11-17T00:12:03Z",
-          "pushedAt": "2026-12-08T01:15:53Z",
-          "updatedAt": "2026-12-08T03:24:42Z",
-          "license": "GPL-2.0"
         },
         {
           "id": 1485412935,
@@ -74,9 +45,9 @@
           "fullName": "HKUDS/Game-Anything",
           "url": "https://github.com/HKUDS/Game-Anything",
           "description": "Game-Anything: Play Games. Learn Anything",
-          "stars": 2609,
-          "forks": 254,
-          "openIssues": 9,
+          "stars": 3146,
+          "forks": 326,
+          "openIssues": 12,
           "language": "JavaScript",
           "owner": {
             "login": "HKUDS",
@@ -97,7 +68,59 @@
           ],
           "createdAt": "2026-12-06T05:12:35Z",
           "pushedAt": "2026-12-07T16:57:24Z",
-          "updatedAt": "2026-12-08T03:28:26Z",
+          "updatedAt": "2026-12-08T11:02:58Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1460716130,
+          "name": "nekodrop",
+          "fullName": "zheznanohana/nekodrop",
+          "url": "https://github.com/zheznanohana/nekodrop",
+          "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+          "stars": 2780,
+          "forks": 191,
+          "openIssues": 40,
+          "language": "C#",
+          "owner": {
+            "login": "zheznanohana",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
+            "url": "https://github.com/zheznanohana"
+          },
+          "topics": [
+            "airdrop",
+            "awdl",
+            "cpp20",
+            "csharp",
+            "iwlwifi",
+            "wifi",
+            "windows"
+          ],
+          "createdAt": "2026-11-17T00:12:03Z",
+          "pushedAt": "2026-12-08T10:39:50Z",
+          "updatedAt": "2026-12-08T11:02:45Z",
+          "license": "GPL-2.0"
+        },
+        {
+          "id": 1477558518,
+          "name": "skills",
+          "fullName": "ibelick/skills",
+          "url": "https://github.com/ibelick/skills",
+          "description": "Making things with agents.",
+          "stars": 2668,
+          "forks": 105,
+          "openIssues": 1,
+          "language": "Markdown",
+          "owner": {
+            "login": "ibelick",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/14288396?v=4",
+            "url": "https://github.com/ibelick"
+          },
+          "topics": [
+            "skills"
+          ],
+          "createdAt": "2026-11-30T08:15:42Z",
+          "pushedAt": "2026-12-04T08:41:04Z",
+          "updatedAt": "2026-12-08T10:48:53Z",
           "license": "MIT"
         }
       ],
@@ -108,9 +131,9 @@
           "fullName": "microsoft/FreeHand",
           "url": "https://github.com/microsoft/FreeHand",
           "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-          "stars": 6152,
-          "forks": 433,
-          "openIssues": 179,
+          "stars": 7016,
+          "forks": 488,
+          "openIssues": 195,
           "language": "Python",
           "owner": {
             "login": "microsoft",
@@ -128,9 +151,31 @@
           ],
           "createdAt": "2026-11-17T09:07:41Z",
           "pushedAt": "2026-12-07T20:13:06Z",
-          "updatedAt": "2026-12-08T03:28:46Z",
+          "updatedAt": "2026-12-08T11:04:16Z",
           "license": "MIT",
-          "rankGain": 15
+          "rankGain": 21
+        },
+        {
+          "id": 1480450111,
+          "name": "WSM",
+          "fullName": "mxhm11cr/WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+          "stars": 5430,
+          "forks": 348,
+          "openIssues": 60,
+          "language": "C++",
+          "owner": {
+            "login": "mxhm11cr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+            "url": "https://github.com/mxhm11cr"
+          },
+          "topics": [],
+          "createdAt": "2026-12-02T08:36:55Z",
+          "pushedAt": "2026-12-06T18:15:46Z",
+          "updatedAt": "2026-12-08T11:04:46Z",
+          "license": "Apache-2.0",
+          "rankGain": 6
         },
         {
           "id": 1451803034,
@@ -138,9 +183,9 @@
           "fullName": "erkamyaman/unslop-anything",
           "url": "https://github.com/erkamyaman/unslop-anything",
           "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-          "stars": 3341,
-          "forks": 291,
-          "openIssues": 9,
+          "stars": 3377,
+          "forks": 297,
+          "openIssues": 48,
           "language": "JavaScript",
           "owner": {
             "login": "erkamyaman",
@@ -171,7 +216,7 @@
           ],
           "createdAt": "2026-11-09T19:42:33Z",
           "pushedAt": "2026-12-07T21:14:44Z",
-          "updatedAt": "2026-12-08T03:23:04Z",
+          "updatedAt": "2026-12-08T11:02:46Z",
           "license": "MIT",
           "rankGain": 6
         },
@@ -181,9 +226,9 @@
           "fullName": "larpcity/larp",
           "url": "https://github.com/larpcity/larp",
           "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-          "stars": 9616,
-          "forks": 1687,
-          "openIssues": 864,
+          "stars": 10460,
+          "forks": 1786,
+          "openIssues": 1027,
           "language": "HLSL",
           "owner": {
             "login": "larpcity",
@@ -192,53 +237,9 @@
           },
           "topics": [],
           "createdAt": "2026-12-05T11:09:19Z",
-          "pushedAt": "2026-12-08T03:02:10Z",
-          "updatedAt": "2026-12-08T03:28:38Z",
+          "pushedAt": "2026-12-08T10:05:50Z",
+          "updatedAt": "2026-12-08T11:04:55Z",
           "license": "GPL-3.0",
-          "rankGain": 4
-        },
-        {
-          "id": 1480450111,
-          "name": "WSM",
-          "fullName": "mxhm11cr/WSM",
-          "url": "https://github.com/mxhm11cr/WSM",
-          "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-          "stars": 5161,
-          "forks": 329,
-          "openIssues": 51,
-          "language": "C++",
-          "owner": {
-            "login": "mxhm11cr",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
-            "url": "https://github.com/mxhm11cr"
-          },
-          "topics": [],
-          "createdAt": "2026-12-02T08:36:55Z",
-          "pushedAt": "2026-12-06T18:15:46Z",
-          "updatedAt": "2026-12-08T03:26:17Z",
-          "license": "Apache-2.0",
-          "rankGain": 4
-        },
-        {
-          "id": 1479971891,
-          "name": "mcpfs",
-          "fullName": "openai/mcpfs",
-          "url": "https://github.com/openai/mcpfs",
-          "description": "MCP Filesystem Tools",
-          "stars": 3023,
-          "forks": 165,
-          "openIssues": 42,
-          "language": "Rust",
-          "owner": {
-            "login": "openai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-            "url": "https://github.com/openai"
-          },
-          "topics": [],
-          "createdAt": "2026-12-01T22:52:12Z",
-          "pushedAt": "2026-12-01T22:52:24Z",
-          "updatedAt": "2026-12-08T03:26:30Z",
-          "license": "Apache-2.0",
           "rankGain": 4
         },
         {
@@ -247,9 +248,9 @@
           "fullName": "margbug01/MyDouyin",
           "url": "https://github.com/margbug01/MyDouyin",
           "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
-          "stars": 2736,
-          "forks": 260,
-          "openIssues": 29,
+          "stars": 2926,
+          "forks": 280,
+          "openIssues": 12,
           "language": "Go",
           "owner": {
             "login": "margbug01",
@@ -279,39 +280,10 @@
             "windows"
           ],
           "createdAt": "2026-11-15T15:51:05Z",
-          "pushedAt": "2026-12-08T03:16:56Z",
-          "updatedAt": "2026-12-08T03:28:26Z",
+          "pushedAt": "2026-12-08T10:43:45Z",
+          "updatedAt": "2026-12-08T11:00:17Z",
           "license": "Apache-2.0",
           "rankGain": 4
-        },
-        {
-          "id": 1468649172,
-          "name": "100x-engineer-skill",
-          "fullName": "DeadInternetStudios/100x-engineer-skill",
-          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-          "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-          "stars": 5306,
-          "forks": 467,
-          "openIssues": 0,
-          "language": "JavaScript",
-          "owner": {
-            "login": "DeadInternetStudios",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
-            "url": "https://github.com/DeadInternetStudios"
-          },
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "claude-code",
-            "codex",
-            "cursor",
-            "formal-verification"
-          ],
-          "createdAt": "2026-11-23T11:06:07Z",
-          "pushedAt": "2026-12-07T21:24:38Z",
-          "updatedAt": "2026-12-08T03:25:35Z",
-          "license": "MIT",
-          "rankGain": 2
         },
         {
           "id": 1460452633,
@@ -319,9 +291,9 @@
           "fullName": "pierridotite/mobile-agent-testers",
           "url": "https://github.com/pierridotite/mobile-agent-testers",
           "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-          "stars": 4000,
-          "forks": 464,
-          "openIssues": 10,
+          "stars": 4040,
+          "forks": 473,
+          "openIssues": 11,
           "language": "Python",
           "owner": {
             "login": "pierridotite",
@@ -352,7 +324,7 @@
           ],
           "createdAt": "2026-11-16T19:11:44Z",
           "pushedAt": "2026-12-07T17:58:26Z",
-          "updatedAt": "2026-12-08T03:15:24Z",
+          "updatedAt": "2026-12-08T10:52:41Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -362,8 +334,8 @@
           "fullName": "baidu/Unlimited-SVG",
           "url": "https://github.com/baidu/Unlimited-SVG",
           "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-          "stars": 3891,
-          "forks": 294,
+          "stars": 4021,
+          "forks": 302,
           "openIssues": 24,
           "language": "Python",
           "owner": {
@@ -374,7 +346,7 @@
           "topics": [],
           "createdAt": "2026-11-25T03:33:15Z",
           "pushedAt": "2026-12-08T02:46:00Z",
-          "updatedAt": "2026-12-08T03:25:33Z",
+          "updatedAt": "2026-12-08T11:04:57Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -384,8 +356,8 @@
           "fullName": "xikhar/papercraft",
           "url": "https://github.com/xikhar/papercraft",
           "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-          "stars": 3757,
-          "forks": 353,
+          "stars": 3823,
+          "forks": 362,
           "openIssues": 8,
           "language": "JavaScript",
           "owner": {
@@ -396,8 +368,80 @@
           "topics": [],
           "createdAt": "2026-11-21T00:29:56Z",
           "pushedAt": "2026-11-28T00:04:30Z",
-          "updatedAt": "2026-12-08T03:27:57Z",
+          "updatedAt": "2026-12-08T10:27:31Z",
           "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1456590729,
+          "name": "openset-llm",
+          "fullName": "opensetlabs/openset-llm",
+          "url": "https://github.com/opensetlabs/openset-llm",
+          "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+          "stars": 3577,
+          "forks": 408,
+          "openIssues": 47,
+          "language": "Python",
+          "owner": {
+            "login": "opensetlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355911895?v=4",
+            "url": "https://github.com/opensetlabs"
+          },
+          "topics": [
+            "ai",
+            "avx512",
+            "cpu-inference",
+            "edge-ai",
+            "gguf",
+            "inference-engine",
+            "llama-cpp",
+            "llm",
+            "llm-inference",
+            "local-ai",
+            "local-llm",
+            "no-gpu",
+            "on-device-ai",
+            "openai-api",
+            "openai-compatible",
+            "quantization",
+            "qwen",
+            "self-hosted",
+            "speculative-decoding",
+            "ternary"
+          ],
+          "createdAt": "2026-11-13T12:45:59Z",
+          "pushedAt": "2026-12-04T04:32:12Z",
+          "updatedAt": "2026-12-08T10:52:44Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1452008226,
+          "name": "HolyArrs",
+          "fullName": "HolyArrs/HolyArrs",
+          "url": "https://github.com/HolyArrs/HolyArrs",
+          "description": "One self-hosted app for your shows, movies and music.",
+          "stars": 3486,
+          "forks": 235,
+          "openIssues": 152,
+          "language": "Go",
+          "owner": {
+            "login": "HolyArrs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/348458842?v=4",
+            "url": "https://github.com/HolyArrs"
+          },
+          "topics": [
+            "docker",
+            "homelab",
+            "jellyfin",
+            "media-server",
+            "plex",
+            "self-hosted"
+          ],
+          "createdAt": "2026-11-09T23:53:25Z",
+          "pushedAt": "2026-12-08T11:03:32Z",
+          "updatedAt": "2026-12-08T11:00:11Z",
+          "license": "AGPL-3.0",
           "rankGain": 2
         }
       ],
@@ -493,6 +537,37 @@
           "pushedAt": "2026-12-07T05:08:31Z",
           "updatedAt": "2026-12-07T08:39:31Z",
           "license": "AGPL-3.0"
+        },
+        {
+          "id": 1467880545,
+          "name": "Stream-Tube-Desktop",
+          "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+          "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+          "stars": 2445,
+          "forks": 255,
+          "openIssues": 140,
+          "language": "Rust",
+          "owner": {
+            "login": "Avaneesh-Inamdar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/104128879?v=4",
+            "url": "https://github.com/Avaneesh-Inamdar"
+          },
+          "topics": [
+            "dearrow",
+            "desktop-app",
+            "gpui",
+            "mpv",
+            "rust",
+            "sponsorblock",
+            "windows",
+            "youtube",
+            "youtube-client"
+          ],
+          "createdAt": "2026-11-22T18:50:17Z",
+          "pushedAt": "2026-12-05T17:27:37Z",
+          "updatedAt": "2026-12-07T08:36:18Z",
+          "license": "MIT"
         }
       ]
     },
@@ -504,9 +579,9 @@
           "fullName": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
-          "stars": 334525,
-          "forks": 29942,
-          "openIssues": 384,
+          "stars": 334725,
+          "forks": 29905,
+          "openIssues": 382,
           "language": "Shell",
           "owner": {
             "login": "obra",
@@ -524,8 +599,8 @@
             "superpowers"
           ],
           "createdAt": "2025-10-09T19:45:18Z",
-          "pushedAt": "2026-12-08T01:40:04Z",
-          "updatedAt": "2026-12-08T03:27:07Z",
+          "pushedAt": "2026-12-08T04:44:40Z",
+          "updatedAt": "2026-12-08T11:02:53Z",
           "license": "MIT"
         },
         {
@@ -534,8 +609,8 @@
           "fullName": "TheAlgorithms/Python",
           "url": "https://github.com/TheAlgorithms/Python",
           "description": "All Algorithms implemented in Python",
-          "stars": 226692,
-          "forks": 51371,
+          "stars": 226703,
+          "forks": 51373,
           "openIssues": 189,
           "language": "Python",
           "owner": {
@@ -560,8 +635,8 @@
             "sorts"
           ],
           "createdAt": "2016-07-16T09:44:01Z",
-          "pushedAt": "2026-12-07T19:10:43Z",
-          "updatedAt": "2026-12-08T03:27:34Z",
+          "pushedAt": "2026-12-08T10:48:34Z",
+          "updatedAt": "2026-12-08T10:18:01Z",
           "license": "MIT"
         }
       ],
@@ -633,7 +708,50 @@
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1031912724,
+          "name": "cc-switch",
+          "fullName": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+          "stars": 159851,
+          "forks": 10413,
+          "openIssues": 725,
+          "language": "Rust",
+          "owner": {
+            "login": "farion1231",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
+            "url": "https://github.com/farion1231"
+          },
+          "topics": [
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-app",
+            "grok",
+            "grokbuild",
+            "hermes",
+            "kimi-code",
+            "mcp",
+            "open-source",
+            "opencode",
+            "pi",
+            "provider-management",
+            "rust",
+            "skills",
+            "skills-management",
+            "tauri",
+            "wsl-support"
+          ],
+          "createdAt": "2025-08-04T14:16:16Z",
+          "pushedAt": "2026-12-08T10:05:55Z",
+          "updatedAt": "2026-12-08T10:59:30Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "secTraffic": {
@@ -758,7 +876,7 @@
           "fullName": "crazy-max/WindowsSpyBlocker",
           "url": "https://github.com/crazy-max/WindowsSpyBlocker",
           "description": "Block spying and tracking on Windows",
-          "stars": 5243,
+          "stars": 5242,
           "forks": 393,
           "openIssues": 47,
           "language": "Go",
@@ -784,7 +902,7 @@
           ],
           "createdAt": "2016-03-04T21:03:47Z",
           "pushedAt": "2026-11-25T02:22:31Z",
-          "updatedAt": "2026-12-07T05:04:28Z",
+          "updatedAt": "2026-12-08T09:38:04Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -865,8 +983,8 @@
           "fullName": "cifertech/ESP32-DIV",
           "url": "https://github.com/cifertech/ESP32-DIV",
           "description": "ESP32DIV is a multi-purpose wireless offensive and defensive toolkit powered by an ESP32",
-          "stars": 4480,
-          "forks": 596,
+          "stars": 4482,
+          "forks": 597,
           "openIssues": 162,
           "language": "C++",
           "owner": {
@@ -898,7 +1016,7 @@
           ],
           "createdAt": "2023-10-01T15:02:48Z",
           "pushedAt": "2026-11-30T10:39:21Z",
-          "updatedAt": "2026-12-07T13:08:41Z",
+          "updatedAt": "2026-12-08T07:43:42Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -1025,9 +1143,9 @@
           "fullName": "the-tcpdump-group/tcpdump",
           "url": "https://github.com/the-tcpdump-group/tcpdump",
           "description": "the TCPdump network dissector",
-          "stars": 3280,
-          "forks": 948,
-          "openIssues": 138,
+          "stars": 3281,
+          "forks": 949,
+          "openIssues": 139,
           "language": "C",
           "owner": {
             "login": "the-tcpdump-group",
@@ -1050,7 +1168,7 @@
           ],
           "createdAt": "2013-04-14T21:46:15Z",
           "pushedAt": "2026-12-06T00:18:17Z",
-          "updatedAt": "2026-12-07T09:48:33Z",
+          "updatedAt": "2026-12-08T07:24:20Z",
           "license": "NOASSERTION",
           "rankGain": 2
         },
@@ -1168,9 +1286,9 @@
     },
     "breakout": {
       "total": 50,
-      "newcomers": 3,
+      "newcomers": 4,
       "risers": 10,
-      "dropped": 3
+      "dropped": 4
     },
     "activeWeek": {
       "total": 50,
@@ -1181,7 +1299,7 @@
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "secTraffic": {
