@@ -1,19 +1,52 @@
 {
-  "generatedAt": "2026-12-16T06:57:18.524Z",
+  "generatedAt": "2026-12-16T11:50:26.618Z",
   "date": "2026-12-16",
   "categories": {
     "allTime": {
       "newcomers": [],
       "risers": [
         {
+          "id": 1266797999,
+          "name": "ponytail",
+          "fullName": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 214338,
+          "forks": 12732,
+          "openIssues": 401,
+          "language": "JavaScript",
+          "owner": {
+            "login": "DietrichGebert",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4",
+            "url": "https://github.com/DietrichGebert"
+          },
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "cursor-rules",
+            "developer-tools",
+            "llm",
+            "prompt-engineering",
+            "yagni"
+          ],
+          "createdAt": "2026-06-12T00:52:37Z",
+          "pushedAt": "2026-12-14T17:44:57Z",
+          "updatedAt": "2026-12-16T11:49:25Z",
+          "license": "MIT",
+          "rankGain": 1
+        },
+        {
           "id": 1183888342,
           "name": "orca",
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 186980,
-          "forks": 12039,
-          "openIssues": 13615,
+          "stars": 187756,
+          "forks": 12100,
+          "openIssues": 13776,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -43,8 +76,8 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-16T06:56:43Z",
-          "updatedAt": "2026-12-16T06:56:38Z",
+          "pushedAt": "2026-12-16T11:49:51Z",
+          "updatedAt": "2026-12-16T11:48:52Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -59,9 +92,9 @@
           "fullName": "onekb/OpenUU",
           "url": "https://github.com/onekb/OpenUU",
           "description": "暂无描述",
-          "stars": 2965,
-          "forks": 256,
-          "openIssues": 34,
+          "stars": 2984,
+          "forks": 258,
+          "openIssues": 33,
           "language": "Swift",
           "owner": {
             "login": "onekb",
@@ -70,8 +103,8 @@
           },
           "topics": [],
           "createdAt": "2026-11-20T07:01:28Z",
-          "pushedAt": "2026-12-16T06:37:47Z",
-          "updatedAt": "2026-12-16T06:53:52Z",
+          "pushedAt": "2026-12-16T10:51:40Z",
+          "updatedAt": "2026-12-16T11:15:21Z",
           "license": "MIT"
         },
         {
@@ -80,9 +113,9 @@
           "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
           "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
           "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
-          "stars": 2925,
-          "forks": 305,
-          "openIssues": 167,
+          "stars": 2934,
+          "forks": 306,
+          "openIssues": 169,
           "language": "Rust",
           "owner": {
             "login": "Avaneesh-Inamdar",
@@ -102,7 +135,7 @@
           ],
           "createdAt": "2026-11-22T18:50:17Z",
           "pushedAt": "2026-12-13T19:30:42Z",
-          "updatedAt": "2026-12-16T06:30:02Z",
+          "updatedAt": "2026-12-16T11:37:24Z",
           "license": "MIT"
         },
         {
@@ -111,8 +144,8 @@
           "fullName": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
           "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "stars": 2770,
-          "forks": 227,
+          "stars": 2835,
+          "forks": 233,
           "openIssues": 38,
           "language": "Python",
           "owner": {
@@ -132,8 +165,8 @@
             "vllm"
           ],
           "createdAt": "2026-12-11T04:21:45Z",
-          "pushedAt": "2026-12-16T06:54:03Z",
-          "updatedAt": "2026-12-16T06:54:45Z",
+          "pushedAt": "2026-12-16T09:16:13Z",
+          "updatedAt": "2026-12-16T11:37:36Z",
           "license": "Apache-2.0"
         },
         {
@@ -142,7 +175,7 @@
           "fullName": "os6/nospeaker",
           "url": "https://github.com/os6/nospeaker",
           "description": "make your macbook's trackpad talk using its haptic motor",
-          "stars": 2509,
+          "stars": 2516,
           "forks": 155,
           "openIssues": 28,
           "language": "Swift",
@@ -159,41 +192,39 @@
           ],
           "createdAt": "2026-11-22T12:05:54Z",
           "pushedAt": "2026-11-24T02:43:05Z",
-          "updatedAt": "2026-12-16T00:57:41Z",
+          "updatedAt": "2026-12-16T11:48:42Z",
           "license": "MIT"
         },
         {
-          "id": 1463835167,
-          "name": "h3-ncnn-vulkan",
-          "fullName": "nihui/h3-ncnn-vulkan",
-          "url": "https://github.com/nihui/h3-ncnn-vulkan",
-          "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
-          "stars": 2497,
-          "forks": 280,
-          "openIssues": 39,
-          "language": "C++",
+          "id": 1465531278,
+          "name": "sprite-stacking",
+          "fullName": "danielwh2/sprite-stacking",
+          "url": "https://github.com/danielwh2/sprite-stacking",
+          "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+          "stars": 2509,
+          "forks": 202,
+          "openIssues": 2,
+          "language": "HTML",
           "owner": {
-            "login": "nihui",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/171016?v=4",
-            "url": "https://github.com/nihui"
+            "login": "danielwh2",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/51721416?v=4",
+            "url": "https://github.com/danielwh2"
           },
           "topics": [
-            "amd",
-            "apple",
-            "h3",
-            "intel",
-            "linux",
-            "macos",
-            "minimax-h3",
-            "ncnn",
-            "nvidia",
-            "vulkan",
-            "windows"
+            "agent-skills",
+            "claude-code",
+            "codex",
+            "cursor",
+            "fake-3d",
+            "gamedev",
+            "pixel-art",
+            "sprite-stacking",
+            "voxel"
           ],
-          "createdAt": "2026-11-19T07:55:11Z",
-          "pushedAt": "2026-12-14T11:58:54Z",
-          "updatedAt": "2026-12-16T06:49:19Z",
-          "license": "Apache-2.0"
+          "createdAt": "2026-11-20T14:32:43Z",
+          "pushedAt": "2026-12-11T22:18:44Z",
+          "updatedAt": "2026-12-16T11:29:22Z",
+          "license": "MIT"
         }
       ],
       "risers": [
@@ -203,9 +234,9 @@
           "fullName": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "stars": 10355,
-          "forks": 1829,
-          "openIssues": 737,
+          "stars": 13058,
+          "forks": 2314,
+          "openIssues": 886,
           "language": "Python",
           "owner": {
             "login": "walidboulanouar",
@@ -227,10 +258,10 @@
             "voice-assistant"
           ],
           "createdAt": "2026-12-15T00:03:35Z",
-          "pushedAt": "2026-12-16T06:35:31Z",
-          "updatedAt": "2026-12-16T06:57:12Z",
+          "pushedAt": "2026-12-16T10:59:12Z",
+          "updatedAt": "2026-12-16T11:50:10Z",
           "license": "MIT",
-          "rankGain": 20
+          "rankGain": 23
         },
         {
           "id": 1480643791,
@@ -238,9 +269,9 @@
           "fullName": "LewisOrton/tailremote",
           "url": "https://github.com/LewisOrton/tailremote",
           "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-          "stars": 7865,
-          "forks": 661,
-          "openIssues": 55,
+          "stars": 8301,
+          "forks": 700,
+          "openIssues": 56,
           "language": "C",
           "owner": {
             "login": "LewisOrton",
@@ -264,8 +295,85 @@
           ],
           "createdAt": "2026-12-02T11:33:28Z",
           "pushedAt": "2026-12-15T11:45:50Z",
-          "updatedAt": "2026-12-16T06:56:06Z",
+          "updatedAt": "2026-12-16T11:50:16Z",
           "license": "AGPL-3.0",
+          "rankGain": 7
+        },
+        {
+          "id": 1460716130,
+          "name": "nekodrop",
+          "fullName": "zheznanohana/nekodrop",
+          "url": "https://github.com/zheznanohana/nekodrop",
+          "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+          "stars": 4015,
+          "forks": 273,
+          "openIssues": 24,
+          "language": "C#",
+          "owner": {
+            "login": "zheznanohana",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
+            "url": "https://github.com/zheznanohana"
+          },
+          "topics": [
+            "airdrop",
+            "awdl",
+            "cpp20",
+            "csharp",
+            "iwlwifi",
+            "wifi",
+            "windows"
+          ],
+          "createdAt": "2026-11-17T00:12:03Z",
+          "pushedAt": "2026-12-16T11:39:48Z",
+          "updatedAt": "2026-12-16T11:32:36Z",
+          "license": "GPL-2.0",
+          "rankGain": 6
+        },
+        {
+          "id": 1488556006,
+          "name": "Qwen-SVG",
+          "fullName": "QwenLM/Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "description": "暂无描述",
+          "stars": 3384,
+          "forks": 143,
+          "openIssues": 8,
+          "language": "Other",
+          "owner": {
+            "login": "QwenLM",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
+            "url": "https://github.com/QwenLM"
+          },
+          "topics": [],
+          "createdAt": "2026-12-08T14:10:15Z",
+          "pushedAt": "2026-12-11T06:28:27Z",
+          "updatedAt": "2026-12-16T11:48:18Z",
+          "license": null,
+          "rankGain": 6
+        },
+        {
+          "id": 1491482026,
+          "name": "awesome-free-ai-apis",
+          "fullName": "RitOnchain/awesome-free-ai-apis",
+          "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+          "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+          "stars": 3018,
+          "forks": 359,
+          "openIssues": 13,
+          "language": "Python",
+          "owner": {
+            "login": "RitOnchain",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/184302462?v=4",
+            "url": "https://github.com/RitOnchain"
+          },
+          "topics": [
+            "awesome-list",
+            "free-llm-api"
+          ],
+          "createdAt": "2026-12-10T15:21:20Z",
+          "pushedAt": "2026-12-10T21:54:21Z",
+          "updatedAt": "2026-12-16T10:59:57Z",
+          "license": "NOASSERTION",
           "rankGain": 6
         },
         {
@@ -274,8 +382,8 @@
           "fullName": "51bodila/quant-trading-math",
           "url": "https://github.com/51bodila/quant-trading-math",
           "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "stars": 4007,
-          "forks": 879,
+          "stars": 4022,
+          "forks": 880,
           "openIssues": 8,
           "language": "Python",
           "owner": {
@@ -293,7 +401,7 @@
           ],
           "createdAt": "2026-12-09T22:03:13Z",
           "pushedAt": "2026-12-10T17:31:23Z",
-          "updatedAt": "2026-12-16T06:34:11Z",
+          "updatedAt": "2026-12-16T11:43:25Z",
           "license": "MIT",
           "rankGain": 5
         },
@@ -303,8 +411,8 @@
           "fullName": "anshpay/simbox",
           "url": "https://github.com/anshpay/simbox",
           "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-          "stars": 3501,
-          "forks": 319,
+          "stars": 3521,
+          "forks": 321,
           "openIssues": 6,
           "language": "Python",
           "owner": {
@@ -328,57 +436,49 @@
           ],
           "createdAt": "2026-12-08T11:49:20Z",
           "pushedAt": "2026-12-15T12:03:37Z",
-          "updatedAt": "2026-12-16T06:35:03Z",
+          "updatedAt": "2026-12-16T11:46:31Z",
           "license": "MIT",
           "rankGain": 5
         },
         {
-          "id": 1471654666,
-          "name": "AmericasLauncher",
-          "fullName": "isaac-btw/AmericasLauncher",
-          "url": "https://github.com/isaac-btw/AmericasLauncher",
-          "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
-          "stars": 3372,
-          "forks": 298,
-          "openIssues": 34,
-          "language": "C#",
+          "id": 1489850156,
+          "name": "langcore-live2d-studio",
+          "fullName": "Misakago/langcore-live2d-studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio",
+          "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+          "stars": 3499,
+          "forks": 393,
+          "openIssues": 69,
+          "language": "TypeScript",
           "owner": {
-            "login": "isaac-btw",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/350540076?v=4",
-            "url": "https://github.com/isaac-btw"
+            "login": "Misakago",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/114428061?v=4",
+            "url": "https://github.com/Misakago"
           },
           "topics": [
-            "launcher",
-            "port",
-            "windows",
-            "xbox"
+            "2d-animation",
+            "agent-skills",
+            "ai-agent",
+            "anime",
+            "arkit",
+            "avatar",
+            "cloudflare-workers",
+            "face-tracking",
+            "gemini",
+            "live2d",
+            "mediapipe",
+            "nano-banana-3",
+            "physics",
+            "react",
+            "typescript",
+            "vtuber",
+            "webgl2",
+            "zero-sdk"
           ],
-          "createdAt": "2026-11-25T11:02:41Z",
-          "pushedAt": "2026-12-16T04:01:16Z",
-          "updatedAt": "2026-12-16T06:19:04Z",
-          "license": "GPL-3.0",
-          "rankGain": 5
-        },
-        {
-          "id": 1488556006,
-          "name": "Qwen-SVG",
-          "fullName": "QwenLM/Qwen-SVG",
-          "url": "https://github.com/QwenLM/Qwen-SVG",
-          "description": "暂无描述",
-          "stars": 3359,
-          "forks": 143,
-          "openIssues": 8,
-          "language": "Other",
-          "owner": {
-            "login": "QwenLM",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
-            "url": "https://github.com/QwenLM"
-          },
-          "topics": [],
-          "createdAt": "2026-12-08T14:10:15Z",
-          "pushedAt": "2026-12-11T06:28:27Z",
-          "updatedAt": "2026-12-16T06:35:02Z",
-          "license": null,
+          "createdAt": "2026-12-09T12:17:22Z",
+          "pushedAt": "2026-12-15T15:01:01Z",
+          "updatedAt": "2026-12-16T11:21:31Z",
+          "license": "AGPL-3.0",
           "rankGain": 5
         },
         {
@@ -387,8 +487,8 @@
           "fullName": "ibelick/skills",
           "url": "https://github.com/ibelick/skills",
           "description": "Making things with agents.",
-          "stars": 3345,
-          "forks": 149,
+          "stars": 3375,
+          "forks": 151,
           "openIssues": 2,
           "language": "Markdown",
           "owner": {
@@ -401,7 +501,7 @@
           ],
           "createdAt": "2026-11-30T08:15:42Z",
           "pushedAt": "2026-12-11T08:53:32Z",
-          "updatedAt": "2026-12-16T06:51:11Z",
+          "updatedAt": "2026-12-16T11:43:47Z",
           "license": "MIT",
           "rankGain": 5
         },
@@ -411,8 +511,8 @@
           "fullName": "MiniMax-AI/MFlashKV",
           "url": "https://github.com/MiniMax-AI/MFlashKV",
           "description": "暂无描述",
-          "stars": 3263,
-          "forks": 350,
+          "stars": 3272,
+          "forks": 352,
           "openIssues": 20,
           "language": "C++",
           "owner": {
@@ -423,73 +523,8 @@
           "topics": [],
           "createdAt": "2026-12-05T06:13:39Z",
           "pushedAt": "2026-12-15T18:33:23Z",
-          "updatedAt": "2026-12-16T05:55:28Z",
+          "updatedAt": "2026-12-16T11:34:51Z",
           "license": "MIT",
-          "rankGain": 5
-        },
-        {
-          "id": 1480724426,
-          "name": "MRNote",
-          "fullName": "mrnote-ai/MRNote",
-          "url": "https://github.com/mrnote-ai/MRNote",
-          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-          "stars": 3202,
-          "forks": 253,
-          "openIssues": 0,
-          "language": "TypeScript",
-          "owner": {
-            "login": "mrnote-ai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/363962482?v=4",
-            "url": "https://github.com/mrnote-ai"
-          },
-          "topics": [
-            "ai",
-            "app",
-            "crdt",
-            "docx",
-            "editor",
-            "electron",
-            "knowledge-base",
-            "markdown",
-            "mcp",
-            "miro",
-            "notes",
-            "notion",
-            "notion-alternative",
-            "office-suite",
-            "pptx",
-            "table",
-            "whiteboard",
-            "wiki",
-            "workspace",
-            "xlsx"
-          ],
-          "createdAt": "2026-12-02T12:46:30Z",
-          "pushedAt": "2026-12-12T22:49:07Z",
-          "updatedAt": "2026-12-16T06:54:20Z",
-          "license": "AGPL-3.0",
-          "rankGain": 5
-        },
-        {
-          "id": 1486665636,
-          "name": "zword",
-          "fullName": "sai2fast/zword",
-          "url": "https://github.com/sai2fast/zword",
-          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "stars": 3108,
-          "forks": 386,
-          "openIssues": 11,
-          "language": "Rust",
-          "owner": {
-            "login": "sai2fast",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/87082093?v=4",
-            "url": "https://github.com/sai2fast"
-          },
-          "topics": [],
-          "createdAt": "2026-12-07T06:58:03Z",
-          "pushedAt": "2026-12-16T00:51:10Z",
-          "updatedAt": "2026-12-16T06:13:00Z",
-          "license": "Apache-2.0",
           "rankGain": 5
         }
       ],
@@ -666,8 +701,8 @@
           "fullName": "Shubhamsaboo/awesome-llm-apps",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-          "stars": 148216,
-          "forks": 21890,
+          "stars": 148239,
+          "forks": 21894,
           "openIssues": 49,
           "language": "Python",
           "owner": {
@@ -683,20 +718,53 @@
           ],
           "createdAt": "2024-04-29T05:30:25Z",
           "pushedAt": "2026-12-11T20:29:35Z",
-          "updatedAt": "2026-12-16T06:54:34Z",
+          "updatedAt": "2026-12-16T11:49:15Z",
           "license": "Apache-2.0"
         }
       ],
       "risers": [
+        {
+          "id": 1266797999,
+          "name": "ponytail",
+          "fullName": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 214338,
+          "forks": 12732,
+          "openIssues": 401,
+          "language": "JavaScript",
+          "owner": {
+            "login": "DietrichGebert",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/137048761?v=4",
+            "url": "https://github.com/DietrichGebert"
+          },
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "claude",
+            "claude-code",
+            "claude-code-plugin",
+            "cursor-rules",
+            "developer-tools",
+            "llm",
+            "prompt-engineering",
+            "yagni"
+          ],
+          "createdAt": "2026-06-12T00:52:37Z",
+          "pushedAt": "2026-12-14T17:44:57Z",
+          "updatedAt": "2026-12-16T11:49:25Z",
+          "license": "MIT",
+          "rankGain": 1
+        },
         {
           "id": 888092115,
           "name": "markitdown",
           "fullName": "microsoft/markitdown",
           "url": "https://github.com/microsoft/markitdown",
           "description": "Python tool for converting files and office documents to Markdown.",
-          "stars": 202180,
-          "forks": 15495,
-          "openIssues": 950,
+          "stars": 202229,
+          "forks": 15505,
+          "openIssues": 953,
           "language": "Python",
           "owner": {
             "login": "microsoft",
@@ -714,7 +782,7 @@
           ],
           "createdAt": "2024-11-13T19:56:40Z",
           "pushedAt": "2026-12-14T08:12:46Z",
-          "updatedAt": "2026-12-16T06:49:37Z",
+          "updatedAt": "2026-12-16T11:49:59Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -725,8 +793,8 @@
           "url": "https://github.com/tensorflow/tensorflow",
           "description": "An Open Source Machine Learning Framework for Everyone",
           "stars": 200166,
-          "forks": 77176,
-          "openIssues": 3505,
+          "forks": 77179,
+          "openIssues": 3501,
           "language": "C++",
           "owner": {
             "login": "tensorflow",
@@ -744,8 +812,8 @@
             "tensorflow"
           ],
           "createdAt": "2015-11-07T01:19:20Z",
-          "pushedAt": "2026-12-16T06:36:46Z",
-          "updatedAt": "2026-12-16T06:46:22Z",
+          "pushedAt": "2026-12-16T11:46:49Z",
+          "updatedAt": "2026-12-16T11:29:45Z",
           "license": "Apache-2.0",
           "rankGain": 1
         },
@@ -755,8 +823,8 @@
           "fullName": "avelino/awesome-go",
           "url": "https://github.com/avelino/awesome-go",
           "description": "A curated list of awesome Go frameworks, libraries and software",
-          "stars": 199832,
-          "forks": 13871,
+          "stars": 199863,
+          "forks": 13873,
           "openIssues": 77,
           "language": "Go",
           "owner": {
@@ -773,8 +841,8 @@
             "hacktoberfest"
           ],
           "createdAt": "2014-07-06T13:42:15Z",
-          "pushedAt": "2026-12-15T23:22:12Z",
-          "updatedAt": "2026-12-16T06:56:46Z",
+          "pushedAt": "2026-12-16T10:00:07Z",
+          "updatedAt": "2026-12-16T11:49:00Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -784,9 +852,9 @@
           "fullName": "ultraworkers/claw-code",
           "url": "https://github.com/ultraworkers/claw-code",
           "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-          "stars": 194448,
-          "forks": 106697,
-          "openIssues": 1,
+          "stars": 194441,
+          "forks": 106691,
+          "openIssues": 2,
           "language": "Rust",
           "owner": {
             "login": "ultraworkers",
@@ -795,8 +863,8 @@
           },
           "topics": [],
           "createdAt": "2026-03-31T08:58:08Z",
-          "pushedAt": "2026-12-16T06:06:42Z",
-          "updatedAt": "2026-12-16T06:15:20Z",
+          "pushedAt": "2026-12-16T11:29:35Z",
+          "updatedAt": "2026-12-16T11:46:15Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -806,9 +874,9 @@
           "fullName": "microsoft/vscode",
           "url": "https://github.com/microsoft/vscode",
           "description": "Visual Studio Code",
-          "stars": 194403,
-          "forks": 43807,
-          "openIssues": 21859,
+          "stars": 194406,
+          "forks": 43810,
+          "openIssues": 21846,
           "language": "TypeScript",
           "owner": {
             "login": "microsoft",
@@ -823,8 +891,8 @@
             "visual-studio-code"
           ],
           "createdAt": "2015-09-03T20:23:38Z",
-          "pushedAt": "2026-12-16T06:50:08Z",
-          "updatedAt": "2026-12-16T06:52:04Z",
+          "pushedAt": "2026-12-16T11:50:04Z",
+          "updatedAt": "2026-12-16T11:21:07Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -834,9 +902,9 @@
           "fullName": "ohmyzsh/ohmyzsh",
           "url": "https://github.com/ohmyzsh/ohmyzsh",
           "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-          "stars": 191243,
-          "forks": 26857,
-          "openIssues": 85,
+          "stars": 191244,
+          "forks": 26858,
+          "openIssues": 80,
           "language": "Shell",
           "owner": {
             "login": "ohmyzsh",
@@ -861,8 +929,8 @@
             "zsh-configuration"
           ],
           "createdAt": "2009-08-28T18:15:37Z",
-          "pushedAt": "2026-12-15T08:30:58Z",
-          "updatedAt": "2026-12-16T06:56:42Z",
+          "pushedAt": "2026-12-16T10:42:43Z",
+          "updatedAt": "2026-12-16T11:41:17Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -872,9 +940,9 @@
           "fullName": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 190331,
-          "forks": 19637,
-          "openIssues": 5195,
+          "stars": 190348,
+          "forks": 19643,
+          "openIssues": 5207,
           "language": "Go",
           "owner": {
             "login": "ollama",
@@ -898,8 +966,8 @@
             "qwen"
           ],
           "createdAt": "2023-06-26T19:39:32Z",
-          "pushedAt": "2026-12-16T06:12:04Z",
-          "updatedAt": "2026-12-16T06:52:16Z",
+          "pushedAt": "2026-12-16T11:23:09Z",
+          "updatedAt": "2026-12-16T11:44:21Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -909,9 +977,9 @@
           "fullName": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188535,
-          "forks": 45783,
-          "openIssues": 809,
+          "stars": 188536,
+          "forks": 45781,
+          "openIssues": 814,
           "language": "Python",
           "owner": {
             "login": "Significant-Gravitas",
@@ -941,8 +1009,8 @@
             "workflow-automation"
           ],
           "createdAt": "2023-03-16T09:21:07Z",
-          "pushedAt": "2026-12-16T05:22:40Z",
-          "updatedAt": "2026-12-16T06:56:53Z",
+          "pushedAt": "2026-12-16T11:47:34Z",
+          "updatedAt": "2026-12-16T11:21:52Z",
           "license": "NOASSERTION",
           "rankGain": 1
         },
@@ -952,9 +1020,9 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 186980,
-          "forks": 12039,
-          "openIssues": 13615,
+          "stars": 187756,
+          "forks": 12100,
+          "openIssues": 13776,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -984,51 +1052,9 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-16T06:56:43Z",
-          "updatedAt": "2026-12-16T06:56:38Z",
+          "pushedAt": "2026-12-16T11:49:51Z",
+          "updatedAt": "2026-12-16T11:48:52Z",
           "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 31792824,
-          "name": "flutter",
-          "fullName": "flutter/flutter",
-          "url": "https://github.com/flutter/flutter",
-          "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-          "stars": 181627,
-          "forks": 31827,
-          "openIssues": 13742,
-          "language": "Dart",
-          "owner": {
-            "login": "flutter",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/14101776?v=4",
-            "url": "https://github.com/flutter"
-          },
-          "topics": [
-            "android",
-            "app-framework",
-            "cross-platform",
-            "dart",
-            "dart-platform",
-            "desktop",
-            "flutter",
-            "flutter-package",
-            "fuchsia",
-            "ios",
-            "linux-desktop",
-            "macos",
-            "material-design",
-            "mobile",
-            "mobile-development",
-            "skia",
-            "web",
-            "web-framework",
-            "windows"
-          ],
-          "createdAt": "2015-03-06T22:54:58Z",
-          "pushedAt": "2026-12-16T06:54:16Z",
-          "updatedAt": "2026-12-16T06:40:40Z",
-          "license": "BSD-3-Clause",
           "rankGain": 1
         }
       ],
@@ -1070,8 +1096,8 @@
           "fullName": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 127043,
-          "forks": 7753,
+          "stars": 127131,
+          "forks": 7758,
           "openIssues": 71,
           "language": "Rust",
           "owner": {
@@ -1088,7 +1114,7 @@
           ],
           "createdAt": "2025-11-16T01:52:04Z",
           "pushedAt": "2026-12-16T06:15:49Z",
-          "updatedAt": "2026-12-16T06:56:36Z",
+          "updatedAt": "2026-12-16T11:50:19Z",
           "license": "Apache-2.0",
           "rankGain": 1
         }
@@ -1134,7 +1160,7 @@
             "youtube-dlp"
           ],
           "createdAt": "2024-08-16T13:33:09Z",
-          "pushedAt": "2026-12-15T11:02:03Z",
+          "pushedAt": "2026-12-16T10:41:10Z",
           "updatedAt": "2026-12-15T10:17:19Z",
           "license": "GPL-3.0"
         },
@@ -1232,7 +1258,7 @@
           "description": "Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support",
           "stars": 3438,
           "forks": 352,
-          "openIssues": 170,
+          "openIssues": 166,
           "language": "Go",
           "owner": {
             "login": "AdguardTeam",
@@ -1316,7 +1342,7 @@
             "sniffer"
           ],
           "createdAt": "2013-04-14T21:46:36Z",
-          "pushedAt": "2026-12-15T19:01:49Z",
+          "pushedAt": "2026-12-16T10:04:50Z",
           "updatedAt": "2026-12-15T20:29:26Z",
           "license": "NOASSERTION",
           "rankGain": 2
@@ -1354,9 +1380,9 @@
           "fullName": "wolfSSL/wolfssl",
           "url": "https://github.com/wolfSSL/wolfssl",
           "description": "The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.",
-          "stars": 3015,
+          "stars": 3016,
           "forks": 1091,
-          "openIssues": 262,
+          "openIssues": 264,
           "language": "C",
           "owner": {
             "login": "wolfSSL",
@@ -1387,7 +1413,7 @@
           ],
           "createdAt": "2015-01-07T18:50:58Z",
           "pushedAt": "2026-12-16T03:48:28Z",
-          "updatedAt": "2026-12-15T08:22:16Z",
+          "updatedAt": "2026-12-16T08:01:51Z",
           "license": "GPL-3.0",
           "rankGain": 2
         },
@@ -1620,7 +1646,7 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 2,
       "dropped": 0
     },
     "breakout": {
