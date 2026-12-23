@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:21:45.575Z",
+  "generatedAt": "2026-12-23T19:55:10.957Z",
   "date": "2026-12-23",
   "categories": {
     "allTime": {
@@ -15,9 +15,9 @@
           "fullName": "21ar/open-ui",
           "url": "https://github.com/21ar/open-ui",
           "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-          "stars": 2884,
-          "forks": 321,
-          "openIssues": 2,
+          "stars": 3481,
+          "forks": 376,
+          "openIssues": 3,
           "language": "Python",
           "owner": {
             "login": "21ar",
@@ -26,9 +26,34 @@
           },
           "topics": [],
           "createdAt": "2026-12-21T06:15:06Z",
-          "pushedAt": "2026-12-23T03:56:02Z",
-          "updatedAt": "2026-12-23T06:21:27Z",
+          "pushedAt": "2026-12-23T12:17:07Z",
+          "updatedAt": "2026-12-23T19:54:14Z",
           "license": null
+        },
+        {
+          "id": 1478274710,
+          "name": "spannercg",
+          "fullName": "cloudspannerecosystem/spannercg",
+          "url": "https://github.com/cloudspannerecosystem/spannercg",
+          "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+          "stars": 3054,
+          "forks": 145,
+          "openIssues": 44,
+          "language": "TypeScript",
+          "owner": {
+            "login": "cloudspannerecosystem",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/59070510?v=4",
+            "url": "https://github.com/cloudspannerecosystem"
+          },
+          "topics": [
+            "code-graph",
+            "code-graphs",
+            "spanner-graph"
+          ],
+          "createdAt": "2026-11-30T18:29:29Z",
+          "pushedAt": "2026-12-22T22:48:44Z",
+          "updatedAt": "2026-12-23T19:54:46Z",
+          "license": "MIT"
         }
       ],
       "risers": [
@@ -38,9 +63,9 @@
           "fullName": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
           "description": "A stupidly fast language for building anything.",
-          "stars": 4641,
-          "forks": 105,
-          "openIssues": 636,
+          "stars": 6741,
+          "forks": 200,
+          "openIssues": 1180,
           "language": "C",
           "owner": {
             "login": "anomalyco",
@@ -48,7 +73,6 @@
             "url": "https://github.com/anomalyco"
           },
           "topics": [
-            "algebraic-effects",
             "blood",
             "cli",
             "compiler",
@@ -57,10 +81,10 @@
             "systems-programming"
           ],
           "createdAt": "2026-12-12T01:26:58Z",
-          "pushedAt": "2026-12-23T06:21:26Z",
-          "updatedAt": "2026-12-23T06:21:38Z",
+          "pushedAt": "2026-12-23T19:54:37Z",
+          "updatedAt": "2026-12-23T19:54:59Z",
           "license": "MIT",
-          "rankGain": 17
+          "rankGain": 25
         },
         {
           "id": 1486665636,
@@ -68,9 +92,9 @@
           "fullName": "sai2fast/zword",
           "url": "https://github.com/sai2fast/zword",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "stars": 5563,
-          "forks": 699,
-          "openIssues": 51,
+          "stars": 6030,
+          "forks": 749,
+          "openIssues": 71,
           "language": "Rust",
           "owner": {
             "login": "sai2fast",
@@ -80,8 +104,30 @@
           "topics": [],
           "createdAt": "2026-12-07T06:58:03Z",
           "pushedAt": "2026-12-22T01:24:34Z",
-          "updatedAt": "2026-12-23T06:21:32Z",
+          "updatedAt": "2026-12-23T19:52:18Z",
           "license": "Apache-2.0",
+          "rankGain": 4
+        },
+        {
+          "id": 1499332805,
+          "name": "OPPO-Pad-Mini-macOS-Release",
+          "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "stars": 3518,
+          "forks": 529,
+          "openIssues": 46,
+          "language": "C++",
+          "owner": {
+            "login": "GuangYiDing",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/33063398?v=4",
+            "url": "https://github.com/GuangYiDing"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T14:12:21Z",
+          "pushedAt": "2026-12-23T03:28:39Z",
+          "updatedAt": "2026-12-23T19:34:24Z",
+          "license": "NOASSERTION",
           "rankGain": 4
         },
         {
@@ -90,9 +136,9 @@
           "fullName": "saadkamal/opensky",
           "url": "https://github.com/saadkamal/opensky",
           "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "stars": 7548,
-          "forks": 1104,
-          "openIssues": 30,
+          "stars": 7806,
+          "forks": 1153,
+          "openIssues": 51,
           "language": "JavaScript",
           "owner": {
             "login": "saadkamal",
@@ -122,42 +168,52 @@
             "windows"
           ],
           "createdAt": "2026-12-14T22:23:08Z",
-          "pushedAt": "2026-12-23T06:19:18Z",
-          "updatedAt": "2026-12-23T06:21:31Z",
+          "pushedAt": "2026-12-23T19:13:34Z",
+          "updatedAt": "2026-12-23T19:48:51Z",
           "license": "MIT",
           "rankGain": 2
         },
         {
-          "id": 1502548912,
-          "name": "bob",
-          "fullName": "Bndrwe/bob",
-          "url": "https://github.com/Bndrwe/bob",
-          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-          "stars": 3187,
-          "forks": 282,
-          "openIssues": 47,
+          "id": 1475266930,
+          "name": "OpenUltron",
+          "fullName": "codeWithNitish01/OpenUltron",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+          "stars": 3446,
+          "forks": 564,
+          "openIssues": 52,
           "language": "Python",
           "owner": {
-            "login": "Bndrwe",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
-            "url": "https://github.com/Bndrwe"
+            "login": "codeWithNitish01",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/268613056?v=4",
+            "url": "https://github.com/codeWithNitish01"
           },
           "topics": [
-            "3d",
-            "agents",
-            "ai-agents",
-            "cad",
-            "llm-tools",
-            "mcp",
-            "path-tracing",
-            "rattle",
-            "render",
-            "rendering"
+            "ai-agent",
+            "ai-assistant",
+            "android",
+            "computer-use",
+            "jarvis",
+            "llm",
+            "local-first",
+            "nemotron",
+            "ollama",
+            "openjarvis",
+            "openrouter",
+            "privacy",
+            "python",
+            "react",
+            "speech-recognition",
+            "ultron",
+            "voice-assistant",
+            "wake-word",
+            "whisper",
+            "windows"
           ],
-          "createdAt": "2026-12-18T20:56:48Z",
-          "pushedAt": "2026-12-22T14:39:51Z",
-          "updatedAt": "2026-12-23T06:19:10Z",
-          "license": "MIT",
+          "createdAt": "2026-11-28T06:10:41Z",
+          "pushedAt": "2026-12-23T18:43:37Z",
+          "updatedAt": "2026-12-23T19:53:35Z",
+          "license": "Apache-2.0",
           "rankGain": 2
         },
         {
@@ -166,8 +222,8 @@
           "fullName": "51bodila/all-uncensored-ai",
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "stars": 8433,
-          "forks": 928,
+          "stars": 8509,
+          "forks": 944,
           "openIssues": 74,
           "language": "Python",
           "owner": {
@@ -192,7 +248,7 @@
           ],
           "createdAt": "2026-12-10T16:25:28Z",
           "pushedAt": "2026-12-21T07:18:02Z",
-          "updatedAt": "2026-12-23T05:18:40Z",
+          "updatedAt": "2026-12-23T19:42:29Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -202,9 +258,9 @@
           "fullName": "mxhm11cr/WSM",
           "url": "https://github.com/mxhm11cr/WSM",
           "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-          "stars": 8294,
+          "stars": 8344,
           "forks": 534,
-          "openIssues": 105,
+          "openIssues": 106,
           "language": "C++",
           "owner": {
             "login": "mxhm11cr",
@@ -214,7 +270,7 @@
           "topics": [],
           "createdAt": "2026-12-02T08:36:55Z",
           "pushedAt": "2026-12-20T17:05:09Z",
-          "updatedAt": "2026-12-23T06:10:56Z",
+          "updatedAt": "2026-12-23T19:55:00Z",
           "license": "Apache-2.0",
           "rankGain": 1
         },
@@ -224,9 +280,9 @@
           "fullName": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
           "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "stars": 7836,
-          "forks": 371,
-          "openIssues": 43,
+          "stars": 7907,
+          "forks": 378,
+          "openIssues": 42,
           "language": "Python",
           "owner": {
             "login": "ACE-Music",
@@ -245,8 +301,8 @@
             "vllm"
           ],
           "createdAt": "2026-12-11T04:21:45Z",
-          "pushedAt": "2026-12-23T05:30:25Z",
-          "updatedAt": "2026-12-23T06:18:32Z",
+          "pushedAt": "2026-12-23T10:43:44Z",
+          "updatedAt": "2026-12-23T19:50:13Z",
           "license": "Apache-2.0",
           "rankGain": 1
         },
@@ -256,9 +312,9 @@
           "fullName": "azakhary/humanoit",
           "url": "https://github.com/azakhary/humanoit",
           "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-          "stars": 6932,
-          "forks": 1005,
-          "openIssues": 28,
+          "stars": 7171,
+          "forks": 1055,
+          "openIssues": 18,
           "language": "JavaScript",
           "owner": {
             "login": "azakhary",
@@ -267,52 +323,51 @@
           },
           "topics": [],
           "createdAt": "2026-12-15T16:09:30Z",
-          "pushedAt": "2026-12-22T14:56:05Z",
-          "updatedAt": "2026-12-23T06:20:41Z",
+          "pushedAt": "2026-12-23T13:00:55Z",
+          "updatedAt": "2026-12-23T19:42:58Z",
           "license": "MIT",
           "rankGain": 1
         },
         {
-          "id": 1471167766,
-          "name": "Unlimited-SVG",
-          "fullName": "baidu/Unlimited-SVG",
-          "url": "https://github.com/baidu/Unlimited-SVG",
-          "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-          "stars": 6003,
-          "forks": 495,
-          "openIssues": 33,
-          "language": "Python",
-          "owner": {
-            "login": "baidu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/13245940?v=4",
-            "url": "https://github.com/baidu"
-          },
-          "topics": [],
-          "createdAt": "2026-11-25T03:33:15Z",
-          "pushedAt": "2026-12-16T06:53:11Z",
-          "updatedAt": "2026-12-23T06:15:33Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1472124387,
-          "name": "Reloc",
-          "fullName": "Reukix/Reloc",
-          "url": "https://github.com/Reukix/Reloc",
-          "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-          "stars": 5722,
-          "forks": 1708,
+          "id": 1480724426,
+          "name": "MRNote",
+          "fullName": "mrnote-ai/MRNote",
+          "url": "https://github.com/mrnote-ai/MRNote",
+          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+          "stars": 4196,
+          "forks": 272,
           "openIssues": 0,
-          "language": "Swift",
+          "language": "TypeScript",
           "owner": {
-            "login": "Reukix",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/120629904?v=4",
-            "url": "https://github.com/Reukix"
+            "login": "mrnote-ai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/363962482?v=4",
+            "url": "https://github.com/mrnote-ai"
           },
-          "topics": [],
-          "createdAt": "2026-11-25T17:29:48Z",
-          "pushedAt": "2026-12-22T22:58:33Z",
-          "updatedAt": "2026-12-23T06:12:45Z",
+          "topics": [
+            "ai",
+            "app",
+            "crdt",
+            "docx",
+            "editor",
+            "electron",
+            "knowledge-base",
+            "markdown",
+            "mcp",
+            "miro",
+            "notes",
+            "notion",
+            "notion-alternative",
+            "office-suite",
+            "pptx",
+            "table",
+            "whiteboard",
+            "wiki",
+            "workspace",
+            "xlsx"
+          ],
+          "createdAt": "2026-12-02T12:46:30Z",
+          "pushedAt": "2026-12-20T16:28:04Z",
+          "updatedAt": "2026-12-23T19:38:02Z",
           "license": "AGPL-3.0",
           "rankGain": 1
         }
@@ -359,6 +414,35 @@
           "pushedAt": "2026-12-22T18:41:06Z",
           "updatedAt": "2026-12-22T20:22:34Z",
           "license": "MIT"
+        },
+        {
+          "id": 1475424384,
+          "name": "cpui",
+          "fullName": "DEEIX-AI/cpui",
+          "url": "https://github.com/DEEIX-AI/cpui",
+          "description": "Native desktop apps in Rust, rendered on the CPU.",
+          "stars": 2641,
+          "forks": 161,
+          "openIssues": 20,
+          "language": "Rust",
+          "owner": {
+            "login": "DEEIX-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
+            "url": "https://github.com/DEEIX-AI"
+          },
+          "topics": [
+            "cpui",
+            "framework",
+            "gui",
+            "icons",
+            "immediate-mode",
+            "rust",
+            "ui"
+          ],
+          "createdAt": "2026-11-28T09:44:59Z",
+          "pushedAt": "2026-12-22T09:36:07Z",
+          "updatedAt": "2026-12-22T19:13:25Z",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -369,7 +453,51 @@
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1157102282,
+          "name": "OmniRoute",
+          "fullName": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "stars": 95901,
+          "forks": 15352,
+          "openIssues": 724,
+          "language": "TypeScript",
+          "owner": {
+            "login": "cheaper-inference",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/320819803?v=4",
+            "url": "https://github.com/cheaper-inference"
+          },
+          "topics": [
+            "a2a",
+            "ai-agents",
+            "ai-gateway",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "cline",
+            "codex",
+            "copilot",
+            "cursor",
+            "deepseek",
+            "free-ai",
+            "gemini",
+            "kimi",
+            "llm-gateway",
+            "mcp",
+            "openai",
+            "openai-proxy",
+            "qwen",
+            "token-saver"
+          ],
+          "createdAt": "2026-02-13T12:38:31Z",
+          "pushedAt": "2026-12-23T19:44:04Z",
+          "updatedAt": "2026-12-23T19:37:59Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "secTraffic": {
@@ -378,8 +506,74 @@
       "dropped": []
     },
     "secAiCyber": {
-      "newcomers": [],
-      "risers": [],
+      "newcomers": [
+        {
+          "id": 1122688762,
+          "name": "awesome-ai-security",
+          "fullName": "muellerberndt/awesome-ai-security",
+          "url": "https://github.com/muellerberndt/awesome-ai-security",
+          "description": "An AI security awesome list / learning journey",
+          "stars": 219,
+          "forks": 112,
+          "openIssues": 8,
+          "language": "Other",
+          "owner": {
+            "login": "muellerberndt",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/5194767?v=4",
+            "url": "https://github.com/muellerberndt"
+          },
+          "topics": [],
+          "createdAt": "2025-12-25T09:39:59Z",
+          "pushedAt": "2026-12-23T01:23:11Z",
+          "updatedAt": "2026-12-23T19:51:06Z",
+          "license": null
+        }
+      ],
+      "risers": [
+        {
+          "id": 1462185988,
+          "name": "ZERO-X-Bypass-Jailbreak",
+          "fullName": "1276486/ZERO-X-Bypass-Jailbreak",
+          "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+          "description": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555",
+          "stars": 1575,
+          "forks": 407,
+          "openIssues": 10,
+          "language": "PowerShell",
+          "owner": {
+            "login": "1276486",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/118740783?v=4",
+            "url": "https://github.com/1276486"
+          },
+          "topics": [
+            "ai-jailbreak",
+            "ai-security",
+            "ai-tools",
+            "antivirus-evasion",
+            "c2",
+            "claude",
+            "claude-code",
+            "codex",
+            "cursor",
+            "edr-bypass",
+            "instruction-injection",
+            "jailbreak",
+            "llm-security",
+            "penetration-testing",
+            "privilege-escalation",
+            "prompt-injection",
+            "red-team",
+            "reverse-engineering",
+            "shellcode",
+            "webshell"
+          ],
+          "createdAt": "2026-11-18T01:44:21Z",
+          "pushedAt": "2026-12-23T02:00:58Z",
+          "updatedAt": "2026-12-23T16:55:19Z",
+          "license": null,
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     }
   },
@@ -392,9 +586,9 @@
     },
     "breakout": {
       "total": 50,
-      "newcomers": 1,
+      "newcomers": 2,
       "risers": 10,
-      "dropped": 1
+      "dropped": 2
     },
     "activeWeek": {
       "total": 50,
@@ -405,7 +599,7 @@
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "secTraffic": {
@@ -415,9 +609,9 @@
       "dropped": 0
     },
     "secAiCyber": {
-      "total": 26,
-      "newcomers": 0,
-      "risers": 0,
+      "total": 27,
+      "newcomers": 1,
+      "risers": 1,
       "dropped": 0
     }
   }
