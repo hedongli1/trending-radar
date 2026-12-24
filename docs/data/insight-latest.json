@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:55:10.957Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T06:30:35.041Z",
+  "date": "2026-12-24",
   "categories": {
     "allTime": {
       "newcomers": [],
@@ -10,13 +10,44 @@
     "breakout": {
       "newcomers": [
         {
+          "id": 1475424384,
+          "name": "cpui",
+          "fullName": "DEEIX-AI/cpui",
+          "url": "https://github.com/DEEIX-AI/cpui",
+          "description": "Native desktop apps in Rust, rendered on the CPU.",
+          "stars": 2739,
+          "forks": 166,
+          "openIssues": 71,
+          "language": "Rust",
+          "owner": {
+            "login": "DEEIX-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
+            "url": "https://github.com/DEEIX-AI"
+          },
+          "topics": [
+            "cpui",
+            "framework",
+            "gui",
+            "icons",
+            "immediate-mode",
+            "rust",
+            "ui"
+          ],
+          "createdAt": "2026-11-28T09:44:59Z",
+          "pushedAt": "2026-12-24T06:14:39Z",
+          "updatedAt": "2026-12-24T06:28:26Z",
+          "license": "Apache-2.0"
+        }
+      ],
+      "risers": [
+        {
           "id": 1505220364,
           "name": "open-ui",
           "fullName": "21ar/open-ui",
           "url": "https://github.com/21ar/open-ui",
           "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-          "stars": 3481,
-          "forks": 376,
+          "stars": 3779,
+          "forks": 401,
           "openIssues": 3,
           "language": "Python",
           "owner": {
@@ -26,46 +57,53 @@
           },
           "topics": [],
           "createdAt": "2026-12-21T06:15:06Z",
-          "pushedAt": "2026-12-23T12:17:07Z",
-          "updatedAt": "2026-12-23T19:54:14Z",
-          "license": null
+          "pushedAt": "2026-12-24T03:59:24Z",
+          "updatedAt": "2026-12-24T06:28:29Z",
+          "license": null,
+          "rankGain": 5
         },
         {
-          "id": 1478274710,
-          "name": "spannercg",
-          "fullName": "cloudspannerecosystem/spannercg",
-          "url": "https://github.com/cloudspannerecosystem/spannercg",
-          "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-          "stars": 3054,
-          "forks": 145,
-          "openIssues": 44,
-          "language": "TypeScript",
+          "id": 1502548912,
+          "name": "bob",
+          "fullName": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+          "stars": 3587,
+          "forks": 322,
+          "openIssues": 50,
+          "language": "Python",
           "owner": {
-            "login": "cloudspannerecosystem",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/59070510?v=4",
-            "url": "https://github.com/cloudspannerecosystem"
+            "login": "Bndrwe",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/208378793?v=4",
+            "url": "https://github.com/Bndrwe"
           },
           "topics": [
-            "code-graph",
-            "code-graphs",
-            "spanner-graph"
+            "3d",
+            "agents",
+            "ai-agents",
+            "cad",
+            "llm-tools",
+            "mcp",
+            "path-tracing",
+            "rattle",
+            "render",
+            "rendering"
           ],
-          "createdAt": "2026-11-30T18:29:29Z",
-          "pushedAt": "2026-12-22T22:48:44Z",
-          "updatedAt": "2026-12-23T19:54:46Z",
-          "license": "MIT"
-        }
-      ],
-      "risers": [
+          "createdAt": "2026-12-18T20:56:48Z",
+          "pushedAt": "2026-12-24T00:36:11Z",
+          "updatedAt": "2026-12-24T06:29:37Z",
+          "license": "MIT",
+          "rankGain": 5
+        },
         {
           "id": 1493371032,
           "name": "blood",
           "fullName": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
           "description": "A stupidly fast language for building anything.",
-          "stars": 6741,
-          "forks": 200,
-          "openIssues": 1180,
+          "stars": 7944,
+          "forks": 251,
+          "openIssues": 1586,
           "language": "C",
           "owner": {
             "login": "anomalyco",
@@ -81,97 +119,10 @@
             "systems-programming"
           ],
           "createdAt": "2026-12-12T01:26:58Z",
-          "pushedAt": "2026-12-23T19:54:37Z",
-          "updatedAt": "2026-12-23T19:54:59Z",
+          "pushedAt": "2026-12-24T06:29:24Z",
+          "updatedAt": "2026-12-24T06:30:18Z",
           "license": "MIT",
-          "rankGain": 25
-        },
-        {
-          "id": 1486665636,
-          "name": "zword",
-          "fullName": "sai2fast/zword",
-          "url": "https://github.com/sai2fast/zword",
-          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-          "stars": 6030,
-          "forks": 749,
-          "openIssues": 71,
-          "language": "Rust",
-          "owner": {
-            "login": "sai2fast",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/87082093?v=4",
-            "url": "https://github.com/sai2fast"
-          },
-          "topics": [],
-          "createdAt": "2026-12-07T06:58:03Z",
-          "pushedAt": "2026-12-22T01:24:34Z",
-          "updatedAt": "2026-12-23T19:52:18Z",
-          "license": "Apache-2.0",
           "rankGain": 4
-        },
-        {
-          "id": 1499332805,
-          "name": "OPPO-Pad-Mini-macOS-Release",
-          "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-          "stars": 3518,
-          "forks": 529,
-          "openIssues": 46,
-          "language": "C++",
-          "owner": {
-            "login": "GuangYiDing",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/33063398?v=4",
-            "url": "https://github.com/GuangYiDing"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T14:12:21Z",
-          "pushedAt": "2026-12-23T03:28:39Z",
-          "updatedAt": "2026-12-23T19:34:24Z",
-          "license": "NOASSERTION",
-          "rankGain": 4
-        },
-        {
-          "id": 1496974666,
-          "name": "opensky",
-          "fullName": "saadkamal/opensky",
-          "url": "https://github.com/saadkamal/opensky",
-          "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "stars": 7806,
-          "forks": 1153,
-          "openIssues": 51,
-          "language": "JavaScript",
-          "owner": {
-            "login": "saadkamal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/4406511?v=4",
-            "url": "https://github.com/saadkamal"
-          },
-          "topics": [
-            "ai-agent",
-            "chatgpt",
-            "codex",
-            "computer-use",
-            "desktop-agent",
-            "desktop-automation",
-            "electron",
-            "gemini-live",
-            "hyprland",
-            "linux",
-            "macos",
-            "ollama",
-            "omarchy",
-            "openai-skydive",
-            "openrouter",
-            "skydive",
-            "skydive-alternative",
-            "voice-assistant",
-            "voice-control",
-            "windows"
-          ],
-          "createdAt": "2026-12-14T22:23:08Z",
-          "pushedAt": "2026-12-23T19:13:34Z",
-          "updatedAt": "2026-12-23T19:48:51Z",
-          "license": "MIT",
-          "rankGain": 2
         },
         {
           "id": 1475266930,
@@ -179,9 +130,9 @@
           "fullName": "codeWithNitish01/OpenUltron",
           "url": "https://github.com/codeWithNitish01/OpenUltron",
           "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-          "stars": 3446,
-          "forks": 564,
-          "openIssues": 52,
+          "stars": 3597,
+          "forks": 585,
+          "openIssues": 80,
           "language": "Python",
           "owner": {
             "login": "codeWithNitish01",
@@ -211,121 +162,104 @@
             "windows"
           ],
           "createdAt": "2026-11-28T06:10:41Z",
-          "pushedAt": "2026-12-23T18:43:37Z",
-          "updatedAt": "2026-12-23T19:53:35Z",
+          "pushedAt": "2026-12-24T03:28:57Z",
+          "updatedAt": "2026-12-24T06:28:31Z",
           "license": "Apache-2.0",
+          "rankGain": 3
+        },
+        {
+          "id": 1478274710,
+          "name": "spannercg",
+          "fullName": "cloudspannerecosystem/spannercg",
+          "url": "https://github.com/cloudspannerecosystem/spannercg",
+          "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+          "stars": 3289,
+          "forks": 162,
+          "openIssues": 43,
+          "language": "TypeScript",
+          "owner": {
+            "login": "cloudspannerecosystem",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/59070510?v=4",
+            "url": "https://github.com/cloudspannerecosystem"
+          },
+          "topics": [
+            "code-graph",
+            "code-graphs",
+            "spanner-graph"
+          ],
+          "createdAt": "2026-11-30T18:29:29Z",
+          "pushedAt": "2026-12-23T23:48:36Z",
+          "updatedAt": "2026-12-24T06:30:07Z",
+          "license": "MIT",
           "rankGain": 2
         },
         {
-          "id": 1491559010,
-          "name": "all-uncensored-ai",
-          "fullName": "51bodila/all-uncensored-ai",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "stars": 8509,
-          "forks": 944,
+          "id": 1486665636,
+          "name": "zword",
+          "fullName": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+          "stars": 6195,
+          "forks": 766,
           "openIssues": 74,
-          "language": "Python",
+          "language": "Rust",
           "owner": {
-            "login": "51bodila",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
-            "url": "https://github.com/51bodila"
-          },
-          "topics": [
-            "abliterated",
-            "cli",
-            "gguf",
-            "llm",
-            "local-ai",
-            "local-llm",
-            "offline-ai",
-            "ollama",
-            "privacy",
-            "python",
-            "self-hosted",
-            "uncensored",
-            "uncensored-ai"
-          ],
-          "createdAt": "2026-12-10T16:25:28Z",
-          "pushedAt": "2026-12-21T07:18:02Z",
-          "updatedAt": "2026-12-23T19:42:29Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1480450111,
-          "name": "WSM",
-          "fullName": "mxhm11cr/WSM",
-          "url": "https://github.com/mxhm11cr/WSM",
-          "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-          "stars": 8344,
-          "forks": 534,
-          "openIssues": 106,
-          "language": "C++",
-          "owner": {
-            "login": "mxhm11cr",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
-            "url": "https://github.com/mxhm11cr"
+            "login": "sai2fast",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/87082093?v=4",
+            "url": "https://github.com/sai2fast"
           },
           "topics": [],
-          "createdAt": "2026-12-02T08:36:55Z",
-          "pushedAt": "2026-12-20T17:05:09Z",
-          "updatedAt": "2026-12-23T19:55:00Z",
+          "createdAt": "2026-12-07T06:58:03Z",
+          "pushedAt": "2026-12-22T01:24:34Z",
+          "updatedAt": "2026-12-24T06:23:55Z",
           "license": "Apache-2.0",
           "rankGain": 1
         },
         {
-          "id": 1492178819,
-          "name": "ACE-Music-V1-Flash",
-          "fullName": "ACE-Music/ACE-Music-V1-Flash",
-          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-          "stars": 7907,
-          "forks": 378,
-          "openIssues": 42,
+          "id": 1488329923,
+          "name": "awesome-claude-trading",
+          "fullName": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "description": "Curated list of awesome Claude trading resources.",
+          "stars": 4802,
+          "forks": 711,
+          "openIssues": 29,
           "language": "Python",
           "owner": {
-            "login": "ACE-Music",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/209436471?v=4",
-            "url": "https://github.com/ACE-Music"
+            "login": "RitOnchain",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/184302462?v=4",
+            "url": "https://github.com/RitOnchain"
           },
           "topics": [
-            "llama-cpp",
-            "local-ai",
-            "looped-transformer",
-            "mlx",
-            "music-generation",
-            "song-generation",
-            "text-to-audio",
-            "text-to-music",
-            "vllm"
+            "algorithmic-trading",
+            "claude"
           ],
-          "createdAt": "2026-12-11T04:21:45Z",
-          "pushedAt": "2026-12-23T10:43:44Z",
-          "updatedAt": "2026-12-23T19:50:13Z",
-          "license": "Apache-2.0",
+          "createdAt": "2026-12-08T10:52:45Z",
+          "pushedAt": "2026-12-09T10:21:23Z",
+          "updatedAt": "2026-12-24T06:14:36Z",
+          "license": "NOASSERTION",
           "rankGain": 1
         },
         {
-          "id": 1498030094,
-          "name": "humanoit",
-          "fullName": "azakhary/humanoit",
-          "url": "https://github.com/azakhary/humanoit",
-          "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-          "stars": 7171,
-          "forks": 1055,
-          "openIssues": 18,
-          "language": "JavaScript",
+          "id": 1479971891,
+          "name": "mcpfs",
+          "fullName": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs",
+          "description": "MCP Filesystem Tools",
+          "stars": 4220,
+          "forks": 241,
+          "openIssues": 69,
+          "language": "Rust",
           "owner": {
-            "login": "azakhary",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/2115888?v=4",
-            "url": "https://github.com/azakhary"
+            "login": "openai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+            "url": "https://github.com/openai"
           },
           "topics": [],
-          "createdAt": "2026-12-15T16:09:30Z",
-          "pushedAt": "2026-12-23T13:00:55Z",
-          "updatedAt": "2026-12-23T19:42:58Z",
-          "license": "MIT",
+          "createdAt": "2026-12-01T22:52:12Z",
+          "pushedAt": "2026-12-01T22:52:24Z",
+          "updatedAt": "2026-12-24T04:55:33Z",
+          "license": "Apache-2.0",
           "rankGain": 1
         },
         {
@@ -334,8 +268,8 @@
           "fullName": "mrnote-ai/MRNote",
           "url": "https://github.com/mrnote-ai/MRNote",
           "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-          "stars": 4196,
-          "forks": 272,
+          "stars": 4214,
+          "forks": 273,
           "openIssues": 0,
           "language": "TypeScript",
           "owner": {
@@ -367,133 +301,202 @@
           ],
           "createdAt": "2026-12-02T12:46:30Z",
           "pushedAt": "2026-12-20T16:28:04Z",
-          "updatedAt": "2026-12-23T19:38:02Z",
+          "updatedAt": "2026-12-24T06:23:42Z",
           "license": "AGPL-3.0",
+          "rankGain": 1
+        },
+        {
+          "id": 1490501084,
+          "name": "quant-trading-math",
+          "fullName": "51bodila/quant-trading-math",
+          "url": "https://github.com/51bodila/quant-trading-math",
+          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "stars": 4160,
+          "forks": 900,
+          "openIssues": 8,
+          "language": "Python",
+          "owner": {
+            "login": "51bodila",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
+            "url": "https://github.com/51bodila"
+          },
+          "topics": [
+            "algorithmic-trading",
+            "black-scholes",
+            "python",
+            "quant",
+            "quant-interview",
+            "quantitative-finance"
+          ],
+          "createdAt": "2026-12-09T22:03:13Z",
+          "pushedAt": "2026-12-10T17:31:23Z",
+          "updatedAt": "2026-12-24T03:11:24Z",
+          "license": "MIT",
           "rankGain": 1
         }
       ],
       "dropped": [
         {
-          "id": 1468649172,
-          "name": "100x-engineer-skill",
-          "fullName": "DeadInternetStudios/100x-engineer-skill",
-          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-          "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-          "stars": 9019,
-          "forks": 601,
-          "openIssues": 1,
-          "language": "JavaScript",
+          "id": 1470611610,
+          "name": "anneal",
+          "fullName": "google/anneal",
+          "url": "https://github.com/google/anneal",
+          "description": "Formal verification for Rust programs in Lean 4",
+          "stars": 4844,
+          "forks": 165,
+          "openIssues": 560,
+          "language": "Lean",
           "owner": {
-            "login": "DeadInternetStudios",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
-            "url": "https://github.com/DeadInternetStudios"
+            "login": "google",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
+            "url": "https://github.com/google"
           },
           "topics": [
-            "agent-skill",
-            "agent-tools",
-            "agentic-engineering",
-            "ai-agent-skills",
-            "ai-code-review",
-            "ai-coding-agent",
-            "ai-skills",
-            "claude-code-plugins",
-            "claude-code-skill",
-            "codex-cli",
-            "codex-skill",
-            "cursor-ai",
-            "formal-methods",
             "formal-verification",
-            "model-checking",
-            "openai-codex",
-            "property-based-testing",
-            "skill-library",
-            "verification",
-            "windsurf"
-          ],
-          "createdAt": "2026-11-23T11:06:07Z",
-          "pushedAt": "2026-12-22T18:41:06Z",
-          "updatedAt": "2026-12-22T20:22:34Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1475424384,
-          "name": "cpui",
-          "fullName": "DEEIX-AI/cpui",
-          "url": "https://github.com/DEEIX-AI/cpui",
-          "description": "Native desktop apps in Rust, rendered on the CPU.",
-          "stars": 2641,
-          "forks": 161,
-          "openIssues": 20,
-          "language": "Rust",
-          "owner": {
-            "login": "DEEIX-AI",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/282221413?v=4",
-            "url": "https://github.com/DEEIX-AI"
-          },
-          "topics": [
-            "cpui",
-            "framework",
-            "gui",
-            "icons",
-            "immediate-mode",
+            "lean4",
             "rust",
-            "ui"
+            "verification"
           ],
-          "createdAt": "2026-11-28T09:44:59Z",
-          "pushedAt": "2026-12-22T09:36:07Z",
-          "updatedAt": "2026-12-22T19:13:25Z",
+          "createdAt": "2026-11-24T18:24:40Z",
+          "pushedAt": "2026-12-22T20:31:10Z",
+          "updatedAt": "2026-12-23T19:13:07Z",
           "license": "Apache-2.0"
         }
       ]
     },
     "activeWeek": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1031912724,
+          "name": "cc-switch",
+          "fullName": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+          "stars": 163621,
+          "forks": 10601,
+          "openIssues": 809,
+          "language": "Rust",
+          "owner": {
+            "login": "farion1231",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
+            "url": "https://github.com/farion1231"
+          },
+          "topics": [
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-app",
+            "grok",
+            "grokbuild",
+            "hermes",
+            "kimi-code",
+            "mcp",
+            "open-source",
+            "opencode",
+            "pi",
+            "provider-management",
+            "rust",
+            "skills",
+            "skills-management",
+            "tauri",
+            "wsl-support"
+          ],
+          "createdAt": "2025-08-04T14:16:16Z",
+          "pushedAt": "2026-12-23T16:15:04Z",
+          "updatedAt": "2026-12-24T06:28:42Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "aiEco": {
       "newcomers": [],
       "risers": [
         {
-          "id": 1157102282,
-          "name": "OmniRoute",
-          "fullName": "cheaper-inference/OmniRoute",
-          "url": "https://github.com/cheaper-inference/OmniRoute",
-          "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-          "stars": 95901,
-          "forks": 15352,
-          "openIssues": 724,
-          "language": "TypeScript",
+          "id": 1031912724,
+          "name": "cc-switch",
+          "fullName": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+          "stars": 163621,
+          "forks": 10601,
+          "openIssues": 809,
+          "language": "Rust",
           "owner": {
-            "login": "cheaper-inference",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/320819803?v=4",
-            "url": "https://github.com/cheaper-inference"
+            "login": "farion1231",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
+            "url": "https://github.com/farion1231"
           },
           "topics": [
-            "a2a",
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-app",
+            "grok",
+            "grokbuild",
+            "hermes",
+            "kimi-code",
+            "mcp",
+            "open-source",
+            "opencode",
+            "pi",
+            "provider-management",
+            "rust",
+            "skills",
+            "skills-management",
+            "tauri",
+            "wsl-support"
+          ],
+          "createdAt": "2025-08-04T14:16:16Z",
+          "pushedAt": "2026-12-23T16:15:04Z",
+          "updatedAt": "2026-12-24T06:28:42Z",
+          "license": "MIT",
+          "rankGain": 1
+        },
+        {
+          "id": 1170821064,
+          "name": "paperclip",
+          "fullName": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "stars": 124013,
+          "forks": 20711,
+          "openIssues": 6931,
+          "language": "TypeScript",
+          "owner": {
+            "login": "paperclipai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
+            "url": "https://github.com/paperclipai"
+          },
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
             "ai-agents",
-            "ai-gateway",
-            "anthropic",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools",
+            "autonomous-agents",
             "claude",
             "claude-code",
-            "cline",
+            "claude-skills",
             "codex",
-            "copilot",
-            "cursor",
-            "deepseek",
-            "free-ai",
-            "gemini",
-            "kimi",
-            "llm-gateway",
+            "hermes",
+            "llm",
             "mcp",
-            "openai",
-            "openai-proxy",
-            "qwen",
-            "token-saver"
+            "multi-agent",
+            "openclaw",
+            "project-management",
+            "workflow-automation"
           ],
-          "createdAt": "2026-02-13T12:38:31Z",
-          "pushedAt": "2026-12-23T19:44:04Z",
-          "updatedAt": "2026-12-23T19:37:59Z",
+          "createdAt": "2026-03-02T15:01:51Z",
+          "pushedAt": "2026-12-24T06:27:39Z",
+          "updatedAt": "2026-12-24T06:26:30Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -506,74 +509,8 @@
       "dropped": []
     },
     "secAiCyber": {
-      "newcomers": [
-        {
-          "id": 1122688762,
-          "name": "awesome-ai-security",
-          "fullName": "muellerberndt/awesome-ai-security",
-          "url": "https://github.com/muellerberndt/awesome-ai-security",
-          "description": "An AI security awesome list / learning journey",
-          "stars": 219,
-          "forks": 112,
-          "openIssues": 8,
-          "language": "Other",
-          "owner": {
-            "login": "muellerberndt",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/5194767?v=4",
-            "url": "https://github.com/muellerberndt"
-          },
-          "topics": [],
-          "createdAt": "2025-12-25T09:39:59Z",
-          "pushedAt": "2026-12-23T01:23:11Z",
-          "updatedAt": "2026-12-23T19:51:06Z",
-          "license": null
-        }
-      ],
-      "risers": [
-        {
-          "id": 1462185988,
-          "name": "ZERO-X-Bypass-Jailbreak",
-          "fullName": "1276486/ZERO-X-Bypass-Jailbreak",
-          "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
-          "description": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555",
-          "stars": 1575,
-          "forks": 407,
-          "openIssues": 10,
-          "language": "PowerShell",
-          "owner": {
-            "login": "1276486",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/118740783?v=4",
-            "url": "https://github.com/1276486"
-          },
-          "topics": [
-            "ai-jailbreak",
-            "ai-security",
-            "ai-tools",
-            "antivirus-evasion",
-            "c2",
-            "claude",
-            "claude-code",
-            "codex",
-            "cursor",
-            "edr-bypass",
-            "instruction-injection",
-            "jailbreak",
-            "llm-security",
-            "penetration-testing",
-            "privilege-escalation",
-            "prompt-injection",
-            "red-team",
-            "reverse-engineering",
-            "shellcode",
-            "webshell"
-          ],
-          "createdAt": "2026-11-18T01:44:21Z",
-          "pushedAt": "2026-12-23T02:00:58Z",
-          "updatedAt": "2026-12-23T16:55:19Z",
-          "license": null,
-          "rankGain": 1
-        }
-      ],
+      "newcomers": [],
+      "risers": [],
       "dropped": []
     }
   },
@@ -586,20 +523,20 @@
     },
     "breakout": {
       "total": 50,
-      "newcomers": 2,
+      "newcomers": 1,
       "risers": 10,
-      "dropped": 2
+      "dropped": 1
     },
     "activeWeek": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 2,
       "dropped": 0
     },
     "secTraffic": {
@@ -610,8 +547,8 @@
     },
     "secAiCyber": {
       "total": 27,
-      "newcomers": 1,
-      "risers": 1,
+      "newcomers": 0,
+      "risers": 0,
       "dropped": 0
     }
   }
