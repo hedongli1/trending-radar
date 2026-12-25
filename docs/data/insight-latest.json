@@ -1,22 +1,158 @@
 {
-  "generatedAt": "2026-12-25T06:39:04.895Z",
+  "generatedAt": "2026-12-25T19:46:25.472Z",
   "date": "2026-12-25",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1183888342,
+          "name": "orca",
+          "fullName": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 213167,
+          "forks": 13860,
+          "openIssues": 14160,
+          "language": "TypeScript",
+          "owner": {
+            "login": "stablyai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+            "url": "https://github.com/stablyai"
+          },
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "createdAt": "2026-03-17T03:28:57Z",
+          "pushedAt": "2026-12-25T19:46:09Z",
+          "updatedAt": "2026-12-25T19:45:42Z",
+          "license": "MIT",
+          "rankGain": 2
+        }
+      ],
       "dropped": []
     },
     "breakout": {
       "newcomers": [
+        {
+          "id": 1510069953,
+          "name": "alma",
+          "fullName": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "stars": 4671,
+          "forks": 761,
+          "openIssues": 181,
+          "language": "Go",
+          "owner": {
+            "login": "yetone",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
+            "url": "https://github.com/yetone"
+          },
+          "topics": [],
+          "createdAt": "2026-12-24T12:09:19Z",
+          "pushedAt": "2026-12-25T19:46:14Z",
+          "updatedAt": "2026-12-25T19:45:44Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1483717271,
+          "name": "nanolize",
+          "fullName": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+          "stars": 2980,
+          "forks": 219,
+          "openIssues": 14,
+          "language": "Python",
+          "owner": {
+            "login": "NVlabs",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
+            "url": "https://github.com/NVlabs"
+          },
+          "topics": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm",
+            "mcp",
+            "token-efficiency"
+          ],
+          "createdAt": "2026-12-04T16:03:58Z",
+          "pushedAt": "2026-12-25T19:09:45Z",
+          "updatedAt": "2026-12-25T19:39:43Z",
+          "license": "Apache-2.0"
+        },
+        {
+          "id": 1503764845,
+          "name": "skyfall",
+          "fullName": "PycKamil/skyfall",
+          "url": "https://github.com/PycKamil/skyfall",
+          "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+          "stars": 2894,
+          "forks": 199,
+          "openIssues": 49,
+          "language": "Swift",
+          "owner": {
+            "login": "PycKamil",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1215063?v=4",
+            "url": "https://github.com/PycKamil"
+          },
+          "topics": [],
+          "createdAt": "2026-12-19T22:45:06Z",
+          "pushedAt": "2026-12-25T09:48:44Z",
+          "updatedAt": "2026-12-25T19:45:23Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1499823223,
+          "name": "swarmholler",
+          "fullName": "emberian/swarmholler",
+          "url": "https://github.com/emberian/swarmholler",
+          "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+          "stars": 2821,
+          "forks": 321,
+          "openIssues": 6,
+          "language": "Python",
+          "owner": {
+            "login": "emberian",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/704250?v=4",
+            "url": "https://github.com/emberian"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T21:24:57Z",
+          "pushedAt": "2026-12-23T22:51:04Z",
+          "updatedAt": "2026-12-25T18:57:32Z",
+          "license": null
+        },
         {
           "id": 1499319429,
           "name": "siri-llm",
           "fullName": "SirilLM/siri-llm",
           "url": "https://github.com/SirilLM/siri-llm",
           "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-          "stars": 2772,
-          "forks": 318,
+          "stars": 2800,
+          "forks": 321,
           "openIssues": 29,
           "language": "JavaScript",
           "owner": {
@@ -27,49 +163,7 @@
           "topics": [],
           "createdAt": "2026-12-16T14:01:50Z",
           "pushedAt": "2026-12-20T03:08:52Z",
-          "updatedAt": "2026-12-25T06:36:03Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1499823223,
-          "name": "swarmholler",
-          "fullName": "emberian/swarmholler",
-          "url": "https://github.com/emberian/swarmholler",
-          "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-          "stars": 2743,
-          "forks": 306,
-          "openIssues": 5,
-          "language": "Python",
-          "owner": {
-            "login": "emberian",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/704250?v=4",
-            "url": "https://github.com/emberian"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T21:24:57Z",
-          "pushedAt": "2026-12-23T22:51:04Z",
-          "updatedAt": "2026-12-25T06:38:02Z",
-          "license": null
-        },
-        {
-          "id": 1503764845,
-          "name": "skyfall",
-          "fullName": "PycKamil/skyfall",
-          "url": "https://github.com/PycKamil/skyfall",
-          "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-          "stars": 2743,
-          "forks": 182,
-          "openIssues": 48,
-          "language": "Swift",
-          "owner": {
-            "login": "PycKamil",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/1215063?v=4",
-            "url": "https://github.com/PycKamil"
-          },
-          "topics": [],
-          "createdAt": "2026-12-19T22:45:06Z",
-          "pushedAt": "2026-12-25T00:24:25Z",
-          "updatedAt": "2026-12-25T06:28:27Z",
+          "updatedAt": "2026-12-25T18:32:49Z",
           "license": "MIT"
         },
         {
@@ -78,9 +172,9 @@
           "fullName": "erkamyaman/sleepytoken",
           "url": "https://github.com/erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-          "stars": 2700,
-          "forks": 250,
-          "openIssues": 13,
+          "stars": 2745,
+          "forks": 253,
+          "openIssues": 23,
           "language": "Rust",
           "owner": {
             "login": "erkamyaman",
@@ -105,97 +199,20 @@
           ],
           "createdAt": "2026-12-08T11:07:44Z",
           "pushedAt": "2026-12-24T20:10:41Z",
-          "updatedAt": "2026-12-25T06:19:50Z",
+          "updatedAt": "2026-12-25T19:43:32Z",
           "license": "MIT"
-        },
-        {
-          "id": 1483717271,
-          "name": "nanolize",
-          "fullName": "NVlabs/nanolize",
-          "url": "https://github.com/NVlabs/nanolize",
-          "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-          "stars": 2668,
-          "forks": 190,
-          "openIssues": 15,
-          "language": "Python",
-          "owner": {
-            "login": "NVlabs",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/2695301?v=4",
-            "url": "https://github.com/NVlabs"
-          },
-          "topics": [
-            "ai-agents",
-            "claude-code",
-            "codex",
-            "coding-agents",
-            "llm",
-            "mcp",
-            "token-efficiency"
-          ],
-          "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-25T04:12:08Z",
-          "updatedAt": "2026-12-25T06:38:44Z",
-          "license": "Apache-2.0"
-        },
-        {
-          "id": 1474301945,
-          "name": "nedo",
-          "fullName": "zhojyu/nedo",
-          "url": "https://github.com/zhojyu/nedo",
-          "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
-          "stars": 2638,
-          "forks": 289,
-          "openIssues": 0,
-          "language": "Python",
-          "owner": {
-            "login": "zhojyu",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/46566948?v=4",
-            "url": "https://github.com/zhojyu"
-          },
-          "topics": [
-            "neural-network",
-            "optimization",
-            "simulation",
-            "solver"
-          ],
-          "createdAt": "2026-11-27T10:40:59Z",
-          "pushedAt": "2026-12-25T06:30:07Z",
-          "updatedAt": "2026-12-25T03:14:44Z",
-          "license": "Apache-2.0"
         }
       ],
       "risers": [
-        {
-          "id": 1505220364,
-          "name": "open-ui",
-          "fullName": "21ar/open-ui",
-          "url": "https://github.com/21ar/open-ui",
-          "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-          "stars": 4339,
-          "forks": 438,
-          "openIssues": 3,
-          "language": "Python",
-          "owner": {
-            "login": "21ar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/77522916?v=4",
-            "url": "https://github.com/21ar"
-          },
-          "topics": [],
-          "createdAt": "2026-12-21T06:15:06Z",
-          "pushedAt": "2026-12-24T03:59:24Z",
-          "updatedAt": "2026-12-25T06:38:47Z",
-          "license": null,
-          "rankGain": 8
-        },
         {
           "id": 1475266930,
           "name": "OpenUltron",
           "fullName": "codeWithNitish01/OpenUltron",
           "url": "https://github.com/codeWithNitish01/OpenUltron",
           "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-          "stars": 3967,
-          "forks": 639,
-          "openIssues": 96,
+          "stars": 4334,
+          "forks": 682,
+          "openIssues": 103,
           "language": "Python",
           "owner": {
             "login": "codeWithNitish01",
@@ -225,10 +242,10 @@
             "windows"
           ],
           "createdAt": "2026-11-28T06:10:41Z",
-          "pushedAt": "2026-12-25T06:07:02Z",
-          "updatedAt": "2026-12-25T06:28:42Z",
+          "pushedAt": "2026-12-25T19:38:22Z",
+          "updatedAt": "2026-12-25T19:44:36Z",
           "license": "Apache-2.0",
-          "rankGain": 7
+          "rankGain": 9
         },
         {
           "id": 1490952445,
@@ -236,9 +253,9 @@
           "fullName": "future-agi/omega",
           "url": "https://github.com/future-agi/omega",
           "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-          "stars": 4866,
-          "forks": 119,
-          "openIssues": 73,
+          "stars": 5761,
+          "forks": 131,
+          "openIssues": 85,
           "language": "TypeScript",
           "owner": {
             "login": "future-agi",
@@ -256,10 +273,32 @@
             "typescript"
           ],
           "createdAt": "2026-12-10T07:24:56Z",
-          "pushedAt": "2026-12-25T06:35:54Z",
-          "updatedAt": "2026-12-25T06:37:30Z",
+          "pushedAt": "2026-12-25T19:32:45Z",
+          "updatedAt": "2026-12-25T19:43:00Z",
           "license": "Apache-2.0",
-          "rankGain": 6
+          "rankGain": 7
+        },
+        {
+          "id": 1505220364,
+          "name": "open-ui",
+          "fullName": "21ar/open-ui",
+          "url": "https://github.com/21ar/open-ui",
+          "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+          "stars": 4550,
+          "forks": 469,
+          "openIssues": 3,
+          "language": "Python",
+          "owner": {
+            "login": "21ar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/77522916?v=4",
+            "url": "https://github.com/21ar"
+          },
+          "topics": [],
+          "createdAt": "2026-12-21T06:15:06Z",
+          "pushedAt": "2026-12-24T03:59:24Z",
+          "updatedAt": "2026-12-25T19:39:54Z",
+          "license": null,
+          "rankGain": 7
         },
         {
           "id": 1499332805,
@@ -267,9 +306,9 @@
           "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
           "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
           "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-          "stars": 3717,
-          "forks": 552,
-          "openIssues": 46,
+          "stars": 3797,
+          "forks": 567,
+          "openIssues": 60,
           "language": "C++",
           "owner": {
             "login": "GuangYiDing",
@@ -278,31 +317,9 @@
           },
           "topics": [],
           "createdAt": "2026-12-16T14:12:21Z",
-          "pushedAt": "2026-12-25T03:16:46Z",
-          "updatedAt": "2026-12-25T06:37:00Z",
+          "pushedAt": "2026-12-25T17:43:53Z",
+          "updatedAt": "2026-12-25T19:19:00Z",
           "license": "NOASSERTION",
-          "rankGain": 6
-        },
-        {
-          "id": 1482853152,
-          "name": "pixelcore",
-          "fullName": "xikhar/pixelcore",
-          "url": "https://github.com/xikhar/pixelcore",
-          "description": "An Agent Skill for making pixel art games and animations",
-          "stars": 3592,
-          "forks": 271,
-          "openIssues": 3,
-          "language": "JavaScript",
-          "owner": {
-            "login": "xikhar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-            "url": "https://github.com/xikhar"
-          },
-          "topics": [],
-          "createdAt": "2026-12-04T00:52:37Z",
-          "pushedAt": "2026-12-19T17:03:18Z",
-          "updatedAt": "2026-12-25T06:29:30Z",
-          "license": "MIT",
           "rankGain": 6
         },
         {
@@ -311,9 +328,9 @@
           "fullName": "cloudspannerecosystem/spannercg",
           "url": "https://github.com/cloudspannerecosystem/spannercg",
           "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-          "stars": 3566,
-          "forks": 184,
-          "openIssues": 56,
+          "stars": 3690,
+          "forks": 194,
+          "openIssues": 61,
           "language": "TypeScript",
           "owner": {
             "login": "cloudspannerecosystem",
@@ -327,7 +344,7 @@
           ],
           "createdAt": "2026-11-30T18:29:29Z",
           "pushedAt": "2026-12-23T23:48:36Z",
-          "updatedAt": "2026-12-25T06:37:28Z",
+          "updatedAt": "2026-12-25T19:45:03Z",
           "license": "MIT",
           "rankGain": 6
         },
@@ -337,9 +354,9 @@
           "fullName": "MiniMax-AI/MFlashKV",
           "url": "https://github.com/MiniMax-AI/MFlashKV",
           "description": "暂无描述",
-          "stars": 3451,
-          "forks": 381,
-          "openIssues": 29,
+          "stars": 3475,
+          "forks": 383,
+          "openIssues": 30,
           "language": "C++",
           "owner": {
             "login": "MiniMax-AI",
@@ -349,9 +366,9 @@
           "topics": [],
           "createdAt": "2026-12-05T06:13:39Z",
           "pushedAt": "2026-12-24T12:47:11Z",
-          "updatedAt": "2026-12-25T05:14:38Z",
+          "updatedAt": "2026-12-25T19:30:21Z",
           "license": "MIT",
-          "rankGain": 6
+          "rankGain": 5
         },
         {
           "id": 1484743156,
@@ -359,9 +376,9 @@
           "fullName": "Covex-Code/covex-neuron",
           "url": "https://github.com/Covex-Code/covex-neuron",
           "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-          "stars": 3442,
-          "forks": 1769,
-          "openIssues": 13,
+          "stars": 3439,
+          "forks": 1765,
+          "openIssues": 14,
           "language": "Python",
           "owner": {
             "login": "Covex-Code",
@@ -379,9 +396,9 @@
           ],
           "createdAt": "2026-12-05T14:06:06Z",
           "pushedAt": "2026-12-25T06:26:59Z",
-          "updatedAt": "2026-12-25T03:09:39Z",
+          "updatedAt": "2026-12-25T17:23:00Z",
           "license": "Apache-2.0",
-          "rankGain": 6
+          "rankGain": 5
         },
         {
           "id": 1491482026,
@@ -389,9 +406,9 @@
           "fullName": "RitOnchain/awesome-free-ai-apis",
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
           "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-          "stars": 3388,
-          "forks": 408,
-          "openIssues": 21,
+          "stars": 3405,
+          "forks": 410,
+          "openIssues": 22,
           "language": "Python",
           "owner": {
             "login": "RitOnchain",
@@ -404,9 +421,9 @@
           ],
           "createdAt": "2026-12-10T15:21:20Z",
           "pushedAt": "2026-12-10T21:54:21Z",
-          "updatedAt": "2026-12-25T06:18:59Z",
+          "updatedAt": "2026-12-25T18:34:28Z",
           "license": "NOASSERTION",
-          "rankGain": 6
+          "rankGain": 5
         },
         {
           "id": 1489138749,
@@ -414,9 +431,9 @@
           "fullName": "stencil-hq/tern",
           "url": "https://github.com/stencil-hq/tern",
           "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-          "stars": 3223,
-          "forks": 332,
-          "openIssues": 346,
+          "stars": 3280,
+          "forks": 345,
+          "openIssues": 573,
           "language": "Rust",
           "owner": {
             "login": "stencil-hq",
@@ -435,10 +452,47 @@
             "terminal-multiplexer"
           ],
           "createdAt": "2026-12-08T23:15:03Z",
-          "pushedAt": "2026-12-25T04:58:16Z",
-          "updatedAt": "2026-12-25T06:31:39Z",
+          "pushedAt": "2026-12-25T19:25:51Z",
+          "updatedAt": "2026-12-25T19:32:27Z",
           "license": "MIT",
-          "rankGain": 6
+          "rankGain": 5
+        },
+        {
+          "id": 1473445698,
+          "name": "tdl-next",
+          "fullName": "beautifulrem/tdl-next",
+          "url": "https://github.com/beautifulrem/tdl-next",
+          "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+          "stars": 3092,
+          "forks": 69,
+          "openIssues": 0,
+          "language": "Rust",
+          "owner": {
+            "login": "beautifulrem",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/98527099?v=4",
+            "url": "https://github.com/beautifulrem"
+          },
+          "topics": [
+            "cli",
+            "downloader",
+            "file-transfer",
+            "mtproto",
+            "ratatui",
+            "resumable-download",
+            "rust",
+            "tdl",
+            "telegram",
+            "telegram-downloader",
+            "telegram-export",
+            "telegram-uploader",
+            "tui",
+            "uploader"
+          ],
+          "createdAt": "2026-11-26T17:00:03Z",
+          "pushedAt": "2026-12-25T08:12:27Z",
+          "updatedAt": "2026-12-25T08:19:09Z",
+          "license": "AGPL-3.0",
+          "rankGain": 5
         }
       ],
       "dropped": [
@@ -615,14 +669,57 @@
       "newcomers": [],
       "risers": [
         {
+          "id": 1183888342,
+          "name": "orca",
+          "fullName": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 213167,
+          "forks": 13860,
+          "openIssues": 14160,
+          "language": "TypeScript",
+          "owner": {
+            "login": "stablyai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+            "url": "https://github.com/stablyai"
+          },
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "createdAt": "2026-03-17T03:28:57Z",
+          "pushedAt": "2026-12-25T19:46:09Z",
+          "updatedAt": "2026-12-25T19:45:42Z",
+          "license": "MIT",
+          "rankGain": 1
+        },
+        {
           "id": 1106996539,
           "name": "ui-ux-pro-max-skill",
           "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-          "stars": 170559,
-          "forks": 17765,
-          "openIssues": 148,
+          "stars": 171537,
+          "forks": 17853,
+          "openIssues": 184,
           "language": "Python",
           "owner": {
             "login": "nextlevelbuilder",
@@ -651,8 +748,8 @@
             "windsurf-ai"
           ],
           "createdAt": "2025-11-30T11:36:31Z",
-          "pushedAt": "2026-12-25T04:08:15Z",
-          "updatedAt": "2026-12-25T06:38:45Z",
+          "pushedAt": "2026-12-25T19:09:32Z",
+          "updatedAt": "2026-12-25T19:44:57Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -668,9 +765,9 @@
           "fullName": "cheaper-inference/OmniRoute",
           "url": "https://github.com/cheaper-inference/OmniRoute",
           "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-          "stars": 96205,
-          "forks": 15409,
-          "openIssues": 756,
+          "stars": 96372,
+          "forks": 15435,
+          "openIssues": 788,
           "language": "TypeScript",
           "owner": {
             "login": "cheaper-inference",
@@ -700,8 +797,51 @@
             "token-saver"
           ],
           "createdAt": "2026-02-13T12:38:31Z",
-          "pushedAt": "2026-12-25T03:21:45Z",
-          "updatedAt": "2026-12-25T06:28:01Z",
+          "pushedAt": "2026-12-25T18:35:01Z",
+          "updatedAt": "2026-12-25T19:38:58Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1170821064,
+          "name": "paperclip",
+          "fullName": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "stars": 124354,
+          "forks": 20759,
+          "openIssues": 6957,
+          "language": "TypeScript",
+          "owner": {
+            "login": "paperclipai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
+            "url": "https://github.com/paperclipai"
+          },
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools",
+            "autonomous-agents",
+            "claude",
+            "claude-code",
+            "claude-skills",
+            "codex",
+            "hermes",
+            "llm",
+            "mcp",
+            "multi-agent",
+            "openclaw",
+            "project-management",
+            "workflow-automation"
+          ],
+          "createdAt": "2026-03-02T15:01:51Z",
+          "pushedAt": "2026-12-25T19:44:02Z",
+          "updatedAt": "2026-12-25T19:45:53Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -723,7 +863,7 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "breakout": {
@@ -735,13 +875,13 @@
     "activeWeek": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 2,
       "dropped": 0
     },
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 2,
       "dropped": 0
     },
     "secTraffic": {
