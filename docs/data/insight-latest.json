@@ -1,38 +1,140 @@
 {
-  "generatedAt": "2026-12-28T07:08:11.999Z",
+  "generatedAt": "2026-12-28T23:46:42.173Z",
   "date": "2026-12-28",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1183888342,
+          "name": "orca",
+          "fullName": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 219945,
+          "forks": 14332,
+          "openIssues": 14906,
+          "language": "TypeScript",
+          "owner": {
+            "login": "stablyai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+            "url": "https://github.com/stablyai"
+          },
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "createdAt": "2026-03-17T03:28:57Z",
+          "pushedAt": "2026-12-28T23:35:57Z",
+          "updatedAt": "2026-12-28T23:45:28Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "breakout": {
       "newcomers": [
         {
-          "id": 1509859313,
-          "name": "ai-image-video-generators-no-filter",
-          "fullName": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-          "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-          "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-          "stars": 3104,
-          "forks": 5,
-          "openIssues": 0,
+          "id": 1498066893,
+          "name": "Uncensored-AI-Image-Video-Generator",
+          "fullName": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+          "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+          "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+          "stars": 3252,
+          "forks": 8,
+          "openIssues": 1,
           "language": "Other",
           "owner": {
-            "login": "arezoumarita2-spec",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/373069089?v=4",
-            "url": "https://github.com/arezoumarita2-spec"
+            "login": "kesnsandi",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355620534?v=4",
+            "url": "https://github.com/kesnsandi"
           },
           "topics": [
+            "ai-animation-generator",
+            "ai-chatbot",
+            "ai-futa-generator",
+            "ai-futanari-generator",
+            "ai-generated-futa",
             "ai-image-generator-free",
-            "ai-image-generator-online",
-            "ai-image-generator-pc",
-            "uncensored-ai-image-video-generator"
+            "anime-api",
+            "anime-downloader",
+            "animepahe",
+            "animepahe-anime",
+            "chatbot",
+            "chatbots",
+            "doujin",
+            "gogoanime",
+            "image-to-video-ai",
+            "nudity",
+            "rule34",
+            "uncensored-ai-chat",
+            "uncensored-ai-image-video-generator",
+            "unrestricted-ai"
           ],
-          "createdAt": "2026-12-24T08:52:02Z",
-          "pushedAt": "2026-12-24T09:02:45Z",
-          "updatedAt": "2026-12-28T07:05:35Z",
+          "createdAt": "2026-12-15T16:38:48Z",
+          "pushedAt": "2026-12-15T16:44:05Z",
+          "updatedAt": "2026-12-28T23:45:54Z",
+          "license": null
+        },
+        {
+          "id": 1498042957,
+          "name": "AI-Girlfriend-Photo-Video-Generator",
+          "fullName": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+          "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+          "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+          "stars": 3208,
+          "forks": 4,
+          "openIssues": 2,
+          "language": "Other",
+          "owner": {
+            "login": "jasersandi",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355620041?v=4",
+            "url": "https://github.com/jasersandi"
+          },
+          "topics": [
+            "9anime",
+            "ai-futa-generator",
+            "ai-girfriend-call",
+            "ai-waifu",
+            "aigirl",
+            "anime-app",
+            "anime-streaming",
+            "anime-tv",
+            "crunchyroll-api",
+            "hentai2read",
+            "janitor-ai",
+            "manga-downloader",
+            "sextoys",
+            "toonily",
+            "twist-moe",
+            "uncensored-ai-image-video-generator",
+            "uncensored-llm-2026",
+            "undres",
+            "virtual-girlfriend",
+            "wan-nsfw"
+          ],
+          "createdAt": "2026-12-15T16:19:47Z",
+          "pushedAt": "2026-12-15T16:28:45Z",
+          "updatedAt": "2026-12-28T23:46:07Z",
           "license": null
         },
         {
@@ -41,8 +143,8 @@
           "fullName": "erkamyaman/sleepytoken",
           "url": "https://github.com/erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-          "stars": 2885,
-          "forks": 265,
+          "stars": 2918,
+          "forks": 266,
           "openIssues": 16,
           "language": "Rust",
           "owner": {
@@ -67,51 +169,9 @@
             "tokens"
           ],
           "createdAt": "2026-12-08T11:07:44Z",
-          "pushedAt": "2026-12-27T19:27:49Z",
-          "updatedAt": "2026-12-28T06:56:40Z",
+          "pushedAt": "2026-12-28T12:24:56Z",
+          "updatedAt": "2026-12-28T22:33:57Z",
           "license": "MIT"
-        },
-        {
-          "id": 1496612577,
-          "name": "opentv",
-          "fullName": "nexu-io/opentv",
-          "url": "https://github.com/nexu-io/opentv",
-          "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-          "stars": 2727,
-          "forks": 555,
-          "openIssues": 88,
-          "language": "TypeScript",
-          "owner": {
-            "login": "nexu-io",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
-            "url": "https://github.com/nexu-io"
-          },
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-video",
-            "claude-code",
-            "codex",
-            "deepseek",
-            "deepseek-harness",
-            "dramabox",
-            "dsh",
-            "dsh-plugin",
-            "ffmpeg",
-            "higgsfield-alternative",
-            "libtv-alternative",
-            "local-first",
-            "mcp",
-            "minimax",
-            "motion-comic",
-            "reelshort",
-            "short-drama",
-            "video-generation"
-          ],
-          "createdAt": "2026-12-14T16:35:31Z",
-          "pushedAt": "2026-12-28T06:52:23Z",
-          "updatedAt": "2026-12-28T07:03:38Z",
-          "license": "Apache-2.0"
         }
       ],
       "risers": [
@@ -121,9 +181,9 @@
           "fullName": "context-dot-dev/blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
           "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-          "stars": 3564,
-          "forks": 248,
-          "openIssues": 182,
+          "stars": 4250,
+          "forks": 294,
+          "openIssues": 280,
           "language": "JavaScript",
           "owner": {
             "login": "context-dot-dev",
@@ -143,10 +203,10 @@
             "web-scraping"
           ],
           "createdAt": "2026-12-25T22:36:33Z",
-          "pushedAt": "2026-12-28T07:06:26Z",
-          "updatedAt": "2026-12-28T07:08:02Z",
+          "pushedAt": "2026-12-28T21:10:35Z",
+          "updatedAt": "2026-12-28T23:44:13Z",
           "license": "MIT",
-          "rankGain": 9
+          "rankGain": 17
         },
         {
           "id": 1511861985,
@@ -154,9 +214,9 @@
           "fullName": "anomalyco/bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
           "description": "A code-first film studio written in Blood",
-          "stars": 4873,
-          "forks": 252,
-          "openIssues": 43,
+          "stars": 5865,
+          "forks": 313,
+          "openIssues": 81,
           "language": "C",
           "owner": {
             "login": "anomalyco",
@@ -165,32 +225,10 @@
           },
           "topics": [],
           "createdAt": "2026-12-25T22:13:37Z",
-          "pushedAt": "2026-12-28T06:45:11Z",
-          "updatedAt": "2026-12-28T07:07:50Z",
+          "pushedAt": "2026-12-28T23:45:13Z",
+          "updatedAt": "2026-12-28T23:45:55Z",
           "license": "MIT",
           "rankGain": 6
-        },
-        {
-          "id": 1510691550,
-          "name": "smooth",
-          "fullName": "fursonek/smooth",
-          "url": "https://github.com/fursonek/smooth",
-          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-          "stars": 9410,
-          "forks": 984,
-          "openIssues": 1086,
-          "language": "Rust",
-          "owner": {
-            "login": "fursonek",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/47711797?v=4",
-            "url": "https://github.com/fursonek"
-          },
-          "topics": [],
-          "createdAt": "2026-12-24T22:29:12Z",
-          "pushedAt": "2026-12-26T19:38:29Z",
-          "updatedAt": "2026-12-28T07:08:07Z",
-          "license": "GPL-3.0",
-          "rankGain": 4
         },
         {
           "id": 1483717271,
@@ -198,8 +236,8 @@
           "fullName": "NVlabs/nanolize",
           "url": "https://github.com/NVlabs/nanolize",
           "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-          "stars": 4172,
-          "forks": 328,
+          "stars": 4345,
+          "forks": 350,
           "openIssues": 18,
           "language": "Python",
           "owner": {
@@ -219,32 +257,32 @@
             "token-efficiency"
           ],
           "createdAt": "2026-12-04T16:03:58Z",
-          "pushedAt": "2026-12-28T02:52:34Z",
-          "updatedAt": "2026-12-28T07:03:50Z",
+          "pushedAt": "2026-12-28T14:23:22Z",
+          "updatedAt": "2026-12-28T23:42:32Z",
           "license": "Apache-2.0",
-          "rankGain": 4
+          "rankGain": 6
         },
         {
-          "id": 1482853152,
-          "name": "pixelcore",
-          "fullName": "xikhar/pixelcore",
-          "url": "https://github.com/xikhar/pixelcore",
-          "description": "An Agent Skill for making pixel art games and animations",
-          "stars": 3844,
-          "forks": 300,
-          "openIssues": 5,
-          "language": "JavaScript",
+          "id": 1510691550,
+          "name": "smooth",
+          "fullName": "fursonek/smooth",
+          "url": "https://github.com/fursonek/smooth",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "stars": 10606,
+          "forks": 1134,
+          "openIssues": 1249,
+          "language": "Rust",
           "owner": {
-            "login": "xikhar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-            "url": "https://github.com/xikhar"
+            "login": "fursonek",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/47711797?v=4",
+            "url": "https://github.com/fursonek"
           },
           "topics": [],
-          "createdAt": "2026-12-04T00:52:37Z",
-          "pushedAt": "2026-12-27T01:39:36Z",
-          "updatedAt": "2026-12-28T06:50:42Z",
-          "license": "MIT",
-          "rankGain": 3
+          "createdAt": "2026-12-24T22:29:12Z",
+          "pushedAt": "2026-12-28T14:06:34Z",
+          "updatedAt": "2026-12-28T23:44:02Z",
+          "license": "GPL-3.0",
+          "rankGain": 5
         },
         {
           "id": 1476781165,
@@ -252,9 +290,9 @@
           "fullName": "yzddmr6/onepluspad-2pro-macos",
           "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
           "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
-          "stars": 3160,
-          "forks": 384,
-          "openIssues": 163,
+          "stars": 3350,
+          "forks": 404,
+          "openIssues": 159,
           "language": "C++",
           "owner": {
             "login": "yzddmr6",
@@ -269,9 +307,31 @@
             "xnu"
           ],
           "createdAt": "2026-11-29T15:41:21Z",
-          "pushedAt": "2026-12-27T16:09:28Z",
-          "updatedAt": "2026-12-28T07:04:27Z",
+          "pushedAt": "2026-12-28T17:30:07Z",
+          "updatedAt": "2026-12-28T23:38:03Z",
           "license": "NOASSERTION",
+          "rankGain": 5
+        },
+        {
+          "id": 1482853152,
+          "name": "pixelcore",
+          "fullName": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "description": "An Agent Skill for making pixel art games and animations",
+          "stars": 3883,
+          "forks": 303,
+          "openIssues": 5,
+          "language": "JavaScript",
+          "owner": {
+            "login": "xikhar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+            "url": "https://github.com/xikhar"
+          },
+          "topics": [],
+          "createdAt": "2026-12-04T00:52:37Z",
+          "pushedAt": "2026-12-27T01:39:36Z",
+          "updatedAt": "2026-12-28T23:42:02Z",
+          "license": "MIT",
           "rankGain": 3
         },
         {
@@ -280,9 +340,9 @@
           "fullName": "yetone/alma",
           "url": "https://github.com/yetone/alma",
           "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-          "stars": 7289,
-          "forks": 1123,
-          "openIssues": 652,
+          "stars": 7661,
+          "forks": 1178,
+          "openIssues": 811,
           "language": "Go",
           "owner": {
             "login": "yetone",
@@ -291,87 +351,92 @@
           },
           "topics": [],
           "createdAt": "2026-12-24T12:09:19Z",
-          "pushedAt": "2026-12-28T04:55:54Z",
-          "updatedAt": "2026-12-28T07:08:05Z",
+          "pushedAt": "2026-12-28T23:34:56Z",
+          "updatedAt": "2026-12-28T23:35:28Z",
           "license": "MIT",
           "rankGain": 2
         },
         {
-          "id": 1490501084,
-          "name": "quant-trading-math",
-          "fullName": "51bodila/quant-trading-math",
-          "url": "https://github.com/51bodila/quant-trading-math",
-          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "stars": 4190,
-          "forks": 908,
-          "openIssues": 9,
-          "language": "Python",
+          "id": 1489138749,
+          "name": "tern",
+          "fullName": "stencil-hq/tern",
+          "url": "https://github.com/stencil-hq/tern",
+          "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+          "stars": 3471,
+          "forks": 407,
+          "openIssues": 805,
+          "language": "Rust",
           "owner": {
-            "login": "51bodila",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
-            "url": "https://github.com/51bodila"
+            "login": "stencil-hq",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/290938359?v=4",
+            "url": "https://github.com/stencil-hq"
           },
           "topics": [
-            "algorithmic-trading",
-            "black-scholes",
-            "python",
-            "quant",
-            "quant-interview",
-            "quantitative-finance"
+            "ai-agents",
+            "cross-platform",
+            "developer-tools",
+            "gpu-rendering",
+            "remote-terminal",
+            "rust",
+            "terminal",
+            "terminal-emulator",
+            "terminal-multiplexer"
           ],
-          "createdAt": "2026-12-09T22:03:13Z",
-          "pushedAt": "2026-12-10T17:31:23Z",
-          "updatedAt": "2026-12-28T06:20:26Z",
+          "createdAt": "2026-12-08T23:15:03Z",
+          "pushedAt": "2026-12-28T23:44:10Z",
+          "updatedAt": "2026-12-28T23:44:37Z",
           "license": "MIT",
           "rankGain": 2
         },
         {
-          "id": 1478274710,
-          "name": "spannercg",
-          "fullName": "cloudspannerecosystem/spannercg",
-          "url": "https://github.com/cloudspannerecosystem/spannercg",
-          "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-          "stars": 4038,
-          "forks": 221,
-          "openIssues": 76,
-          "language": "TypeScript",
+          "id": 1493371032,
+          "name": "blood",
+          "fullName": "anomalyco/blood",
+          "url": "https://github.com/anomalyco/blood",
+          "description": "A stupidly fast language for building anything.",
+          "stars": 19981,
+          "forks": 834,
+          "openIssues": 3555,
+          "language": "C",
           "owner": {
-            "login": "cloudspannerecosystem",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/59070510?v=4",
-            "url": "https://github.com/cloudspannerecosystem"
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
           },
           "topics": [
-            "code-graph",
-            "code-graphs",
-            "spanner-graph"
+            "blood",
+            "cli",
+            "compiler",
+            "programming-language",
+            "refinement-types"
           ],
-          "createdAt": "2026-11-30T18:29:29Z",
-          "pushedAt": "2026-12-23T23:48:36Z",
-          "updatedAt": "2026-12-28T07:06:50Z",
+          "createdAt": "2026-12-12T01:26:58Z",
+          "pushedAt": "2026-12-28T23:45:23Z",
+          "updatedAt": "2026-12-28T23:45:14Z",
           "license": "MIT",
-          "rankGain": 2
+          "rankGain": 1
         },
         {
-          "id": 1488556006,
-          "name": "Qwen-SVG",
-          "fullName": "QwenLM/Qwen-SVG",
-          "url": "https://github.com/QwenLM/Qwen-SVG",
-          "description": "暂无描述",
-          "stars": 3950,
-          "forks": 197,
-          "openIssues": 8,
-          "language": "Other",
+          "id": 1498030094,
+          "name": "humanoit",
+          "fullName": "azakhary/humanoit",
+          "url": "https://github.com/azakhary/humanoit",
+          "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "stars": 8567,
+          "forks": 1255,
+          "openIssues": 56,
+          "language": "JavaScript",
           "owner": {
-            "login": "QwenLM",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
-            "url": "https://github.com/QwenLM"
+            "login": "azakhary",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/2115888?v=4",
+            "url": "https://github.com/azakhary"
           },
           "topics": [],
-          "createdAt": "2026-12-08T14:10:15Z",
-          "pushedAt": "2026-12-11T06:28:27Z",
-          "updatedAt": "2026-12-28T03:58:08Z",
-          "license": null,
-          "rankGain": 2
+          "createdAt": "2026-12-15T16:09:30Z",
+          "pushedAt": "2026-12-27T13:26:46Z",
+          "updatedAt": "2026-12-28T23:45:30Z",
+          "license": "MIT",
+          "rankGain": 1
         }
       ],
       "dropped": [
@@ -488,9 +553,9 @@
           "fullName": "521xueweihan/HelloGitHub",
           "url": "https://github.com/521xueweihan/HelloGitHub",
           "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-          "stars": 198913,
-          "forks": 13631,
-          "openIssues": 2347,
+          "stars": 199092,
+          "forks": 13635,
+          "openIssues": 2374,
           "language": "Python",
           "owner": {
             "login": "521xueweihan",
@@ -505,11 +570,55 @@
           ],
           "createdAt": "2016-05-04T06:24:11Z",
           "pushedAt": "2026-12-28T00:13:20Z",
-          "updatedAt": "2026-12-28T07:07:59Z",
+          "updatedAt": "2026-12-28T23:29:36Z",
           "license": null
         }
       ],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1183888342,
+          "name": "orca",
+          "fullName": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 219945,
+          "forks": 14332,
+          "openIssues": 14906,
+          "language": "TypeScript",
+          "owner": {
+            "login": "stablyai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
+            "url": "https://github.com/stablyai"
+          },
+          "topics": [
+            "ade",
+            "agent-ide",
+            "ai-agents",
+            "automation",
+            "bot",
+            "claude-code",
+            "codex",
+            "ghostty",
+            "grok-bot",
+            "hermes-agent",
+            "mobile-app",
+            "openclaw",
+            "opencode",
+            "orchestration",
+            "pi",
+            "runtime",
+            "swarm",
+            "terminal",
+            "worktrees",
+            "yc-backed"
+          ],
+          "createdAt": "2026-03-17T03:28:57Z",
+          "pushedAt": "2026-12-28T23:35:57Z",
+          "updatedAt": "2026-12-28T23:45:28Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": [
         {
           "id": 770153867,
@@ -558,9 +667,9 @@
           "fullName": "Panniantong/Agent-Reach",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "stars": 127477,
-          "forks": 11540,
-          "openIssues": 294,
+          "stars": 128588,
+          "forks": 11596,
+          "openIssues": 301,
           "language": "Python",
           "owner": {
             "login": "Panniantong",
@@ -587,10 +696,10 @@
             "youtube-transcript"
           ],
           "createdAt": "2026-02-24T02:10:24Z",
-          "pushedAt": "2026-12-24T13:38:02Z",
-          "updatedAt": "2026-12-28T07:07:04Z",
+          "pushedAt": "2026-12-28T09:25:09Z",
+          "updatedAt": "2026-12-28T23:43:43Z",
           "license": "MIT",
-          "rankGain": 1
+          "rankGain": 2
         }
       ],
       "dropped": []
@@ -603,7 +712,7 @@
           "fullName": "0ct0sec/M5PORKCHOP",
           "url": "https://github.com/0ct0sec/M5PORKCHOP",
           "description": "OH NO! Someone put an RPG in a packet sniffer. A moody pixel pig for M5Stack Cardputer and Cardputer ADV.",
-          "stars": 1036,
+          "stars": 1038,
           "forks": 72,
           "openIssues": 13,
           "language": "C++",
@@ -625,7 +734,7 @@
           ],
           "createdAt": "2025-12-05T23:08:55Z",
           "pushedAt": "2026-12-22T20:00:00Z",
-          "updatedAt": "2026-12-28T07:04:07Z",
+          "updatedAt": "2026-12-28T15:56:03Z",
           "license": "MIT"
         }
       ],
@@ -636,7 +745,7 @@
           "fullName": "ataradov/usb-sniffer",
           "url": "https://github.com/ataradov/usb-sniffer",
           "description": "Low-cost LS/FS/HS USB sniffer with Wireshark interface",
-          "stars": 1316,
+          "stars": 1317,
           "forks": 152,
           "openIssues": 5,
           "language": "C",
@@ -648,7 +757,7 @@
           "topics": [],
           "createdAt": "2023-06-05T05:27:41Z",
           "pushedAt": "2026-12-22T16:50:03Z",
-          "updatedAt": "2026-12-23T02:09:21Z",
+          "updatedAt": "2026-12-28T18:39:13Z",
           "license": "BSD-3-Clause",
           "rankGain": 1
         },
@@ -762,7 +871,7 @@
           "url": "https://github.com/alexch33/super-video-downloader",
           "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
           "stars": 1070,
-          "forks": 144,
+          "forks": 145,
           "openIssues": 14,
           "language": "Kotlin",
           "owner": {
@@ -886,7 +995,7 @@
           "fullName": "khang99kl/ai-pentest",
           "url": "https://github.com/khang99kl/ai-pentest",
           "description": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
-          "stars": 1245,
+          "stars": 1247,
           "forks": 17,
           "openIssues": 2,
           "language": "Python",
@@ -909,7 +1018,7 @@
           ],
           "createdAt": "2026-12-22T00:14:01Z",
           "pushedAt": "2026-12-28T04:34:36Z",
-          "updatedAt": "2026-12-28T06:14:34Z",
+          "updatedAt": "2026-12-28T13:38:41Z",
           "license": "NOASSERTION",
           "rankGain": 1
         }
@@ -921,7 +1030,7 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "breakout": {
@@ -933,7 +1042,7 @@
     "activeWeek": {
       "total": 50,
       "newcomers": 1,
-      "risers": 0,
+      "risers": 1,
       "dropped": 1
     },
     "aiEco": {
