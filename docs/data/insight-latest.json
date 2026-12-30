@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:56:51.404Z",
+  "generatedAt": "2026-12-30T20:43:44.462Z",
   "date": "2026-12-30",
   "categories": {
     "allTime": {
@@ -10,14 +10,102 @@
     "breakout": {
       "newcomers": [
         {
+          "id": 1514605974,
+          "name": "tinydroid",
+          "fullName": "zhinea/tinydroid",
+          "url": "https://github.com/zhinea/tinydroid",
+          "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+          "stars": 3548,
+          "forks": 399,
+          "openIssues": 68,
+          "language": "Rust",
+          "owner": {
+            "login": "zhinea",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/79736504?v=4",
+            "url": "https://github.com/zhinea"
+          },
+          "topics": [
+            "adb",
+            "android",
+            "android-emulator",
+            "arm64",
+            "emulator",
+            "jit",
+            "lightweight",
+            "low-memory",
+            "rust",
+            "webassembly"
+          ],
+          "createdAt": "2026-12-28T04:20:34Z",
+          "pushedAt": "2026-12-30T15:59:46Z",
+          "updatedAt": "2026-12-30T20:42:10Z",
+          "license": "NOASSERTION"
+        },
+        {
+          "id": 1511970976,
+          "name": "PocketNT",
+          "fullName": "everettjf/PocketNT",
+          "url": "https://github.com/everettjf/PocketNT",
+          "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+          "stars": 3266,
+          "forks": 201,
+          "openIssues": 277,
+          "language": "C++",
+          "owner": {
+            "login": "everettjf",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/1665109?v=4",
+            "url": "https://github.com/everettjf"
+          },
+          "topics": [
+            "android",
+            "arm64",
+            "compatibility-layer",
+            "direct3d",
+            "emulation",
+            "kernel",
+            "nt-kernel",
+            "vulkan",
+            "windows",
+            "windows-11",
+            "windows-on-arm",
+            "x64",
+            "x86"
+          ],
+          "createdAt": "2026-12-26T01:02:34Z",
+          "pushedAt": "2026-12-30T20:21:22Z",
+          "updatedAt": "2026-12-30T20:35:45Z",
+          "license": "GPL-3.0"
+        },
+        {
+          "id": 1502197773,
+          "name": "ZDTaichu5.1-4B",
+          "fullName": "Taichu-AI/ZDTaichu5.1-4B",
+          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+          "stars": 3133,
+          "forks": 4,
+          "openIssues": 0,
+          "language": "Python",
+          "owner": {
+            "login": "Taichu-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/324729787?v=4",
+            "url": "https://github.com/Taichu-AI"
+          },
+          "topics": [],
+          "createdAt": "2026-12-18T15:11:56Z",
+          "pushedAt": "2026-12-25T16:03:26Z",
+          "updatedAt": "2026-12-30T10:33:57Z",
+          "license": "Apache-2.0"
+        },
+        {
           "id": 1486826869,
           "name": "PixelPerch",
           "fullName": "Rover1218/PixelPerch",
           "url": "https://github.com/Rover1218/PixelPerch",
           "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "stars": 3006,
-          "forks": 271,
-          "openIssues": 66,
+          "stars": 3117,
+          "forks": 282,
+          "openIssues": 87,
           "language": "Rust",
           "owner": {
             "login": "Rover1218",
@@ -46,97 +134,20 @@
           ],
           "createdAt": "2026-12-07T09:36:26Z",
           "pushedAt": "2026-12-29T20:50:59Z",
-          "updatedAt": "2026-12-30T06:55:30Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1485453993,
-          "name": "wasmdroid",
-          "fullName": "Aditya1404Sal/wasmdroid",
-          "url": "https://github.com/Aditya1404Sal/wasmdroid",
-          "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
-          "stars": 2850,
-          "forks": 308,
-          "openIssues": 1,
-          "language": "Go",
-          "owner": {
-            "login": "Aditya1404Sal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
-            "url": "https://github.com/Aditya1404Sal"
-          },
-          "topics": [
-            "android",
-            "android-emulator",
-            "apk",
-            "arm64",
-            "browser",
-            "jit",
-            "lineageos",
-            "linux-kernel",
-            "unkernel",
-            "wasm",
-            "webassembly",
-            "webgl2"
-          ],
-          "createdAt": "2026-12-06T06:16:11Z",
-          "pushedAt": "2026-12-29T08:24:20Z",
-          "updatedAt": "2026-12-30T06:54:34Z",
+          "updatedAt": "2026-12-30T20:40:12Z",
           "license": "MIT"
         }
       ],
       "risers": [
-        {
-          "id": 1498042957,
-          "name": "AI-Girlfriend-Photo-Video-Generator",
-          "fullName": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
-          "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
-          "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
-          "stars": 4072,
-          "forks": 10,
-          "openIssues": 2,
-          "language": "Other",
-          "owner": {
-            "login": "jasersandi",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/355620041?v=4",
-            "url": "https://github.com/jasersandi"
-          },
-          "topics": [
-            "9anime",
-            "ai-futa-generator",
-            "ai-girfriend-call",
-            "ai-waifu",
-            "aigirl",
-            "anime-app",
-            "anime-streaming",
-            "anime-tv",
-            "crunchyroll-api",
-            "hentai2read",
-            "janitor-ai",
-            "manga-downloader",
-            "sextoys",
-            "toonily",
-            "twist-moe",
-            "uncensored-ai-image-video-generator",
-            "uncensored-llm-2026",
-            "undres",
-            "virtual-girlfriend",
-            "wan-nsfw"
-          ],
-          "createdAt": "2026-12-15T16:19:47Z",
-          "pushedAt": "2026-12-15T16:28:45Z",
-          "updatedAt": "2026-12-30T06:56:40Z",
-          "license": null,
-          "rankGain": 4
-        },
         {
           "id": 1489138749,
           "name": "tern",
           "fullName": "stencil-hq/tern",
           "url": "https://github.com/stencil-hq/tern",
           "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-          "stars": 3564,
-          "forks": 424,
-          "openIssues": 954,
+          "stars": 3604,
+          "forks": 432,
+          "openIssues": 934,
           "language": "Rust",
           "owner": {
             "login": "stencil-hq",
@@ -155,32 +166,10 @@
             "terminal-multiplexer"
           ],
           "createdAt": "2026-12-08T23:15:03Z",
-          "pushedAt": "2026-12-30T06:46:12Z",
-          "updatedAt": "2026-12-30T06:52:13Z",
+          "pushedAt": "2026-12-30T20:33:20Z",
+          "updatedAt": "2026-12-30T19:12:01Z",
           "license": "MIT",
-          "rankGain": 3
-        },
-        {
-          "id": 1499332805,
-          "name": "OPPO-Pad-Mini-macOS-Release",
-          "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-          "stars": 4316,
-          "forks": 633,
-          "openIssues": 105,
-          "language": "C++",
-          "owner": {
-            "login": "GuangYiDing",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/33063398?v=4",
-            "url": "https://github.com/GuangYiDing"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T14:12:21Z",
-          "pushedAt": "2026-12-30T06:37:42Z",
-          "updatedAt": "2026-12-30T06:56:09Z",
-          "license": "NOASSERTION",
-          "rankGain": 2
+          "rankGain": 4
         },
         {
           "id": 1488390077,
@@ -188,9 +177,9 @@
           "fullName": "anshpay/simbox",
           "url": "https://github.com/anshpay/simbox",
           "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
-          "stars": 3831,
-          "forks": 347,
-          "openIssues": 9,
+          "stars": 3844,
+          "forks": 348,
+          "openIssues": 8,
           "language": "Python",
           "owner": {
             "login": "anshpay",
@@ -212,8 +201,102 @@
             "xcode"
           ],
           "createdAt": "2026-12-08T11:49:20Z",
-          "pushedAt": "2026-12-29T14:42:53Z",
-          "updatedAt": "2026-12-30T06:17:25Z",
+          "pushedAt": "2026-12-30T15:12:50Z",
+          "updatedAt": "2026-12-30T19:20:14Z",
+          "license": "MIT",
+          "rankGain": 3
+        },
+        {
+          "id": 1493371032,
+          "name": "blood",
+          "fullName": "anomalyco/blood",
+          "url": "https://github.com/anomalyco/blood",
+          "description": "A stupidly fast language for building anything.",
+          "stars": 28149,
+          "forks": 1368,
+          "openIssues": 4166,
+          "language": "C",
+          "owner": {
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
+          },
+          "topics": [
+            "blood",
+            "cli",
+            "compiler",
+            "programming-language",
+            "refinement-types"
+          ],
+          "createdAt": "2026-12-12T01:26:58Z",
+          "pushedAt": "2026-12-30T20:42:22Z",
+          "updatedAt": "2026-12-30T20:43:29Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1511861985,
+          "name": "bloodshot",
+          "fullName": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "description": "A code-first film studio written in Blood",
+          "stars": 7614,
+          "forks": 454,
+          "openIssues": 90,
+          "language": "C",
+          "owner": {
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
+          },
+          "topics": [],
+          "createdAt": "2026-12-25T22:13:37Z",
+          "pushedAt": "2026-12-30T20:41:20Z",
+          "updatedAt": "2026-12-30T20:42:34Z",
+          "license": "MIT",
+          "rankGain": 2
+        },
+        {
+          "id": 1499332805,
+          "name": "OPPO-Pad-Mini-macOS-Release",
+          "fullName": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "stars": 4370,
+          "forks": 639,
+          "openIssues": 130,
+          "language": "C++",
+          "owner": {
+            "login": "GuangYiDing",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/33063398?v=4",
+            "url": "https://github.com/GuangYiDing"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T14:12:21Z",
+          "pushedAt": "2026-12-30T14:55:58Z",
+          "updatedAt": "2026-12-30T20:34:05Z",
+          "license": "NOASSERTION",
+          "rankGain": 2
+        },
+        {
+          "id": 1482853152,
+          "name": "pixelcore",
+          "fullName": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "description": "An Agent Skill for making pixel art games and animations",
+          "stars": 4007,
+          "forks": 316,
+          "openIssues": 10,
+          "language": "JavaScript",
+          "owner": {
+            "login": "xikhar",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
+            "url": "https://github.com/xikhar"
+          },
+          "topics": [],
+          "createdAt": "2026-12-04T00:52:37Z",
+          "pushedAt": "2026-12-27T01:39:36Z",
+          "updatedAt": "2026-12-30T19:41:51Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -223,7 +306,7 @@
           "fullName": "RitOnchain/awesome-free-ai-apis",
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
           "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-          "stars": 3496,
+          "stars": 3503,
           "forks": 422,
           "openIssues": 25,
           "language": "Python",
@@ -238,7 +321,7 @@
           ],
           "createdAt": "2026-12-10T15:21:20Z",
           "pushedAt": "2026-12-10T21:54:21Z",
-          "updatedAt": "2026-12-30T05:43:09Z",
+          "updatedAt": "2026-12-30T17:27:33Z",
           "license": "NOASSERTION",
           "rankGain": 2
         },
@@ -248,9 +331,9 @@
           "fullName": "Covex-Code/covex-neuron",
           "url": "https://github.com/Covex-Code/covex-neuron",
           "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-          "stars": 3424,
-          "forks": 1744,
-          "openIssues": 16,
+          "stars": 3421,
+          "forks": 1742,
+          "openIssues": 17,
           "language": "Python",
           "owner": {
             "login": "Covex-Code",
@@ -267,8 +350,8 @@
             "vllm"
           ],
           "createdAt": "2026-12-05T14:06:06Z",
-          "pushedAt": "2026-12-30T05:36:45Z",
-          "updatedAt": "2026-12-30T05:54:06Z",
+          "pushedAt": "2026-12-30T18:42:39Z",
+          "updatedAt": "2026-12-30T17:13:10Z",
           "license": "Apache-2.0",
           "rankGain": 2
         },
@@ -278,9 +361,9 @@
           "fullName": "PycKamil/skyfall",
           "url": "https://github.com/PycKamil/skyfall",
           "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-          "stars": 3355,
-          "forks": 266,
-          "openIssues": 50,
+          "stars": 3401,
+          "forks": 273,
+          "openIssues": 51,
           "language": "Swift",
           "owner": {
             "login": "PycKamil",
@@ -300,8 +383,8 @@
             "voice-control"
           ],
           "createdAt": "2026-12-19T22:45:06Z",
-          "pushedAt": "2026-12-29T18:27:08Z",
-          "updatedAt": "2026-12-30T06:42:58Z",
+          "pushedAt": "2026-12-30T17:01:23Z",
+          "updatedAt": "2026-12-30T20:19:27Z",
           "license": "MIT",
           "rankGain": 2
         },
@@ -311,8 +394,8 @@
           "fullName": "petergpt/cpp-3d-styles",
           "url": "https://github.com/petergpt/cpp-3d-styles",
           "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-          "stars": 3303,
-          "forks": 459,
+          "stars": 3349,
+          "forks": 474,
           "openIssues": 4,
           "language": "C++",
           "owner": {
@@ -323,61 +406,8 @@
           "topics": [],
           "createdAt": "2026-12-11T16:31:45Z",
           "pushedAt": "2026-12-20T09:30:06Z",
-          "updatedAt": "2026-12-30T06:28:09Z",
+          "updatedAt": "2026-12-30T20:35:03Z",
           "license": "MIT",
-          "rankGain": 2
-        },
-        {
-          "id": 1508117110,
-          "name": "LiteloaderCC",
-          "fullName": "LiteLoaderCC/LiteloaderCC",
-          "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-          "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "stars": 3206,
-          "forks": 314,
-          "openIssues": 8,
-          "language": "JavaScript",
-          "owner": {
-            "login": "LiteLoaderCC",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/373443172?v=4",
-            "url": "https://github.com/LiteLoaderCC"
-          },
-          "topics": [
-            "anthropic",
-            "anthropic-claude",
-            "claude",
-            "claude-code",
-            "network",
-            "network-analysis",
-            "network-security",
-            "reverse-enginnering"
-          ],
-          "createdAt": "2026-12-23T04:35:10Z",
-          "pushedAt": "2026-12-30T06:49:57Z",
-          "updatedAt": "2026-12-30T06:54:45Z",
-          "license": "NOASSERTION",
-          "rankGain": 2
-        },
-        {
-          "id": 1499823223,
-          "name": "swarmholler",
-          "fullName": "emberian/swarmholler",
-          "url": "https://github.com/emberian/swarmholler",
-          "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-          "stars": 3053,
-          "forks": 340,
-          "openIssues": 13,
-          "language": "Python",
-          "owner": {
-            "login": "emberian",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/704250?v=4",
-            "url": "https://github.com/emberian"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T21:24:57Z",
-          "pushedAt": "2026-12-23T22:51:04Z",
-          "updatedAt": "2026-12-30T06:29:15Z",
-          "license": null,
           "rankGain": 2
         }
       ],
@@ -429,6 +459,69 @@
           "pushedAt": "2026-12-22T14:21:31Z",
           "updatedAt": "2026-12-29T19:05:09Z",
           "license": "MIT"
+        },
+        {
+          "id": 1498042957,
+          "name": "AI-Girlfriend-Photo-Video-Generator",
+          "fullName": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+          "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+          "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+          "stars": 3867,
+          "forks": 10,
+          "openIssues": 2,
+          "language": "Other",
+          "owner": {
+            "login": "jasersandi",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/355620041?v=4",
+            "url": "https://github.com/jasersandi"
+          },
+          "topics": [
+            "9anime",
+            "ai-futa-generator",
+            "ai-girfriend-call",
+            "ai-waifu",
+            "aigirl",
+            "anime-app",
+            "anime-streaming",
+            "anime-tv",
+            "crunchyroll-api",
+            "hentai2read",
+            "janitor-ai",
+            "manga-downloader",
+            "sextoys",
+            "toonily",
+            "twist-moe",
+            "uncensored-ai-image-video-generator",
+            "uncensored-llm-2026",
+            "undres",
+            "virtual-girlfriend",
+            "wan-nsfw"
+          ],
+          "createdAt": "2026-12-15T16:19:47Z",
+          "pushedAt": "2026-12-15T16:28:45Z",
+          "updatedAt": "2026-12-29T21:08:45Z",
+          "license": null
+        },
+        {
+          "id": 1491927313,
+          "name": "larp-more-better",
+          "fullName": "larp-more-better/larp-more-better",
+          "url": "https://github.com/larp-more-better/larp-more-better",
+          "description": "暂无描述",
+          "stars": 2851,
+          "forks": 269,
+          "openIssues": 988,
+          "language": "Rust",
+          "owner": {
+            "login": "larp-more-better",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/367598798?v=4",
+            "url": "https://github.com/larp-more-better"
+          },
+          "topics": [],
+          "createdAt": "2026-12-10T22:43:24Z",
+          "pushedAt": "2026-12-26T16:20:23Z",
+          "updatedAt": "2026-12-29T21:07:33Z",
+          "license": "GPL-3.0"
         }
       ]
     },
@@ -441,8 +534,8 @@
           "fullName": "github/spec-kit",
           "url": "https://github.com/github/spec-kit",
           "description": "💫 Toolkit to help you get started with SDD or any other process!",
-          "stars": 157601,
-          "forks": 14125,
+          "stars": 157665,
+          "forks": 14131,
           "openIssues": 251,
           "language": "Python",
           "owner": {
@@ -461,7 +554,7 @@
           ],
           "createdAt": "2025-08-21T22:54:31Z",
           "pushedAt": "2026-12-24T21:53:14Z",
-          "updatedAt": "2026-12-30T06:48:47Z",
+          "updatedAt": "2026-12-30T20:20:23Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -471,9 +564,9 @@
           "fullName": "harry0703/MoneyPrinterTurbo",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
           "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-          "stars": 151366,
-          "forks": 24492,
-          "openIssues": 119,
+          "stars": 151498,
+          "forks": 24517,
+          "openIssues": 129,
           "language": "Python",
           "owner": {
             "login": "harry0703",
@@ -498,7 +591,7 @@
           ],
           "createdAt": "2024-03-11T02:57:34Z",
           "pushedAt": "2026-12-30T03:45:48Z",
-          "updatedAt": "2026-12-30T06:51:25Z",
+          "updatedAt": "2026-12-30T20:32:26Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -514,9 +607,9 @@
           "fullName": "harry0703/MoneyPrinterTurbo",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
           "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-          "stars": 151366,
-          "forks": 24492,
-          "openIssues": 119,
+          "stars": 151498,
+          "forks": 24517,
+          "openIssues": 129,
           "language": "Python",
           "owner": {
             "login": "harry0703",
@@ -541,7 +634,7 @@
           ],
           "createdAt": "2024-03-11T02:57:34Z",
           "pushedAt": "2026-12-30T03:45:48Z",
-          "updatedAt": "2026-12-30T06:51:25Z",
+          "updatedAt": "2026-12-30T20:32:26Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -551,9 +644,9 @@
           "fullName": "Panniantong/Agent-Reach",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "stars": 130695,
-          "forks": 11723,
-          "openIssues": 321,
+          "stars": 131189,
+          "forks": 11761,
+          "openIssues": 328,
           "language": "Python",
           "owner": {
             "login": "Panniantong",
@@ -581,7 +674,7 @@
           ],
           "createdAt": "2026-02-24T02:10:24Z",
           "pushedAt": "2026-12-28T09:25:09Z",
-          "updatedAt": "2026-12-30T06:56:39Z",
+          "updatedAt": "2026-12-30T20:42:34Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -591,9 +684,9 @@
           "fullName": "infiniflow/ragflow",
           "url": "https://github.com/infiniflow/ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-          "stars": 96850,
-          "forks": 11876,
-          "openIssues": 983,
+          "stars": 97150,
+          "forks": 11912,
+          "openIssues": 672,
           "language": "Go",
           "owner": {
             "login": "infiniflow",
@@ -619,8 +712,8 @@
             "search-harness"
           ],
           "createdAt": "2023-12-12T06:13:13Z",
-          "pushedAt": "2026-12-30T06:40:48Z",
-          "updatedAt": "2026-12-30T06:54:03Z",
+          "pushedAt": "2026-12-30T13:39:14Z",
+          "updatedAt": "2026-12-30T20:41:12Z",
           "license": "Apache-2.0",
           "rankGain": 1
         }
@@ -630,36 +723,24 @@
     "secTraffic": {
       "newcomers": [
         {
-          "id": 287662588,
-          "name": "CatSniffer",
-          "fullName": "ElectronicCats/CatSniffer",
-          "url": "https://github.com/ElectronicCats/CatSniffer",
-          "description": "CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of Things) devices using the latest radio IoT protocols. It is a highly portable USB stick that integrates TI CC1352, Semtech SX1262, and an RP2040 for V3 or a Microchip SAMD21E17 for V2",
-          "stars": 979,
-          "forks": 113,
-          "openIssues": 3,
-          "language": "Python",
+          "id": 1679745,
+          "name": "passivedns",
+          "fullName": "gamelinux/passivedns",
+          "url": "https://github.com/gamelinux/passivedns",
+          "description": "A network sniffer that logs all DNS server replies for use in a passive DNS setup",
+          "stars": 1741,
+          "forks": 376,
+          "openIssues": 6,
+          "language": "C",
           "owner": {
-            "login": "ElectronicCats",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/16904656?v=4",
-            "url": "https://github.com/ElectronicCats"
+            "login": "gamelinux",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/53898?v=4",
+            "url": "https://github.com/gamelinux"
           },
-          "topics": [
-            "ble",
-            "hardware",
-            "lora",
-            "matter",
-            "rp2040",
-            "samd21",
-            "security",
-            "security-tools",
-            "sidewalk",
-            "sniffers",
-            "zigbee"
-          ],
-          "createdAt": "2020-08-15T02:24:25Z",
-          "pushedAt": "2026-12-23T15:21:41Z",
-          "updatedAt": "2026-12-27T10:41:58Z",
+          "topics": [],
+          "createdAt": "2011-04-29T07:20:58Z",
+          "pushedAt": "2026-12-30T18:51:58Z",
+          "updatedAt": "2026-12-01T19:43:48Z",
           "license": "NOASSERTION"
         }
       ],
@@ -670,7 +751,7 @@
           "fullName": "AdguardTeam/dnsproxy",
           "url": "https://github.com/AdguardTeam/dnsproxy",
           "description": "Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support",
-          "stars": 3454,
+          "stars": 3456,
           "forks": 355,
           "openIssues": 170,
           "language": "Go",
@@ -691,7 +772,7 @@
           ],
           "createdAt": "2018-12-19T12:46:18Z",
           "pushedAt": "2026-12-29T10:55:39Z",
-          "updatedAt": "2026-12-29T10:07:08Z",
+          "updatedAt": "2026-12-30T12:32:34Z",
           "license": "Apache-2.0",
           "rankGain": 1
         },
@@ -737,7 +818,7 @@
           "url": "https://github.com/the-tcpdump-group/libpcap",
           "description": "the LIBpcap interface to various kernel packet capture mechanism",
           "stars": 3202,
-          "forks": 1024,
+          "forks": 1025,
           "openIssues": 191,
           "language": "C",
           "owner": {
@@ -756,7 +837,7 @@
             "sniffer"
           ],
           "createdAt": "2013-04-14T21:46:36Z",
-          "pushedAt": "2026-12-28T22:45:36Z",
+          "pushedAt": "2026-12-30T14:37:20Z",
           "updatedAt": "2026-12-28T15:06:30Z",
           "license": "NOASSERTION",
           "rankGain": 1
@@ -769,7 +850,7 @@
           "description": "A versatile and portable proxy for capturing, manipulating, and replaying HTTP/HTTPS traffic on the go.",
           "stars": 3100,
           "forks": 276,
-          "openIssues": 49,
+          "openIssues": 35,
           "language": "Go",
           "owner": {
             "login": "projectdiscovery",
@@ -783,7 +864,7 @@
             "socks5-proxy"
           ],
           "createdAt": "2020-11-27T15:40:49Z",
-          "pushedAt": "2026-12-29T23:24:50Z",
+          "pushedAt": "2026-12-30T15:20:37Z",
           "updatedAt": "2026-12-29T20:58:19Z",
           "license": "MIT",
           "rankGain": 1
@@ -794,9 +875,9 @@
           "fullName": "wolfSSL/wolfssl",
           "url": "https://github.com/wolfSSL/wolfssl",
           "description": "The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.6 for the latest CVE fixes.",
-          "stars": 3040,
+          "stars": 3041,
           "forks": 1083,
-          "openIssues": 309,
+          "openIssues": 308,
           "language": "C",
           "owner": {
             "login": "wolfSSL",
@@ -826,8 +907,8 @@
             "wolfssl"
           ],
           "createdAt": "2015-01-07T18:50:58Z",
-          "pushedAt": "2026-12-30T05:52:26Z",
-          "updatedAt": "2026-12-29T03:30:47Z",
+          "pushedAt": "2026-12-30T19:17:13Z",
+          "updatedAt": "2026-12-30T14:05:29Z",
           "license": "GPL-3.0",
           "rankGain": 1
         },
@@ -837,7 +918,7 @@
           "fullName": "Gedsh/InviZible",
           "url": "https://github.com/Gedsh/InviZible",
           "description": "Android application for online privacy and security",
-          "stars": 2956,
+          "stars": 2957,
           "forks": 177,
           "openIssues": 39,
           "language": "Java",
@@ -858,7 +939,7 @@
           ],
           "createdAt": "2019-07-31T21:22:01Z",
           "pushedAt": "2026-12-29T20:59:51Z",
-          "updatedAt": "2026-12-30T01:37:35Z",
+          "updatedAt": "2026-12-30T09:55:03Z",
           "license": "GPL-3.0",
           "rankGain": 1
         },
@@ -868,7 +949,7 @@
           "fullName": "WordPress/WordPress-Coding-Standards",
           "url": "https://github.com/WordPress/WordPress-Coding-Standards",
           "description": "PHP_CodeSniffer rules (sniffs) to enforce WordPress coding conventions",
-          "stars": 2852,
+          "stars": 2853,
           "forks": 524,
           "openIssues": 259,
           "language": "PHP",
@@ -887,7 +968,7 @@
           ],
           "createdAt": "2011-05-02T12:49:18Z",
           "pushedAt": "2026-12-21T04:40:46Z",
-          "updatedAt": "2026-12-28T18:59:02Z",
+          "updatedAt": "2026-12-30T16:17:18Z",
           "license": "MIT",
           "rankGain": 1
         },
@@ -898,7 +979,7 @@
           "url": "https://github.com/puemos/hls-downloader",
           "description": "Web Extension for sniffing and downloading HTTP Live streams (HLS)",
           "stars": 2794,
-          "forks": 313,
+          "forks": 314,
           "openIssues": 197,
           "language": "TypeScript",
           "owner": {
@@ -1053,9 +1134,9 @@
     },
     "breakout": {
       "total": 50,
-      "newcomers": 2,
+      "newcomers": 4,
       "risers": 10,
-      "dropped": 2
+      "dropped": 4
     },
     "activeWeek": {
       "total": 50,
