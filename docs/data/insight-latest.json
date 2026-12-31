@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:59:09.355Z",
+  "generatedAt": "2026-12-31T20:54:03.045Z",
   "date": "2026-12-31",
   "categories": {
     "allTime": {
@@ -11,9 +11,9 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 226867,
-          "forks": 14817,
-          "openIssues": 15289,
+          "stars": 228161,
+          "forks": 14927,
+          "openIssues": 15433,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -43,10 +43,10 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-31T06:58:56Z",
-          "updatedAt": "2026-12-31T06:58:47Z",
+          "pushedAt": "2026-12-31T20:53:46Z",
+          "updatedAt": "2026-12-31T20:50:39Z",
           "license": "MIT",
-          "rankGain": 1
+          "rankGain": 2
         }
       ],
       "dropped": []
@@ -54,38 +54,88 @@
     "breakout": {
       "newcomers": [
         {
-          "id": 1485453993,
-          "name": "wasmdroid",
-          "fullName": "Aditya1404Sal/wasmdroid",
-          "url": "https://github.com/Aditya1404Sal/wasmdroid",
-          "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
-          "stars": 2917,
-          "forks": 311,
-          "openIssues": 3,
-          "language": "Go",
+          "id": 1518415022,
+          "name": "wet-pixels",
+          "fullName": "DeadInternetStudios/wet-pixels",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels",
+          "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+          "stars": 3707,
+          "forks": 222,
+          "openIssues": 0,
+          "language": "Python",
           "owner": {
-            "login": "Aditya1404Sal",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
-            "url": "https://github.com/Aditya1404Sal"
+            "login": "DeadInternetStudios",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+            "url": "https://github.com/DeadInternetStudios"
           },
           "topics": [
-            "android",
-            "android-emulator",
-            "apk",
-            "arm64",
-            "browser",
-            "jit",
-            "lineageos",
-            "linux-kernel",
-            "unkernel",
-            "wasm",
-            "webassembly",
-            "webgl2"
+            "2d-graphics",
+            "agent-skills",
+            "ai-agents",
+            "aseprite",
+            "claude-code",
+            "codex",
+            "dynamic-lighting",
+            "game-art",
+            "game-development",
+            "gamedev",
+            "godot",
+            "godot4",
+            "normal-mapping",
+            "pillow",
+            "pixel-art",
+            "python",
+            "sprite-animation",
+            "sprite-sheet",
+            "sprites",
+            "weather-effects"
           ],
-          "createdAt": "2026-12-06T06:16:11Z",
-          "pushedAt": "2026-12-29T08:24:20Z",
-          "updatedAt": "2026-12-31T06:52:53Z",
+          "createdAt": "2026-12-30T17:21:59Z",
+          "pushedAt": "2026-12-31T18:35:43Z",
+          "updatedAt": "2026-12-31T20:53:40Z",
           "license": "MIT"
+        },
+        {
+          "id": 1514814516,
+          "name": "Droidmony",
+          "fullName": "NarYuki/Droidmony",
+          "url": "https://github.com/NarYuki/Droidmony",
+          "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+          "stars": 3228,
+          "forks": 299,
+          "openIssues": 110,
+          "language": "Kotlin",
+          "owner": {
+            "login": "NarYuki",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?v=4",
+            "url": "https://github.com/NarYuki"
+          },
+          "topics": [],
+          "createdAt": "2026-12-28T08:05:24Z",
+          "pushedAt": "2026-12-31T19:27:28Z",
+          "updatedAt": "2026-12-31T20:48:24Z",
+          "license": "AGPL-3.0"
+        },
+        {
+          "id": 1493139740,
+          "name": "tequila",
+          "fullName": "recompdev/tequila",
+          "url": "https://github.com/recompdev/tequila",
+          "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+          "stars": 3072,
+          "forks": 248,
+          "openIssues": 413,
+          "language": "HLSL",
+          "owner": {
+            "login": "recompdev",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/367965289?v=4",
+            "url": "https://github.com/recompdev"
+          },
+          "topics": [],
+          "createdAt": "2026-12-11T20:13:49Z",
+          "pushedAt": "2026-12-31T13:27:42Z",
+          "updatedAt": "2026-12-31T20:52:07Z",
+          "license": "GPL-3.0"
         }
       ],
       "risers": [
@@ -95,9 +145,9 @@
           "fullName": "everettjf/PocketNT",
           "url": "https://github.com/everettjf/PocketNT",
           "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-          "stars": 3609,
-          "forks": 228,
-          "openIssues": 142,
+          "stars": 4229,
+          "forks": 296,
+          "openIssues": 187,
           "language": "C++",
           "owner": {
             "login": "everettjf",
@@ -120,32 +170,10 @@
             "x86"
           ],
           "createdAt": "2026-12-26T01:02:34Z",
-          "pushedAt": "2026-12-31T05:27:15Z",
-          "updatedAt": "2026-12-31T06:58:59Z",
+          "pushedAt": "2026-12-31T17:33:41Z",
+          "updatedAt": "2026-12-31T20:52:15Z",
           "license": "GPL-3.0",
-          "rankGain": 7
-        },
-        {
-          "id": 1502197773,
-          "name": "ZDTaichu5.1-4B",
-          "fullName": "Taichu-AI/ZDTaichu5.1-4B",
-          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-          "stars": 3523,
-          "forks": 4,
-          "openIssues": 0,
-          "language": "Python",
-          "owner": {
-            "login": "Taichu-AI",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/324729787?v=4",
-            "url": "https://github.com/Taichu-AI"
-          },
-          "topics": [],
-          "createdAt": "2026-12-18T15:11:56Z",
-          "pushedAt": "2026-12-25T16:03:26Z",
-          "updatedAt": "2026-12-31T04:22:19Z",
-          "license": "Apache-2.0",
-          "rankGain": 6
+          "rankGain": 12
         },
         {
           "id": 1514605974,
@@ -153,9 +181,9 @@
           "fullName": "zhinea/tinydroid",
           "url": "https://github.com/zhinea/tinydroid",
           "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-          "stars": 3921,
-          "forks": 436,
-          "openIssues": 88,
+          "stars": 4321,
+          "forks": 473,
+          "openIssues": 97,
           "language": "Rust",
           "owner": {
             "login": "zhinea",
@@ -175,10 +203,10 @@
             "webassembly"
           ],
           "createdAt": "2026-12-28T04:20:34Z",
-          "pushedAt": "2026-12-31T01:49:58Z",
-          "updatedAt": "2026-12-31T06:57:43Z",
+          "pushedAt": "2026-12-31T10:02:45Z",
+          "updatedAt": "2026-12-31T20:51:49Z",
           "license": "NOASSERTION",
-          "rankGain": 3
+          "rankGain": 7
         },
         {
           "id": 1508117110,
@@ -186,8 +214,8 @@
           "fullName": "LiteLoaderCC/LiteloaderCC",
           "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
           "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "stars": 3441,
-          "forks": 330,
+          "stars": 3532,
+          "forks": 337,
           "openIssues": 7,
           "language": "JavaScript",
           "owner": {
@@ -206,186 +234,31 @@
             "reverse-enginnering"
           ],
           "createdAt": "2026-12-23T04:35:10Z",
-          "pushedAt": "2026-12-31T05:07:28Z",
-          "updatedAt": "2026-12-31T06:48:57Z",
+          "pushedAt": "2026-12-31T13:04:17Z",
+          "updatedAt": "2026-12-31T20:33:21Z",
           "license": "NOASSERTION",
-          "rankGain": 2
+          "rankGain": 3
         },
         {
-          "id": 1489850156,
-          "name": "langcore-live2d-studio",
-          "fullName": "Misakago/langcore-live2d-studio",
-          "url": "https://github.com/Misakago/langcore-live2d-studio",
-          "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-          "stars": 4298,
-          "forks": 502,
-          "openIssues": 110,
-          "language": "TypeScript",
+          "id": 1511861985,
+          "name": "bloodshot",
+          "fullName": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "description": "A code-first film studio written in Blood",
+          "stars": 8410,
+          "forks": 513,
+          "openIssues": 113,
+          "language": "C",
           "owner": {
-            "login": "Misakago",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/114428061?v=4",
-            "url": "https://github.com/Misakago"
-          },
-          "topics": [
-            "2d-animation",
-            "agent-skills",
-            "ai-agent",
-            "anime",
-            "arkit",
-            "avatar",
-            "cloudflare-workers",
-            "face-tracking",
-            "gemini",
-            "live2d",
-            "mediapipe",
-            "nano-banana-3",
-            "physics",
-            "react",
-            "typescript",
-            "vtuber",
-            "webgl2",
-            "zero-sdk"
-          ],
-          "createdAt": "2026-12-09T12:17:22Z",
-          "pushedAt": "2026-12-31T03:55:15Z",
-          "updatedAt": "2026-12-31T06:43:08Z",
-          "license": "AGPL-3.0",
-          "rankGain": 1
-        },
-        {
-          "id": 1490501084,
-          "name": "quant-trading-math",
-          "fullName": "51bodila/quant-trading-math",
-          "url": "https://github.com/51bodila/quant-trading-math",
-          "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-          "stars": 4218,
-          "forks": 909,
-          "openIssues": 9,
-          "language": "Python",
-          "owner": {
-            "login": "51bodila",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/360441996?v=4",
-            "url": "https://github.com/51bodila"
-          },
-          "topics": [
-            "algorithmic-trading",
-            "black-scholes",
-            "python",
-            "quant",
-            "quant-interview",
-            "quantitative-finance"
-          ],
-          "createdAt": "2026-12-09T22:03:13Z",
-          "pushedAt": "2026-12-10T17:31:23Z",
-          "updatedAt": "2026-12-31T03:02:26Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1482853152,
-          "name": "pixelcore",
-          "fullName": "xikhar/pixelcore",
-          "url": "https://github.com/xikhar/pixelcore",
-          "description": "An Agent Skill for making pixel art games and animations",
-          "stars": 4021,
-          "forks": 319,
-          "openIssues": 10,
-          "language": "JavaScript",
-          "owner": {
-            "login": "xikhar",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/215908419?v=4",
-            "url": "https://github.com/xikhar"
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
           },
           "topics": [],
-          "createdAt": "2026-12-04T00:52:37Z",
-          "pushedAt": "2026-12-27T01:39:36Z",
-          "updatedAt": "2026-12-31T06:46:02Z",
+          "createdAt": "2026-12-25T22:13:37Z",
+          "pushedAt": "2026-12-31T20:05:02Z",
+          "updatedAt": "2026-12-31T20:53:42Z",
           "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1488556006,
-          "name": "Qwen-SVG",
-          "fullName": "QwenLM/Qwen-SVG",
-          "url": "https://github.com/QwenLM/Qwen-SVG",
-          "description": "暂无描述",
-          "stars": 3976,
-          "forks": 201,
-          "openIssues": 9,
-          "language": "Other",
-          "owner": {
-            "login": "QwenLM",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
-            "url": "https://github.com/QwenLM"
-          },
-          "topics": [],
-          "createdAt": "2026-12-08T14:10:15Z",
-          "pushedAt": "2026-12-11T06:28:27Z",
-          "updatedAt": "2026-12-31T06:49:03Z",
-          "license": null,
-          "rankGain": 1
-        },
-        {
-          "id": 1486826869,
-          "name": "PixelPerch",
-          "fullName": "Rover1218/PixelPerch",
-          "url": "https://github.com/Rover1218/PixelPerch",
-          "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-          "stars": 3166,
-          "forks": 288,
-          "openIssues": 88,
-          "language": "Rust",
-          "owner": {
-            "login": "Rover1218",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/86872566?v=4",
-            "url": "https://github.com/Rover1218"
-          },
-          "topics": [
-            "arm64",
-            "customization",
-            "desktop-app",
-            "direct2d",
-            "dock",
-            "dynamic-island",
-            "notch",
-            "notch-app",
-            "open-source",
-            "productivity",
-            "ricing",
-            "rust",
-            "taskbar",
-            "taskbar-replacement",
-            "windows",
-            "windows-10",
-            "windows-11",
-            "windows-customization"
-          ],
-          "createdAt": "2026-12-07T09:36:26Z",
-          "pushedAt": "2026-12-29T20:50:59Z",
-          "updatedAt": "2026-12-31T06:57:01Z",
-          "license": "MIT",
-          "rankGain": 1
-        },
-        {
-          "id": 1499823223,
-          "name": "swarmholler",
-          "fullName": "emberian/swarmholler",
-          "url": "https://github.com/emberian/swarmholler",
-          "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-          "stars": 3087,
-          "forks": 344,
-          "openIssues": 14,
-          "language": "Python",
-          "owner": {
-            "login": "emberian",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/704250?v=4",
-            "url": "https://github.com/emberian"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T21:24:57Z",
-          "pushedAt": "2026-12-23T22:51:04Z",
-          "updatedAt": "2026-12-31T05:14:21Z",
-          "license": null,
           "rankGain": 1
         }
       ],
@@ -410,6 +283,48 @@
           "pushedAt": "2026-12-01T22:52:24Z",
           "updatedAt": "2026-12-30T19:41:13Z",
           "license": "Apache-2.0"
+        },
+        {
+          "id": 1499319429,
+          "name": "siri-llm",
+          "fullName": "SirilLM/siri-llm",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+          "stars": 2944,
+          "forks": 333,
+          "openIssues": 32,
+          "language": "JavaScript",
+          "owner": {
+            "login": "SirilLM",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/369719020?v=4",
+            "url": "https://github.com/SirilLM"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T14:01:50Z",
+          "pushedAt": "2026-12-20T03:08:52Z",
+          "updatedAt": "2026-12-30T18:14:28Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1485631459,
+          "name": "fastsh",
+          "fullName": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+          "stars": 2941,
+          "forks": 208,
+          "openIssues": 76,
+          "language": "Rust",
+          "owner": {
+            "login": "QwinkleTee",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/235264856?v=4",
+            "url": "https://github.com/QwinkleTee"
+          },
+          "topics": [],
+          "createdAt": "2026-12-06T10:15:16Z",
+          "pushedAt": "2026-12-23T06:18:20Z",
+          "updatedAt": "2026-12-30T20:34:15Z",
+          "license": "MIT"
         }
       ]
     },
@@ -421,9 +336,9 @@
           "fullName": "github/gitignore",
           "url": "https://github.com/github/gitignore",
           "description": "A collection of useful .gitignore templates",
-          "stars": 176952,
-          "forks": 81795,
-          "openIssues": 21,
+          "stars": 177692,
+          "forks": 81794,
+          "openIssues": 22,
           "language": "Other",
           "owner": {
             "login": "github",
@@ -436,7 +351,7 @@
           ],
           "createdAt": "2010-11-08T20:17:14Z",
           "pushedAt": "2026-12-31T00:25:06Z",
-          "updatedAt": "2026-12-31T06:55:31Z",
+          "updatedAt": "2026-12-31T19:49:40Z",
           "license": "CC0-1.0"
         }
       ],
@@ -447,9 +362,9 @@
           "fullName": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 226867,
-          "forks": 14817,
-          "openIssues": 15289,
+          "stars": 228161,
+          "forks": 14927,
+          "openIssues": 15433,
           "language": "TypeScript",
           "owner": {
             "login": "stablyai",
@@ -479,8 +394,8 @@
             "yc-backed"
           ],
           "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-31T06:58:56Z",
-          "updatedAt": "2026-12-31T06:58:47Z",
+          "pushedAt": "2026-12-31T20:53:46Z",
+          "updatedAt": "2026-12-31T20:50:39Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -519,7 +434,51 @@
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1048065319,
+          "name": "claude-mem",
+          "fullName": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "stars": 124783,
+          "forks": 11084,
+          "openIssues": 129,
+          "language": "TypeScript",
+          "owner": {
+            "login": "thedotmack",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
+            "url": "https://github.com/thedotmack"
+          },
+          "topics": [
+            "ai",
+            "ai-agents",
+            "ai-memory",
+            "anthropic",
+            "artificial-intelligence",
+            "chromadb",
+            "claude",
+            "claude-agent-sdk",
+            "claude-agents",
+            "claude-code",
+            "claude-code-plugin",
+            "claude-skills",
+            "embeddings",
+            "long-term-memory",
+            "mem0",
+            "memory-engine",
+            "openmemory",
+            "rag",
+            "sqlite",
+            "supermemory"
+          ],
+          "createdAt": "2025-08-31T20:50:03Z",
+          "pushedAt": "2026-12-31T20:16:47Z",
+          "updatedAt": "2026-12-31T20:33:59Z",
+          "license": "Apache-2.0",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "secTraffic": {
@@ -536,9 +495,9 @@
           "fullName": "Inverx/Inverx-Lab",
           "url": "https://github.com/Inverx/Inverx-Lab",
           "description": "AI security research, custom Agent Skills (Inverx / Subtext), and reverse engineering notes. | AI 安全研究、Agent Skill 与逆向思路整理",
-          "stars": 451,
-          "forks": 122,
-          "openIssues": 0,
+          "stars": 454,
+          "forks": 123,
+          "openIssues": 1,
           "language": "Python",
           "owner": {
             "login": "Inverx",
@@ -559,7 +518,7 @@
           ],
           "createdAt": "2026-08-26T08:54:28Z",
           "pushedAt": "2026-12-26T23:03:19Z",
-          "updatedAt": "2026-12-31T06:29:48Z",
+          "updatedAt": "2026-12-31T18:21:17Z",
           "license": "MIT",
           "rankGain": 1
         }
@@ -576,9 +535,9 @@
     },
     "breakout": {
       "total": 50,
-      "newcomers": 1,
-      "risers": 10,
-      "dropped": 1
+      "newcomers": 3,
+      "risers": 4,
+      "dropped": 3
     },
     "activeWeek": {
       "total": 50,
@@ -589,7 +548,7 @@
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "secTraffic": {
