@@ -1,10 +1,35 @@
 {
-  "generatedAt": "2027-01-01T07:23:54.719Z",
+  "generatedAt": "2027-01-01T21:17:58.134Z",
   "date": "2027-01-01",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1061953414,
+          "name": "skills",
+          "fullName": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Public repository for Agent Skills",
+          "stars": 214265,
+          "forks": 25002,
+          "openIssues": 1698,
+          "language": "Python",
+          "owner": {
+            "login": "anthropics",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
+            "url": "https://github.com/anthropics"
+          },
+          "topics": [
+            "agent-skills"
+          ],
+          "createdAt": "2025-09-22T15:53:31Z",
+          "pushedAt": "2026-12-22T19:50:01Z",
+          "updatedAt": "2027-01-01T21:16:36Z",
+          "license": null,
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "breakout": {
@@ -15,9 +40,9 @@
           "fullName": "constantterm/gln",
           "url": "https://github.com/constantterm/gln",
           "description": "暂无描述",
-          "stars": 3037,
-          "forks": 625,
-          "openIssues": 268,
+          "stars": 3127,
+          "forks": 655,
+          "openIssues": 279,
           "language": "Lean",
           "owner": {
             "login": "constantterm",
@@ -27,50 +52,8 @@
           "topics": [],
           "createdAt": "2026-12-29T06:10:22Z",
           "pushedAt": "2026-12-29T06:49:31Z",
-          "updatedAt": "2027-01-01T07:22:35Z",
+          "updatedAt": "2027-01-01T21:15:05Z",
           "license": "Apache-2.0"
-        },
-        {
-          "id": 1485631459,
-          "name": "fastsh",
-          "fullName": "QwinkleTee/fastsh",
-          "url": "https://github.com/QwinkleTee/fastsh",
-          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-          "stars": 2966,
-          "forks": 209,
-          "openIssues": 85,
-          "language": "Rust",
-          "owner": {
-            "login": "QwinkleTee",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/235264856?v=4",
-            "url": "https://github.com/QwinkleTee"
-          },
-          "topics": [],
-          "createdAt": "2026-12-06T10:15:16Z",
-          "pushedAt": "2026-12-23T06:18:20Z",
-          "updatedAt": "2027-01-01T07:22:39Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1499319429,
-          "name": "siri-llm",
-          "fullName": "SirilLM/siri-llm",
-          "url": "https://github.com/SirilLM/siri-llm",
-          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-          "stars": 2966,
-          "forks": 335,
-          "openIssues": 32,
-          "language": "JavaScript",
-          "owner": {
-            "login": "SirilLM",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/369719020?v=4",
-            "url": "https://github.com/SirilLM"
-          },
-          "topics": [],
-          "createdAt": "2026-12-16T14:01:50Z",
-          "pushedAt": "2026-12-20T03:08:52Z",
-          "updatedAt": "2027-01-01T06:16:49Z",
-          "license": "MIT"
         },
         {
           "id": 1485453993,
@@ -78,9 +61,9 @@
           "fullName": "Aditya1404Sal/wasmdroid",
           "url": "https://github.com/Aditya1404Sal/wasmdroid",
           "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
-          "stars": 2953,
-          "forks": 315,
-          "openIssues": 1,
+          "stars": 2984,
+          "forks": 317,
+          "openIssues": 3,
           "language": "Go",
           "owner": {
             "login": "Aditya1404Sal",
@@ -103,7 +86,49 @@
           ],
           "createdAt": "2026-12-06T06:16:11Z",
           "pushedAt": "2026-12-31T19:42:43Z",
-          "updatedAt": "2027-01-01T06:51:16Z",
+          "updatedAt": "2027-01-01T21:07:07Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1499319429,
+          "name": "siri-llm",
+          "fullName": "SirilLM/siri-llm",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+          "stars": 2982,
+          "forks": 336,
+          "openIssues": 32,
+          "language": "JavaScript",
+          "owner": {
+            "login": "SirilLM",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/369719020?v=4",
+            "url": "https://github.com/SirilLM"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T14:01:50Z",
+          "pushedAt": "2026-12-20T03:08:52Z",
+          "updatedAt": "2027-01-01T19:31:11Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1485631459,
+          "name": "fastsh",
+          "fullName": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+          "stars": 2978,
+          "forks": 210,
+          "openIssues": 91,
+          "language": "Rust",
+          "owner": {
+            "login": "QwinkleTee",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/235264856?v=4",
+            "url": "https://github.com/QwinkleTee"
+          },
+          "topics": [],
+          "createdAt": "2026-12-06T10:15:16Z",
+          "pushedAt": "2026-12-23T06:18:20Z",
+          "updatedAt": "2027-01-01T20:22:57Z",
           "license": "MIT"
         }
       ],
@@ -114,9 +139,9 @@
           "fullName": "DeadInternetStudios/wet-pixels",
           "url": "https://github.com/DeadInternetStudios/wet-pixels",
           "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-          "stars": 4294,
-          "forks": 234,
-          "openIssues": 2,
+          "stars": 5138,
+          "forks": 266,
+          "openIssues": 1,
           "language": "Python",
           "owner": {
             "login": "DeadInternetStudios",
@@ -146,10 +171,54 @@
             "weather-effects"
           ],
           "createdAt": "2026-12-30T17:21:59Z",
-          "pushedAt": "2026-12-31T23:45:06Z",
-          "updatedAt": "2027-01-01T07:23:17Z",
+          "pushedAt": "2027-01-01T20:13:41Z",
+          "updatedAt": "2027-01-01T21:16:24Z",
           "license": "MIT",
-          "rankGain": 8
+          "rankGain": 12
+        },
+        {
+          "id": 1514814516,
+          "name": "Droidmony",
+          "fullName": "NarYuki/Droidmony",
+          "url": "https://github.com/NarYuki/Droidmony",
+          "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+          "stars": 3618,
+          "forks": 332,
+          "openIssues": 138,
+          "language": "Kotlin",
+          "owner": {
+            "login": "NarYuki",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?v=4",
+            "url": "https://github.com/NarYuki"
+          },
+          "topics": [],
+          "createdAt": "2026-12-28T08:05:24Z",
+          "pushedAt": "2027-01-01T17:47:29Z",
+          "updatedAt": "2027-01-01T21:15:55Z",
+          "license": "AGPL-3.0",
+          "rankGain": 10
+        },
+        {
+          "id": 1502197773,
+          "name": "ZDTaichu5.1-4B",
+          "fullName": "Taichu-AI/ZDTaichu5.1-4B",
+          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+          "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+          "stars": 3631,
+          "forks": 4,
+          "openIssues": 0,
+          "language": "Python",
+          "owner": {
+            "login": "Taichu-AI",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/324729787?v=4",
+            "url": "https://github.com/Taichu-AI"
+          },
+          "topics": [],
+          "createdAt": "2026-12-18T15:11:56Z",
+          "pushedAt": "2026-12-25T16:03:26Z",
+          "updatedAt": "2027-01-01T19:55:28Z",
+          "license": "Apache-2.0",
+          "rankGain": 9
         },
         {
           "id": 1511970976,
@@ -157,9 +226,9 @@
           "fullName": "everettjf/PocketNT",
           "url": "https://github.com/everettjf/PocketNT",
           "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-          "stars": 4608,
-          "forks": 342,
-          "openIssues": 222,
+          "stars": 5154,
+          "forks": 382,
+          "openIssues": 370,
           "language": "C++",
           "owner": {
             "login": "everettjf",
@@ -182,54 +251,10 @@
             "x86"
           ],
           "createdAt": "2026-12-26T01:02:34Z",
-          "pushedAt": "2027-01-01T06:41:00Z",
-          "updatedAt": "2027-01-01T07:23:15Z",
+          "pushedAt": "2027-01-01T20:52:00Z",
+          "updatedAt": "2027-01-01T21:14:39Z",
           "license": "GPL-3.0",
-          "rankGain": 6
-        },
-        {
-          "id": 1514814516,
-          "name": "Droidmony",
-          "fullName": "NarYuki/Droidmony",
-          "url": "https://github.com/NarYuki/Droidmony",
-          "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-          "stars": 3409,
-          "forks": 318,
-          "openIssues": 116,
-          "language": "Kotlin",
-          "owner": {
-            "login": "NarYuki",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?v=4",
-            "url": "https://github.com/NarYuki"
-          },
-          "topics": [],
-          "createdAt": "2026-12-28T08:05:24Z",
-          "pushedAt": "2027-01-01T07:07:27Z",
-          "updatedAt": "2027-01-01T07:19:54Z",
-          "license": "AGPL-3.0",
-          "rankGain": 6
-        },
-        {
-          "id": 1511861985,
-          "name": "bloodshot",
-          "fullName": "anomalyco/bloodshot",
-          "url": "https://github.com/anomalyco/bloodshot",
-          "description": "A code-first film studio written in Blood",
-          "stars": 8594,
-          "forks": 534,
-          "openIssues": 164,
-          "language": "C",
-          "owner": {
-            "login": "anomalyco",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
-            "url": "https://github.com/anomalyco"
-          },
-          "topics": [],
-          "createdAt": "2026-12-25T22:13:37Z",
-          "pushedAt": "2027-01-01T06:49:56Z",
-          "updatedAt": "2027-01-01T07:13:09Z",
-          "license": "MIT",
-          "rankGain": 5
+          "rankGain": 8
         },
         {
           "id": 1514605974,
@@ -237,9 +262,9 @@
           "fullName": "zhinea/tinydroid",
           "url": "https://github.com/zhinea/tinydroid",
           "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-          "stars": 4639,
-          "forks": 495,
-          "openIssues": 110,
+          "stars": 5253,
+          "forks": 542,
+          "openIssues": 131,
           "language": "Rust",
           "owner": {
             "login": "zhinea",
@@ -259,9 +284,31 @@
             "webassembly"
           ],
           "createdAt": "2026-12-28T04:20:34Z",
-          "pushedAt": "2027-01-01T06:53:48Z",
-          "updatedAt": "2027-01-01T07:19:28Z",
+          "pushedAt": "2027-01-01T14:38:54Z",
+          "updatedAt": "2027-01-01T21:13:55Z",
           "license": "NOASSERTION",
+          "rankGain": 7
+        },
+        {
+          "id": 1511861985,
+          "name": "bloodshot",
+          "fullName": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "description": "A code-first film studio written in Blood",
+          "stars": 9022,
+          "forks": 586,
+          "openIssues": 197,
+          "language": "C",
+          "owner": {
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
+          },
+          "topics": [],
+          "createdAt": "2026-12-25T22:13:37Z",
+          "pushedAt": "2027-01-01T20:40:47Z",
+          "updatedAt": "2027-01-01T21:15:36Z",
+          "license": "MIT",
           "rankGain": 5
         },
         {
@@ -270,8 +317,8 @@
           "fullName": "LiteLoaderCC/LiteloaderCC",
           "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
           "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "stars": 3570,
-          "forks": 339,
+          "stars": 3633,
+          "forks": 349,
           "openIssues": 7,
           "language": "JavaScript",
           "owner": {
@@ -291,30 +338,8 @@
           ],
           "createdAt": "2026-12-23T04:35:10Z",
           "pushedAt": "2026-12-31T13:04:17Z",
-          "updatedAt": "2027-01-01T07:07:35Z",
+          "updatedAt": "2027-01-01T21:06:38Z",
           "license": "NOASSERTION",
-          "rankGain": 5
-        },
-        {
-          "id": 1492916537,
-          "name": "cpp-3d-styles",
-          "fullName": "petergpt/cpp-3d-styles",
-          "url": "https://github.com/petergpt/cpp-3d-styles",
-          "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-          "stars": 3448,
-          "forks": 496,
-          "openIssues": 4,
-          "language": "C++",
-          "owner": {
-            "login": "petergpt",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/130558610?v=4",
-            "url": "https://github.com/petergpt"
-          },
-          "topics": [],
-          "createdAt": "2026-12-11T16:31:45Z",
-          "pushedAt": "2026-12-20T09:30:06Z",
-          "updatedAt": "2027-01-01T07:09:31Z",
-          "license": "MIT",
           "rankGain": 5
         },
         {
@@ -323,9 +348,9 @@
           "fullName": "recompdev/tequila",
           "url": "https://github.com/recompdev/tequila",
           "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
-          "stars": 3174,
-          "forks": 263,
-          "openIssues": 439,
+          "stars": 3313,
+          "forks": 274,
+          "openIssues": 505,
           "language": "HLSL",
           "owner": {
             "login": "recompdev",
@@ -335,7 +360,7 @@
           "topics": [],
           "createdAt": "2026-12-11T20:13:49Z",
           "pushedAt": "2026-12-31T13:27:42Z",
-          "updatedAt": "2027-01-01T07:19:46Z",
+          "updatedAt": "2027-01-01T21:17:35Z",
           "license": "GPL-3.0",
           "rankGain": 5
         },
@@ -344,10 +369,10 @@
           "name": "DeskDive",
           "fullName": "lymvista/DeskDive",
           "url": "https://github.com/lymvista/DeskDive",
-          "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
-          "stars": 7493,
-          "forks": 848,
-          "openIssues": 48,
+          "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+          "stars": 7584,
+          "forks": 859,
+          "openIssues": 22,
           "language": "Rust",
           "owner": {
             "login": "lymvista",
@@ -377,34 +402,41 @@
             "windows"
           ],
           "createdAt": "2026-12-15T09:45:49Z",
-          "pushedAt": "2026-12-29T13:16:48Z",
-          "updatedAt": "2027-01-01T07:19:36Z",
+          "pushedAt": "2027-01-01T19:27:35Z",
+          "updatedAt": "2027-01-01T21:06:58Z",
           "license": "Apache-2.0",
           "rankGain": 4
         },
         {
-          "id": 1488329923,
-          "name": "awesome-claude-trading",
-          "fullName": "RitOnchain/awesome-claude-trading",
-          "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "description": "Curated list of awesome Claude trading resources.",
-          "stars": 4892,
-          "forks": 717,
-          "openIssues": 42,
-          "language": "Python",
+          "id": 1489138749,
+          "name": "tern",
+          "fullName": "stencil-hq/tern",
+          "url": "https://github.com/stencil-hq/tern",
+          "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+          "stars": 3692,
+          "forks": 446,
+          "openIssues": 698,
+          "language": "Rust",
           "owner": {
-            "login": "RitOnchain",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/184302462?v=4",
-            "url": "https://github.com/RitOnchain"
+            "login": "stencil-hq",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/290938359?v=4",
+            "url": "https://github.com/stencil-hq"
           },
           "topics": [
-            "algorithmic-trading",
-            "claude"
+            "ai-agents",
+            "cross-platform",
+            "developer-tools",
+            "gpu-rendering",
+            "remote-terminal",
+            "rust",
+            "terminal",
+            "terminal-emulator",
+            "terminal-multiplexer"
           ],
-          "createdAt": "2026-12-08T10:52:45Z",
-          "pushedAt": "2026-12-09T10:21:23Z",
-          "updatedAt": "2027-01-01T07:06:27Z",
-          "license": "NOASSERTION",
+          "createdAt": "2026-12-08T23:15:03Z",
+          "pushedAt": "2027-01-01T20:55:04Z",
+          "updatedAt": "2027-01-01T21:02:51Z",
+          "license": "MIT",
           "rankGain": 4
         }
       ],
@@ -541,22 +573,197 @@
     },
     "activeWeek": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1106996539,
+          "name": "ui-ux-pro-max-skill",
+          "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "stars": 177914,
+          "forks": 18362,
+          "openIssues": 342,
+          "language": "Python",
+          "owner": {
+            "login": "nextlevelbuilder",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/246974152?v=4",
+            "url": "https://github.com/nextlevelbuilder"
+          },
+          "topics": [
+            "ai-skills",
+            "antigravity",
+            "claude",
+            "claude-code",
+            "codex",
+            "command-line",
+            "copilot",
+            "cursor-ai",
+            "html5",
+            "kiro",
+            "landing-page",
+            "mobile-ui",
+            "qoder",
+            "react",
+            "tailwindcss",
+            "trae",
+            "ui-design",
+            "uikit",
+            "windsurf-ai"
+          ],
+          "createdAt": "2025-11-30T11:36:31Z",
+          "pushedAt": "2027-01-01T19:04:43Z",
+          "updatedAt": "2027-01-01T21:17:07Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1197515131,
+          "name": "awesome-design-md",
+          "fullName": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "stars": 150276,
+          "forks": 15867,
+          "openIssues": 313,
+          "language": "Other",
+          "owner": {
+            "login": "VoltAgent",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
+            "url": "https://github.com/VoltAgent"
+          },
+          "topics": [
+            "awesome-list",
+            "design-md",
+            "design-system",
+            "design-tokens",
+            "figma",
+            "landing-page",
+            "vibe-coding",
+            "vibe-design",
+            "vibecoding"
+          ],
+          "createdAt": "2026-03-31T16:37:01Z",
+          "pushedAt": "2026-12-21T15:13:32Z",
+          "updatedAt": "2027-01-01T21:16:04Z",
+          "license": "MIT",
+          "rankGain": 1
+        }
+      ],
       "dropped": []
     },
     "secTraffic": {
-      "newcomers": [],
+      "newcomers": [
+        {
+          "id": 205726729,
+          "name": "encrypted-dns-server",
+          "fullName": "DNSCrypt/encrypted-dns-server",
+          "url": "https://github.com/DNSCrypt/encrypted-dns-server",
+          "description": "An easy to install, high-performance, zero maintenance proxy to run an encrypted DNS server.",
+          "stars": 1336,
+          "forks": 135,
+          "openIssues": 8,
+          "language": "Rust",
+          "owner": {
+            "login": "DNSCrypt",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/34526273?v=4",
+            "url": "https://github.com/DNSCrypt"
+          },
+          "topics": [
+            "anonymized",
+            "dns",
+            "dnscrypt",
+            "doh",
+            "privacy",
+            "proxy",
+            "server"
+          ],
+          "createdAt": "2019-09-01T20:07:18Z",
+          "pushedAt": "2027-01-01T10:01:28Z",
+          "updatedAt": "2026-12-31T20:44:43Z",
+          "license": "MIT"
+        }
+      ],
       "risers": [],
-      "dropped": []
+      "dropped": [
+        {
+          "id": 1110910539,
+          "name": "M5PORKCHOP",
+          "fullName": "0ct0sec/M5PORKCHOP",
+          "url": "https://github.com/0ct0sec/M5PORKCHOP",
+          "description": "OH NO! Someone put an RPG in a packet sniffer. A moody pixel pig for M5Stack Cardputer and Cardputer ADV.",
+          "stars": 1045,
+          "forks": 72,
+          "openIssues": 14,
+          "language": "C++",
+          "owner": {
+            "login": "0ct0sec",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/6583437?v=4",
+            "url": "https://github.com/0ct0sec"
+          },
+          "topics": [
+            "cardputer",
+            "cardputer-adv",
+            "cybersecurity-awareness",
+            "cybersecurity-education",
+            "cybersecurity-tools",
+            "esp32-s3",
+            "m5stack",
+            "pixel-art",
+            "security"
+          ],
+          "createdAt": "2025-12-05T23:08:55Z",
+          "pushedAt": "2026-12-22T20:00:00Z",
+          "updatedAt": "2026-12-31T20:13:56Z",
+          "license": "MIT"
+        }
+      ]
     },
     "secAiCyber": {
       "newcomers": [],
-      "risers": [],
+      "risers": [
+        {
+          "id": 1354503159,
+          "name": "AgentCapture",
+          "fullName": "Tcotl/AgentCapture",
+          "url": "https://github.com/Tcotl/AgentCapture",
+          "description": "Deception-layer honeypot that captures & reverse-controls AI pentest agents — embedded decoys, prompt-injection counter-offense, MCP honeypot, conversational C2. ",
+          "stars": 252,
+          "forks": 63,
+          "openIssues": 0,
+          "language": "Python",
+          "owner": {
+            "login": "Tcotl",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/88639567?v=4",
+            "url": "https://github.com/Tcotl"
+          },
+          "topics": [
+            "ai-agent",
+            "ai-security",
+            "cyber-deception",
+            "deception",
+            "fastapi",
+            "honeypot",
+            "llm-security",
+            "mcp",
+            "prompt-injection",
+            "python",
+            "red-team",
+            "security-tools",
+            "threat-intelligence"
+          ],
+          "createdAt": "2026-09-02T08:09:30Z",
+          "pushedAt": "2026-12-31T08:41:10Z",
+          "updatedAt": "2027-01-01T20:42:45Z",
+          "license": "AGPL-3.0",
+          "rankGain": 2
+        }
+      ],
       "dropped": []
     }
   },
@@ -564,7 +771,7 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "breakout": {
@@ -576,25 +783,25 @@
     "activeWeek": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     },
     "secTraffic": {
       "total": 40,
-      "newcomers": 0,
+      "newcomers": 1,
       "risers": 0,
-      "dropped": 0
+      "dropped": 1
     },
     "secAiCyber": {
       "total": 29,
       "newcomers": 0,
-      "risers": 0,
+      "risers": 1,
       "dropped": 0
     }
   }
