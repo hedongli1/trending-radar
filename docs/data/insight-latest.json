@@ -1,67 +1,122 @@
 {
-  "generatedAt": "2026-12-31T20:54:03.045Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T07:23:54.719Z",
+  "date": "2027-01-01",
   "categories": {
     "allTime": {
       "newcomers": [],
-      "risers": [
-        {
-          "id": 1183888342,
-          "name": "orca",
-          "fullName": "stablyai/orca",
-          "url": "https://github.com/stablyai/orca",
-          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 228161,
-          "forks": 14927,
-          "openIssues": 15433,
-          "language": "TypeScript",
-          "owner": {
-            "login": "stablyai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-            "url": "https://github.com/stablyai"
-          },
-          "topics": [
-            "ade",
-            "agent-ide",
-            "ai-agents",
-            "automation",
-            "bot",
-            "claude-code",
-            "codex",
-            "ghostty",
-            "grok-bot",
-            "hermes-agent",
-            "mobile-app",
-            "openclaw",
-            "opencode",
-            "orchestration",
-            "pi",
-            "runtime",
-            "swarm",
-            "terminal",
-            "worktrees",
-            "yc-backed"
-          ],
-          "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-31T20:53:46Z",
-          "updatedAt": "2026-12-31T20:50:39Z",
-          "license": "MIT",
-          "rankGain": 2
-        }
-      ],
+      "risers": [],
       "dropped": []
     },
     "breakout": {
       "newcomers": [
+        {
+          "id": 1516168762,
+          "name": "gln",
+          "fullName": "constantterm/gln",
+          "url": "https://github.com/constantterm/gln",
+          "description": "暂无描述",
+          "stars": 3037,
+          "forks": 625,
+          "openIssues": 268,
+          "language": "Lean",
+          "owner": {
+            "login": "constantterm",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/375011991?v=4",
+            "url": "https://github.com/constantterm"
+          },
+          "topics": [],
+          "createdAt": "2026-12-29T06:10:22Z",
+          "pushedAt": "2026-12-29T06:49:31Z",
+          "updatedAt": "2027-01-01T07:22:35Z",
+          "license": "Apache-2.0"
+        },
+        {
+          "id": 1485631459,
+          "name": "fastsh",
+          "fullName": "QwinkleTee/fastsh",
+          "url": "https://github.com/QwinkleTee/fastsh",
+          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+          "stars": 2966,
+          "forks": 209,
+          "openIssues": 85,
+          "language": "Rust",
+          "owner": {
+            "login": "QwinkleTee",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/235264856?v=4",
+            "url": "https://github.com/QwinkleTee"
+          },
+          "topics": [],
+          "createdAt": "2026-12-06T10:15:16Z",
+          "pushedAt": "2026-12-23T06:18:20Z",
+          "updatedAt": "2027-01-01T07:22:39Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1499319429,
+          "name": "siri-llm",
+          "fullName": "SirilLM/siri-llm",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+          "stars": 2966,
+          "forks": 335,
+          "openIssues": 32,
+          "language": "JavaScript",
+          "owner": {
+            "login": "SirilLM",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/369719020?v=4",
+            "url": "https://github.com/SirilLM"
+          },
+          "topics": [],
+          "createdAt": "2026-12-16T14:01:50Z",
+          "pushedAt": "2026-12-20T03:08:52Z",
+          "updatedAt": "2027-01-01T06:16:49Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1485453993,
+          "name": "wasmdroid",
+          "fullName": "Aditya1404Sal/wasmdroid",
+          "url": "https://github.com/Aditya1404Sal/wasmdroid",
+          "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+          "stars": 2953,
+          "forks": 315,
+          "openIssues": 1,
+          "language": "Go",
+          "owner": {
+            "login": "Aditya1404Sal",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/91340059?v=4",
+            "url": "https://github.com/Aditya1404Sal"
+          },
+          "topics": [
+            "android",
+            "android-emulator",
+            "apk",
+            "arm64",
+            "browser",
+            "jit",
+            "lineageos",
+            "linux-kernel",
+            "unkernel",
+            "wasm",
+            "webassembly",
+            "webgl2"
+          ],
+          "createdAt": "2026-12-06T06:16:11Z",
+          "pushedAt": "2026-12-31T19:42:43Z",
+          "updatedAt": "2027-01-01T06:51:16Z",
+          "license": "MIT"
+        }
+      ],
+      "risers": [
         {
           "id": 1518415022,
           "name": "wet-pixels",
           "fullName": "DeadInternetStudios/wet-pixels",
           "url": "https://github.com/DeadInternetStudios/wet-pixels",
           "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-          "stars": 3707,
-          "forks": 222,
-          "openIssues": 0,
+          "stars": 4294,
+          "forks": 234,
+          "openIssues": 2,
           "language": "Python",
           "owner": {
             "login": "DeadInternetStudios",
@@ -91,63 +146,20 @@
             "weather-effects"
           ],
           "createdAt": "2026-12-30T17:21:59Z",
-          "pushedAt": "2026-12-31T18:35:43Z",
-          "updatedAt": "2026-12-31T20:53:40Z",
-          "license": "MIT"
+          "pushedAt": "2026-12-31T23:45:06Z",
+          "updatedAt": "2027-01-01T07:23:17Z",
+          "license": "MIT",
+          "rankGain": 8
         },
-        {
-          "id": 1514814516,
-          "name": "Droidmony",
-          "fullName": "NarYuki/Droidmony",
-          "url": "https://github.com/NarYuki/Droidmony",
-          "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-          "stars": 3228,
-          "forks": 299,
-          "openIssues": 110,
-          "language": "Kotlin",
-          "owner": {
-            "login": "NarYuki",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?v=4",
-            "url": "https://github.com/NarYuki"
-          },
-          "topics": [],
-          "createdAt": "2026-12-28T08:05:24Z",
-          "pushedAt": "2026-12-31T19:27:28Z",
-          "updatedAt": "2026-12-31T20:48:24Z",
-          "license": "AGPL-3.0"
-        },
-        {
-          "id": 1493139740,
-          "name": "tequila",
-          "fullName": "recompdev/tequila",
-          "url": "https://github.com/recompdev/tequila",
-          "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
-          "stars": 3072,
-          "forks": 248,
-          "openIssues": 413,
-          "language": "HLSL",
-          "owner": {
-            "login": "recompdev",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/367965289?v=4",
-            "url": "https://github.com/recompdev"
-          },
-          "topics": [],
-          "createdAt": "2026-12-11T20:13:49Z",
-          "pushedAt": "2026-12-31T13:27:42Z",
-          "updatedAt": "2026-12-31T20:52:07Z",
-          "license": "GPL-3.0"
-        }
-      ],
-      "risers": [
         {
           "id": 1511970976,
           "name": "PocketNT",
           "fullName": "everettjf/PocketNT",
           "url": "https://github.com/everettjf/PocketNT",
           "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-          "stars": 4229,
-          "forks": 296,
-          "openIssues": 187,
+          "stars": 4608,
+          "forks": 342,
+          "openIssues": 222,
           "language": "C++",
           "owner": {
             "login": "everettjf",
@@ -170,10 +182,54 @@
             "x86"
           ],
           "createdAt": "2026-12-26T01:02:34Z",
-          "pushedAt": "2026-12-31T17:33:41Z",
-          "updatedAt": "2026-12-31T20:52:15Z",
+          "pushedAt": "2027-01-01T06:41:00Z",
+          "updatedAt": "2027-01-01T07:23:15Z",
           "license": "GPL-3.0",
-          "rankGain": 12
+          "rankGain": 6
+        },
+        {
+          "id": 1514814516,
+          "name": "Droidmony",
+          "fullName": "NarYuki/Droidmony",
+          "url": "https://github.com/NarYuki/Droidmony",
+          "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+          "stars": 3409,
+          "forks": 318,
+          "openIssues": 116,
+          "language": "Kotlin",
+          "owner": {
+            "login": "NarYuki",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/119187792?v=4",
+            "url": "https://github.com/NarYuki"
+          },
+          "topics": [],
+          "createdAt": "2026-12-28T08:05:24Z",
+          "pushedAt": "2027-01-01T07:07:27Z",
+          "updatedAt": "2027-01-01T07:19:54Z",
+          "license": "AGPL-3.0",
+          "rankGain": 6
+        },
+        {
+          "id": 1511861985,
+          "name": "bloodshot",
+          "fullName": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "description": "A code-first film studio written in Blood",
+          "stars": 8594,
+          "forks": 534,
+          "openIssues": 164,
+          "language": "C",
+          "owner": {
+            "login": "anomalyco",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
+            "url": "https://github.com/anomalyco"
+          },
+          "topics": [],
+          "createdAt": "2026-12-25T22:13:37Z",
+          "pushedAt": "2027-01-01T06:49:56Z",
+          "updatedAt": "2027-01-01T07:13:09Z",
+          "license": "MIT",
+          "rankGain": 5
         },
         {
           "id": 1514605974,
@@ -181,9 +237,9 @@
           "fullName": "zhinea/tinydroid",
           "url": "https://github.com/zhinea/tinydroid",
           "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-          "stars": 4321,
-          "forks": 473,
-          "openIssues": 97,
+          "stars": 4639,
+          "forks": 495,
+          "openIssues": 110,
           "language": "Rust",
           "owner": {
             "login": "zhinea",
@@ -203,10 +259,10 @@
             "webassembly"
           ],
           "createdAt": "2026-12-28T04:20:34Z",
-          "pushedAt": "2026-12-31T10:02:45Z",
-          "updatedAt": "2026-12-31T20:51:49Z",
+          "pushedAt": "2027-01-01T06:53:48Z",
+          "updatedAt": "2027-01-01T07:19:28Z",
           "license": "NOASSERTION",
-          "rankGain": 7
+          "rankGain": 5
         },
         {
           "id": 1508117110,
@@ -214,8 +270,8 @@
           "fullName": "LiteLoaderCC/LiteloaderCC",
           "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
           "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "stars": 3532,
-          "forks": 337,
+          "stars": 3570,
+          "forks": 339,
           "openIssues": 7,
           "language": "JavaScript",
           "owner": {
@@ -235,250 +291,262 @@
           ],
           "createdAt": "2026-12-23T04:35:10Z",
           "pushedAt": "2026-12-31T13:04:17Z",
-          "updatedAt": "2026-12-31T20:33:21Z",
+          "updatedAt": "2027-01-01T07:07:35Z",
           "license": "NOASSERTION",
-          "rankGain": 3
+          "rankGain": 5
         },
         {
-          "id": 1511861985,
-          "name": "bloodshot",
-          "fullName": "anomalyco/bloodshot",
-          "url": "https://github.com/anomalyco/bloodshot",
-          "description": "A code-first film studio written in Blood",
-          "stars": 8410,
-          "forks": 513,
-          "openIssues": 113,
-          "language": "C",
+          "id": 1492916537,
+          "name": "cpp-3d-styles",
+          "fullName": "petergpt/cpp-3d-styles",
+          "url": "https://github.com/petergpt/cpp-3d-styles",
+          "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+          "stars": 3448,
+          "forks": 496,
+          "openIssues": 4,
+          "language": "C++",
           "owner": {
-            "login": "anomalyco",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/66570915?v=4",
-            "url": "https://github.com/anomalyco"
+            "login": "petergpt",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/130558610?v=4",
+            "url": "https://github.com/petergpt"
           },
           "topics": [],
-          "createdAt": "2026-12-25T22:13:37Z",
-          "pushedAt": "2026-12-31T20:05:02Z",
-          "updatedAt": "2026-12-31T20:53:42Z",
+          "createdAt": "2026-12-11T16:31:45Z",
+          "pushedAt": "2026-12-20T09:30:06Z",
+          "updatedAt": "2027-01-01T07:09:31Z",
           "license": "MIT",
-          "rankGain": 1
+          "rankGain": 5
+        },
+        {
+          "id": 1493139740,
+          "name": "tequila",
+          "fullName": "recompdev/tequila",
+          "url": "https://github.com/recompdev/tequila",
+          "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+          "stars": 3174,
+          "forks": 263,
+          "openIssues": 439,
+          "language": "HLSL",
+          "owner": {
+            "login": "recompdev",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/367965289?v=4",
+            "url": "https://github.com/recompdev"
+          },
+          "topics": [],
+          "createdAt": "2026-12-11T20:13:49Z",
+          "pushedAt": "2026-12-31T13:27:42Z",
+          "updatedAt": "2027-01-01T07:19:46Z",
+          "license": "GPL-3.0",
+          "rankGain": 5
+        },
+        {
+          "id": 1497571407,
+          "name": "DeskDive",
+          "fullName": "lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive",
+          "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+          "stars": 7493,
+          "forks": 848,
+          "openIssues": 48,
+          "language": "Rust",
+          "owner": {
+            "login": "lymvista",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/198450792?v=4",
+            "url": "https://github.com/lymvista"
+          },
+          "topics": [
+            "claude-code",
+            "codex",
+            "computer-use",
+            "computer-use-agent",
+            "deepseek",
+            "desktop-agent",
+            "desktop-automation",
+            "gemini-live",
+            "gui-agent",
+            "linux",
+            "macos",
+            "mcp",
+            "ollama",
+            "openai-skydive",
+            "rust",
+            "skydive",
+            "skydive-alternative",
+            "voice-control",
+            "wayland",
+            "windows"
+          ],
+          "createdAt": "2026-12-15T09:45:49Z",
+          "pushedAt": "2026-12-29T13:16:48Z",
+          "updatedAt": "2027-01-01T07:19:36Z",
+          "license": "Apache-2.0",
+          "rankGain": 4
+        },
+        {
+          "id": 1488329923,
+          "name": "awesome-claude-trading",
+          "fullName": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "description": "Curated list of awesome Claude trading resources.",
+          "stars": 4892,
+          "forks": 717,
+          "openIssues": 42,
+          "language": "Python",
+          "owner": {
+            "login": "RitOnchain",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/184302462?v=4",
+            "url": "https://github.com/RitOnchain"
+          },
+          "topics": [
+            "algorithmic-trading",
+            "claude"
+          ],
+          "createdAt": "2026-12-08T10:52:45Z",
+          "pushedAt": "2026-12-09T10:21:23Z",
+          "updatedAt": "2027-01-01T07:06:27Z",
+          "license": "NOASSERTION",
+          "rankGain": 4
         }
       ],
       "dropped": [
         {
-          "id": 1479971891,
-          "name": "mcpfs",
-          "fullName": "openai/mcpfs",
-          "url": "https://github.com/openai/mcpfs",
-          "description": "MCP Filesystem Tools",
-          "stars": 4312,
-          "forks": 247,
-          "openIssues": 72,
+          "id": 1481116531,
+          "name": "sculta",
+          "fullName": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 43056,
+          "forks": 3306,
+          "openIssues": 292,
           "language": "Rust",
           "owner": {
-            "login": "openai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
-            "url": "https://github.com/openai"
+            "login": "wrong-nebula",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+            "url": "https://github.com/wrong-nebula"
+          },
+          "topics": [
+            "3d",
+            "3mf",
+            "ai-agents",
+            "cad",
+            "gltf",
+            "mcp",
+            "rust",
+            "step"
+          ],
+          "createdAt": "2026-12-02T18:09:07Z",
+          "pushedAt": "2026-12-29T09:22:53Z",
+          "updatedAt": "2026-12-31T20:51:42Z",
+          "license": "MIT"
+        },
+        {
+          "id": 1480643791,
+          "name": "tailremote",
+          "fullName": "LewisOrton/tailremote",
+          "url": "https://github.com/LewisOrton/tailremote",
+          "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+          "stars": 20839,
+          "forks": 1708,
+          "openIssues": 57,
+          "language": "C",
+          "owner": {
+            "login": "LewisOrton",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/9100561?v=4",
+            "url": "https://github.com/LewisOrton"
+          },
+          "topics": [
+            "hevc",
+            "hyprland",
+            "linux",
+            "low-latency",
+            "macos",
+            "omarchy",
+            "remote-desktop",
+            "screen-sharing",
+            "self-hosted",
+            "tailscale",
+            "virtual-display",
+            "webrtc",
+            "windows"
+          ],
+          "createdAt": "2026-12-02T11:33:28Z",
+          "pushedAt": "2026-12-31T10:38:18Z",
+          "updatedAt": "2026-12-31T20:25:06Z",
+          "license": "AGPL-3.0"
+        },
+        {
+          "id": 1480450111,
+          "name": "WSM",
+          "fullName": "mxhm11cr/WSM",
+          "url": "https://github.com/mxhm11cr/WSM",
+          "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+          "stars": 9034,
+          "forks": 613,
+          "openIssues": 115,
+          "language": "C++",
+          "owner": {
+            "login": "mxhm11cr",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/100222176?v=4",
+            "url": "https://github.com/mxhm11cr"
           },
           "topics": [],
-          "createdAt": "2026-12-01T22:52:12Z",
-          "pushedAt": "2026-12-01T22:52:24Z",
-          "updatedAt": "2026-12-30T19:41:13Z",
+          "createdAt": "2026-12-02T08:36:55Z",
+          "pushedAt": "2026-12-31T11:55:24Z",
+          "updatedAt": "2026-12-31T20:41:14Z",
           "license": "Apache-2.0"
         },
         {
-          "id": 1499319429,
-          "name": "siri-llm",
-          "fullName": "SirilLM/siri-llm",
-          "url": "https://github.com/SirilLM/siri-llm",
-          "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-          "stars": 2944,
-          "forks": 333,
-          "openIssues": 32,
-          "language": "JavaScript",
+          "id": 1480724426,
+          "name": "MRNote",
+          "fullName": "mrnote-ai/MRNote",
+          "url": "https://github.com/mrnote-ai/MRNote",
+          "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+          "stars": 4991,
+          "forks": 281,
+          "openIssues": 2,
+          "language": "TypeScript",
           "owner": {
-            "login": "SirilLM",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/369719020?v=4",
-            "url": "https://github.com/SirilLM"
+            "login": "mrnote-ai",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/363962482?v=4",
+            "url": "https://github.com/mrnote-ai"
           },
-          "topics": [],
-          "createdAt": "2026-12-16T14:01:50Z",
-          "pushedAt": "2026-12-20T03:08:52Z",
-          "updatedAt": "2026-12-30T18:14:28Z",
-          "license": "MIT"
-        },
-        {
-          "id": 1485631459,
-          "name": "fastsh",
-          "fullName": "QwinkleTee/fastsh",
-          "url": "https://github.com/QwinkleTee/fastsh",
-          "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-          "stars": 2941,
-          "forks": 208,
-          "openIssues": 76,
-          "language": "Rust",
-          "owner": {
-            "login": "QwinkleTee",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/235264856?v=4",
-            "url": "https://github.com/QwinkleTee"
-          },
-          "topics": [],
-          "createdAt": "2026-12-06T10:15:16Z",
-          "pushedAt": "2026-12-23T06:18:20Z",
-          "updatedAt": "2026-12-30T20:34:15Z",
-          "license": "MIT"
+          "topics": [
+            "ai",
+            "app",
+            "crdt",
+            "docx",
+            "editor",
+            "electron",
+            "knowledge-base",
+            "markdown",
+            "mcp",
+            "miro",
+            "notes",
+            "notion",
+            "notion-alternative",
+            "office-suite",
+            "pptx",
+            "table",
+            "whiteboard",
+            "wiki",
+            "workspace",
+            "xlsx"
+          ],
+          "createdAt": "2026-12-02T12:46:30Z",
+          "pushedAt": "2026-12-20T16:28:04Z",
+          "updatedAt": "2026-12-31T20:33:31Z",
+          "license": "AGPL-3.0"
         }
       ]
     },
     "activeWeek": {
-      "newcomers": [
-        {
-          "id": 1062897,
-          "name": "gitignore",
-          "fullName": "github/gitignore",
-          "url": "https://github.com/github/gitignore",
-          "description": "A collection of useful .gitignore templates",
-          "stars": 177692,
-          "forks": 81794,
-          "openIssues": 22,
-          "language": "Other",
-          "owner": {
-            "login": "github",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
-            "url": "https://github.com/github"
-          },
-          "topics": [
-            "git",
-            "gitignore"
-          ],
-          "createdAt": "2010-11-08T20:17:14Z",
-          "pushedAt": "2026-12-31T00:25:06Z",
-          "updatedAt": "2026-12-31T19:49:40Z",
-          "license": "CC0-1.0"
-        }
-      ],
-      "risers": [
-        {
-          "id": 1183888342,
-          "name": "orca",
-          "fullName": "stablyai/orca",
-          "url": "https://github.com/stablyai/orca",
-          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-          "stars": 228161,
-          "forks": 14927,
-          "openIssues": 15433,
-          "language": "TypeScript",
-          "owner": {
-            "login": "stablyai",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
-            "url": "https://github.com/stablyai"
-          },
-          "topics": [
-            "ade",
-            "agent-ide",
-            "ai-agents",
-            "automation",
-            "bot",
-            "claude-code",
-            "codex",
-            "ghostty",
-            "grok-bot",
-            "hermes-agent",
-            "mobile-app",
-            "openclaw",
-            "opencode",
-            "orchestration",
-            "pi",
-            "runtime",
-            "swarm",
-            "terminal",
-            "worktrees",
-            "yc-backed"
-          ],
-          "createdAt": "2026-03-17T03:28:57Z",
-          "pushedAt": "2026-12-31T20:53:46Z",
-          "updatedAt": "2026-12-31T20:50:39Z",
-          "license": "MIT",
-          "rankGain": 1
-        }
-      ],
-      "dropped": [
-        {
-          "id": 1042367133,
-          "name": "spec-kit",
-          "fullName": "github/spec-kit",
-          "url": "https://github.com/github/spec-kit",
-          "description": "💫 Toolkit to help you get started with SDD or any other process!",
-          "stars": 157665,
-          "forks": 14131,
-          "openIssues": 251,
-          "language": "Python",
-          "owner": {
-            "login": "github",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
-            "url": "https://github.com/github"
-          },
-          "topics": [
-            "ai",
-            "copilot",
-            "development",
-            "engineering",
-            "prd",
-            "spec",
-            "spec-driven"
-          ],
-          "createdAt": "2025-08-21T22:54:31Z",
-          "pushedAt": "2026-12-24T21:53:14Z",
-          "updatedAt": "2026-12-30T20:20:23Z",
-          "license": "MIT"
-        }
-      ]
+      "newcomers": [],
+      "risers": [],
+      "dropped": []
     },
     "aiEco": {
       "newcomers": [],
-      "risers": [
-        {
-          "id": 1048065319,
-          "name": "claude-mem",
-          "fullName": "thedotmack/claude-mem",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-          "stars": 124783,
-          "forks": 11084,
-          "openIssues": 129,
-          "language": "TypeScript",
-          "owner": {
-            "login": "thedotmack",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
-            "url": "https://github.com/thedotmack"
-          },
-          "topics": [
-            "ai",
-            "ai-agents",
-            "ai-memory",
-            "anthropic",
-            "artificial-intelligence",
-            "chromadb",
-            "claude",
-            "claude-agent-sdk",
-            "claude-agents",
-            "claude-code",
-            "claude-code-plugin",
-            "claude-skills",
-            "embeddings",
-            "long-term-memory",
-            "mem0",
-            "memory-engine",
-            "openmemory",
-            "rag",
-            "sqlite",
-            "supermemory"
-          ],
-          "createdAt": "2025-08-31T20:50:03Z",
-          "pushedAt": "2026-12-31T20:16:47Z",
-          "updatedAt": "2026-12-31T20:33:59Z",
-          "license": "Apache-2.0",
-          "rankGain": 1
-        }
-      ],
+      "risers": [],
       "dropped": []
     },
     "secTraffic": {
@@ -488,41 +556,7 @@
     },
     "secAiCyber": {
       "newcomers": [],
-      "risers": [
-        {
-          "id": 1347115329,
-          "name": "Inverx-Lab",
-          "fullName": "Inverx/Inverx-Lab",
-          "url": "https://github.com/Inverx/Inverx-Lab",
-          "description": "AI security research, custom Agent Skills (Inverx / Subtext), and reverse engineering notes. | AI 安全研究、Agent Skill 与逆向思路整理",
-          "stars": 454,
-          "forks": 123,
-          "openIssues": 1,
-          "language": "Python",
-          "owner": {
-            "login": "Inverx",
-            "avatarUrl": "https://avatars.githubusercontent.com/u/307408987?v=4",
-            "url": "https://github.com/Inverx"
-          },
-          "topics": [
-            "agent-skills",
-            "ai-agents",
-            "ai-security",
-            "codex",
-            "llm",
-            "llm-security",
-            "mcp",
-            "prompt-engineering",
-            "reverse-engineering-tools",
-            "security-research"
-          ],
-          "createdAt": "2026-08-26T08:54:28Z",
-          "pushedAt": "2026-12-26T23:03:19Z",
-          "updatedAt": "2026-12-31T18:21:17Z",
-          "license": "MIT",
-          "rankGain": 1
-        }
-      ],
+      "risers": [],
       "dropped": []
     }
   },
@@ -530,25 +564,25 @@
     "allTime": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 0,
       "dropped": 0
     },
     "breakout": {
       "total": 50,
-      "newcomers": 3,
-      "risers": 4,
-      "dropped": 3
+      "newcomers": 4,
+      "risers": 10,
+      "dropped": 4
     },
     "activeWeek": {
       "total": 50,
-      "newcomers": 1,
-      "risers": 1,
-      "dropped": 1
+      "newcomers": 0,
+      "risers": 0,
+      "dropped": 0
     },
     "aiEco": {
       "total": 50,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 0,
       "dropped": 0
     },
     "secTraffic": {
@@ -560,7 +594,7 @@
     "secAiCyber": {
       "total": 29,
       "newcomers": 0,
-      "risers": 1,
+      "risers": 0,
       "dropped": 0
     }
   }
